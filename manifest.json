@@ -1,0 +1,10 @@
+{
+  "name": "CyberBrief 7:30 AM",
+  "short_name": "CyberBrief",
+  "description": "Daily Cyber Crime Branch tech, crypto, and security briefing in swipeable cards.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "orientation": "portrait"
+}

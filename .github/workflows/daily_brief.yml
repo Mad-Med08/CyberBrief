@@ -1,0 +1,39 @@
+name: Daily CyberBrief Update
+
+on:
+  schedule:
+    # Runs at 01:15 UTC = 06:45 AM IST (ready well before 7:30 AM IST)
+    # Note: GitHub cron can have a 5-20 min queue delay, so 01:15 UTC ensures it is live by 7:30 AM IST.
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch, curate, and summarize news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/update_brief.py
+
+      - name: Commit and push updated brief
+        run: |
+          git config user.name "CyberBrief Bot"
+          git config user.email "actions@github.com"
+          git add data/news.json data/recent_glossary.json
+          git diff --staged --quiet || git commit -m "Daily CyberBrief update ($(date -u +'%Y-%m-%d'))"
+          git push

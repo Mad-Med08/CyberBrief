@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="manifest.json" />
+  <title>CyberBrief 7:30 AM — Cyber Crime Branch Daily Deck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0b1120;
+      color: #0f172a;
+      overflow: hidden;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    #card-deck {
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+    }
+    .news-card-slide {
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      height: 100%;
+      min-height: 100%;
+      flex-shrink: 0;
+    }
+    @media (min-width: 640px) {
+      .phone-shell {
+        max-width: 430px;
+        height: min(860px, 94vh);
+        border-radius: 28px;
+        box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255,255,255,0.08);
+      }
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center sm:p-4 bg-slate-950">
+
+  <!-- Mobile App Shell -->
+  <div class="phone-shell w-full h-[100dvh] bg-slate-50 flex flex-col overflow-hidden relative">
+
+    <!-- Top Sticky Header -->
+    <header class="bg-slate-900 text-white px-3.5 pt-3 pb-2.5 shrink-0 z-20 border-b border-slate-800">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center shrink-0 shadow-sm">
+            <i data-lucide="shield-alert" class="w-4 h-4 text-white"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5">
+              <h1 class="text-sm font-bold tracking-tight truncate">CyberBrief</h1>
+              <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">7:30 AM</span>
+            </div>
+            <p id="brief-date-subtitle" class="text-[11px] text-slate-400 truncate">Loading latest brief...</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btn-reset-learned" type="button" class="hidden items-center gap-1 px-2 py-1 rounded-lg text-[10.5px] font-semibold bg-slate-800 text-indigo-300 border border-slate-700 hover:bg-slate-700 transition">
+            <i data-lucide="rotate-ccw" class="w-3 h-3"></i>
+            <span id="learned-count-label">0 learned</span>
+          </button>
+          <span id="card-counter" class="text-[11px] font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded-full border border-slate-700">1 / 1</span>
+        </div>
+      </div>
+
+      <!-- Horizontal Topic Filter Bar -->
+      <div id="topic-bar" class="mt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        <!-- Populated by JS -->
+      </div>
+    </header>
+
+    <!-- Progress Bar -->
+    <div class="w-full h-1 bg-slate-200 shrink-0">
+      <div id="progress-fill" class="h-full bg-gradient-to-r from-sky-500 to-indigo-600 transition-all duration-200" style="width: 6%"></div>
+    </div>
+
+    <!-- Main Vertical Swipe Deck -->
+    <main id="card-deck" class="flex-1 overflow-y-auto no-scrollbar relative bg-slate-100">
+      <!-- Populated by JS -->
+    </main>
+
+    <!-- Dedicated Core Concepts Tab View -->
+    <section id="concepts-view" class="hidden flex-1 overflow-y-auto bg-slate-50 p-3.5 space-y-3">
+      <div class="bg-white rounded-2xl border border-slate-200 p-3 shadow-xs sticky top-0 z-10">
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <div class="flex items-center gap-1.5">
+            <i data-lucide="lightbulb" class="w-4 h-4 text-amber-500"></i>
+            <h2 class="text-xs font-bold uppercase tracking-wide text-slate-800">Core Tech Concepts (Plain English)</h2>
+          </div>
+          <span id="concepts-count" class="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">0 guides</span>
+        </div>
+        <div class="relative">
+          <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+          <input
+            id="concepts-search"
+            type="text"
+            placeholder="Search a concept (e.g. Quantum, Blockchain, API, 6G)..."
+            class="w-full pl-8 pr-3 py-1.5 text-xs bg-slate-100 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:bg-white"
+          />
+        </div>
+      </div>
+      <div id="concepts-list" class="space-y-3 pb-6">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Floating Up/Down Controls -->
+    <div id="nav-arrows" class="absolute right-3 bottom-16 flex flex-col gap-1.5 z-10">
+      <button id="btn-prev" type="button" aria-label="Previous card" class="w-9 h-9 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-md flex items-center justify-center text-slate-700 hover:bg-slate-900 hover:text-white transition active:scale-95">
+        <i data-lucide="chevron-up" class="w-4 h-4"></i>
+      </button>
+      <button id="btn-next" type="button" aria-label="Next card" class="w-9 h-9 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-md flex items-center justify-center text-slate-700 hover:bg-slate-900 hover:text-white transition active:scale-95">
+        <i data-lucide="chevron-down" class="w-4 h-4"></i>
+      </button>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="pointer-events-none opacity-0 translate-y-2 transition-all duration-200 fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs font-medium px-3.5 py-2 rounded-full shadow-lg">
+      Saved
+    </div>
+
+  </div>
+
+  <script>
+    const TOPICS = [
+      { id: 'all', label: 'All' },
+      { id: 'concepts', label: 'Core Concepts', isConcepts: true },
+      { id: 'Cryptocurrency', label: 'Crypto' },
+      { id: 'Blockchain', label: 'Blockchain' },
+      { id: 'Technology', label: 'Tech' },
+      { id: 'Innovation', label: 'Innovation' },
+      { id: 'Law Enforcement', label: 'Law Enf.' },
+      { id: 'Hacking', label: 'Hacking' },
+      { id: 'Quantum Computing', label: 'Quantum' },
+      { id: 'Tech Launches', label: 'Launches' },
+      { id: 'saved', label: 'Saved' }
+    ];
+
+    const TOPIC_STYLES = {
+      'Executive Brief': { bg: 'from-slate-900 via-indigo-950 to-slate-900', badge: 'bg-amber-400 text-slate-950', accent: 'text-amber-300' },
+      'Cryptocurrency': { bg: 'from-amber-600 to-orange-700', badge: 'bg-amber-100 text-amber-900', accent: 'text-amber-700' },
+      'Blockchain': { bg: 'from-indigo-600 to-blue-700', badge: 'bg-indigo-100 text-indigo-900', accent: 'text-indigo-700' },
+      'Technology': { bg: 'from-sky-600 to-cyan-700', badge: 'bg-sky-100 text-sky-900', accent: 'text-sky-700' },
+      'Innovation': { bg: 'from-emerald-600 to-teal-700', badge: 'bg-emerald-100 text-emerald-900', accent: 'text-emerald-700' },
+      'Law Enforcement': { bg: 'from-rose-700 to-red-800', badge: 'bg-rose-100 text-rose-900', accent: 'text-rose-700' },
+      'Hacking': { bg: 'from-purple-700 to-fuchsia-800', badge: 'bg-purple-100 text-purple-900', accent: 'text-purple-700' },
+      'Quantum Computing': { bg: 'from-violet-700 to-indigo-800', badge: 'bg-violet-100 text-violet-900', accent: 'text-violet-700' },
+      'Tech Launches': { bg: 'from-teal-600 to-emerald-700', badge: 'bg-teal-100 text-teal-900', accent: 'text-teal-700' }
+    };
+
+    let BRIEF_DATE = '14 Dec 2026';
+    let EXEC_BRIEF = [];
+    let CORE_CONCEPTS = [];
+    let NEWS_ITEMS = [];
+
+    let activeTopic = 'all';
+    let conceptQuery = '';
+    let savedIds = new Set();
+    let learnedTerms = new Set();
+    try {
+      const rawSaved = localStorage.getItem('cyberbrief_saved_v1');
+      if (rawSaved) savedIds = new Set(JSON.parse(rawSaved));
+      const rawLearned = localStorage.getItem('cyberbrief_learned_v1');
+      if (rawLearned) learnedTerms = new Set(JSON.parse(rawLearned));
+    } catch (e) {}
+
+    const deckEl = document.getElementById('card-deck');
+    const conceptsViewEl = document.getElementById('concepts-view');
+    const conceptsListEl = document.getElementById('concepts-list');
+    const conceptsSearchEl = document.getElementById('concepts-search');
+    const conceptsCountEl = document.getElementById('concepts-count');
+    const navArrowsEl = document.getElementById('nav-arrows');
+    const topicBarEl = document.getElementById('topic-bar');
+    const counterEl = document.getElementById('card-counter');
+    const progressEl = document.getElementById('progress-fill');
+    const btnResetLearned = document.getElementById('btn-reset-learned');
+    const learnedCountLabel = document.getElementById('learned-count-label');
+    const briefDateSubtitle = document.getElementById('brief-date-subtitle');
+    const toastEl = document.getElementById('toast');
+
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.remove('opacity-0', 'translate-y-2');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastEl.classList.add('opacity-0', 'translate-y-2');
+      }, 1800);
+    }
+
+    function persistSaved() {
+      try {
+        localStorage.setItem('cyberbrief_saved_v1', JSON.stringify([...savedIds]));
+      } catch (e) {}
+    }
+
+    function persistLearned() {
+      try {
+        localStorage.setItem('cyberbrief_learned_v1', JSON.stringify([...learnedTerms]));
+      } catch (e) {}
+    }
+
+    function updateLearnedUI() {
+      if (learnedTerms.size > 0) {
+        btnResetLearned.classList.remove('hidden');
+        btnResetLearned.classList.add('inline-flex');
+        learnedCountLabel.textContent = `${learnedTerms.size} learned`;
+      } else {
+        btnResetLearned.classList.add('hidden');
+        btnResetLearned.classList.remove('inline-flex');
+      }
+    }
+
+    function getVisibleCards() {
+      let items = NEWS_ITEMS.filter(item => {
+        if (activeTopic === 'all') return true;
+        if (activeTopic === 'saved') return savedIds.has(item.id);
+        return item.topic === activeTopic;
+      });
+
+      if (activeTopic === 'all' && EXEC_BRIEF.length > 0) {
+        return [{ id: 'exec-brief', isBrief: true, topic: 'Executive Brief' }, ...items];
+      }
+      return items;
+    }
+
+    function renderTopics() {
+      topicBarEl.innerHTML = TOPICS.map(t => {
+        const isActive = activeTopic === t.id;
+        const count = t.id === 'saved' ? savedIds.size : null;
+        let pillClass = '';
+        if (t.isConcepts) {
+          pillClass = isActive
+            ? 'bg-amber-400 text-slate-950 border-amber-300 shadow-sm'
+            : 'bg-slate-800/80 text-amber-300 border-amber-500/40 hover:text-amber-200';
+        } else {
+          pillClass = isActive
+            ? 'bg-white text-slate-900 border-white shadow-sm'
+            : 'bg-slate-800/80 text-slate-300 border-slate-700 hover:text-white';
+        }
+        return `
+          <button
+            type="button"
+            data-topic="${t.id}"
+            class="topic-pill shrink-0 px-3 py-1 rounded-full text-[11px] font-semibold transition-all border inline-flex items-center gap-1 ${pillClass}"
+          >
+            ${t.isConcepts ? '<i data-lucide="lightbulb" class="w-3 h-3"></i>' : ''}
+            <span>${t.label}${count !== null ? ` (${count})` : ''}</span>
+          </button>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    function renderConceptsView() {
+      const q = conceptQuery.trim().toLowerCase();
+      const filtered = CORE_CONCEPTS.filter(c =>
+        !q ||
+        c.title.toLowerCase().includes(q) ||
+        c.crux.toLowerCase().includes(q) ||
+        c.topic.toLowerCase().includes(q) ||
+        c.whyItMatters.toLowerCase().includes(q)
+      );
+      conceptsCountEl.textContent = `${filtered.length} guide${filtered.length === 1 ? '' : 's'}`;
+      counterEl.textContent = `${filtered.length} guides`;
+      progressEl.style.width = '100%';
+
+      if (filtered.length === 0) {
+        conceptsListEl.innerHTML = `
+          <div class="text-center py-10 text-slate-500 text-xs">
+            No concepts match "${conceptQuery}".
+          </div>
+        `;
+        return;
+      }
+
+      conceptsListEl.innerHTML = filtered.map(c => {
+        const style = TOPIC_STYLES[c.topic] || TOPIC_STYLES['Technology'];
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold ${style.badge}">${c.topic}</span>
+            </div>
+            <h3 class="mt-2 text-sm font-extrabold text-slate-900 leading-snug">${c.title}</h3>
+            <p class="mt-1.5 text-xs text-slate-700 leading-relaxed">${c.crux}</p>
+            <div class="mt-2.5 rounded-xl bg-amber-50 border border-amber-200/80 px-3 py-2">
+              <p class="text-[11px] text-amber-950 leading-snug">
+                <span class="font-bold">Why it matters today:</span> ${c.whyItMatters}
+              </p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderDeck() {
+      if (activeTopic === 'concepts') {
+        deckEl.classList.add('hidden');
+        navArrowsEl.classList.add('hidden');
+        conceptsViewEl.classList.remove('hidden');
+        renderConceptsView();
+        lucide.createIcons();
+        return;
+      }
+
+      conceptsViewEl.classList.add('hidden');
+      deckEl.classList.remove('hidden');
+      navArrowsEl.classList.remove('hidden');
+
+      const cards = getVisibleCards();
+      if (cards.length === 0) {
+        deckEl.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center p-8 text-center text-slate-500">
+            <i data-lucide="bookmark-x" class="w-10 h-10 mb-3 text-slate-400"></i>
+            <p class="text-sm font-semibold text-slate-700">No cards in this view</p>
+            <p class="text-xs mt-1">Select another topic or bookmark stories to save them here.</p>
+          </div>
+        `;
+        counterEl.textContent = '0 / 0';
+        progressEl.style.width = '0%';
+        lucide.createIcons();
+        return;
+      }
+
+      deckEl.innerHTML = cards.map((card, idx) => {
+        const style = TOPIC_STYLES[card.topic] || TOPIC_STYLES['Technology'];
+        if (card.isBrief) {
+          return `
+            <article class="news-card-slide p-3.5 flex flex-col">
+              <div class="flex-1 bg-gradient-to-br ${style.bg} text-white rounded-3xl shadow-lg p-5 flex flex-col justify-between overflow-y-auto">
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${style.badge}">DAILY EXECUTIVE BRIEF</span>
+                    <span class="text-[11px] text-slate-300">${BRIEF_DATE} • 7:30 AM</span>
+                  </div>
+                  <h2 class="mt-4 text-xl font-extrabold leading-snug tracking-tight">
+                    Today’s Top Cyber Crime Takeaways
+                  </h2>
+                  <p class="mt-1.5 text-xs text-slate-300">
+                    Swipe up for your curated cards, or tap <strong>Core Concepts</strong> above for plain-English background guides.
+                  </p>
+                  <div class="mt-4 space-y-2.5">
+                    ${EXEC_BRIEF.map(b => `
+                      <div class="bg-white/10 border border-white/10 rounded-2xl p-3">
+                        <p class="text-[11px] font-bold text-amber-300 uppercase tracking-wide">${b.label}</p>
+                        <p class="text-xs text-slate-100 mt-0.5 leading-relaxed">${b.text}</p>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+                <div class="pt-3 mt-3 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+                  <span>${NEWS_ITEMS.length} stories curated</span>
+                  <span class="flex items-center gap-1 font-semibold text-white">Swipe up <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i></span>
+                </div>
+              </div>
+            </article>
+          `;
+        }
+
+        const isSaved = savedIds.has(card.id);
+        const visibleJargon = (card.jargon || []).filter(j => !learnedTerms.has(j.term));
+        const waText = encodeURIComponent(`*${card.headline}*\n${card.summary}\n\n*Cyber Crime Angle:* ${card.cyberAngle}\n${card.url}`);
+
+        return `
+          <article class="news-card-slide p-3.5 flex flex-col">
+            <div class="flex-1 bg-white rounded-3xl shadow-md border border-slate-200/80 overflow-hidden flex flex-col">
+              <!-- Top Visual Banner -->
+              <div class="h-24 bg-gradient-to-br ${style.bg} p-3.5 flex flex-col justify-between text-white shrink-0 relative">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${style.badge}">${card.topic}</span>
+                  <div class="flex items-center gap-1.5">
+                    <a href="https://wa.me/?text=${waText}" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp" class="w-8 h-8 rounded-full bg-black/20 hover:bg-emerald-600/80 flex items-center justify-center transition">
+                      <i data-lucide="share-2" class="w-3.5 h-3.5 text-white"></i>
+                    </a>
+                    <button type="button" data-copy="${card.id}" aria-label="Copy summary" class="w-8 h-8 rounded-full bg-black/20 hover:bg-black/35 flex items-center justify-center transition">
+                      <i data-lucide="copy" class="w-3.5 h-3.5 text-white"></i>
+                    </button>
+                    <button type="button" data-save="${card.id}" aria-label="Bookmark story" class="w-8 h-8 rounded-full bg-black/20 hover:bg-black/35 flex items-center justify-center transition">
+                      <i data-lucide="bookmark" class="w-3.5 h-3.5 ${isSaved ? 'fill-amber-400 text-amber-400' : 'text-white'}"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between text-[11px] text-white/85 font-medium">
+                  <span>${card.source}</span>
+                  <span>${card.date}</span>
+                </div>
+              </div>
+
+              <!-- Card Body -->
+              <div class="p-4 flex-1 flex flex-col justify-between overflow-y-auto">
+                <div>
+                  <h2 class="text-[16.5px] font-extrabold text-slate-900 leading-snug tracking-tight">
+                    ${card.headline}
+                  </h2>
+                  <p class="mt-2 text-[13px] text-slate-600 leading-relaxed">
+                    ${card.summary}
+                  </p>
+
+                  <!-- Cyber Crime Angle -->
+                  <div class="mt-3 rounded-2xl bg-slate-900 text-slate-100 p-3 border border-slate-800">
+                    <div class="flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-wider text-sky-400">
+                      <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+                      <span>Cyber Crime Angle</span>
+                    </div>
+                    <p class="mt-1 text-xs text-slate-200 leading-relaxed">
+                      ${card.cyberAngle}
+                    </p>
+                  </div>
+
+                  <!-- In-Card Technical Glossary -->
+                  ${visibleJargon.length > 0 ? `
+                    <div class="mt-2.5 rounded-2xl bg-indigo-50/90 border border-indigo-200/80 p-3">
+                      <div class="flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-wider text-indigo-700">
+                        <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+                        <span>Tech Concept Simplified</span>
+                      </div>
+                      <div class="mt-2 space-y-2">
+                        ${visibleJargon.map(j => `
+                          <div class="flex items-start justify-between gap-2">
+                            <p class="text-[11.5px] text-slate-700 leading-snug">
+                              <span class="font-bold text-indigo-950">${j.term}:</span> ${j.plain}
+                            </p>
+                            <button
+                              type="button"
+                              data-learn="${j.term.replace(/"/g, '&quot;')}"
+                              class="shrink-0 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-white text-indigo-700 border border-indigo-200 hover:bg-indigo-600 hover:text-white transition"
+                              title="Hide this term from future cards"
+                            >
+                              Got it ✓
+                            </button>
+                          </div>
+                        `).join('')}
+                      </div>
+                    </div>
+                  ` : ''}
+                </div>
+
+                <!-- Card Footer -->
+                <div class="pt-2.5 mt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 shrink-0">
+                  <span class="text-[11px] font-medium text-slate-400">Card ${idx + 1} of ${cards.length}</span>
+                  <a
+                    href="${card.url}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 text-xs font-semibold ${style.accent} hover:underline"
+                  >
+                    <span>Read full source</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      deckEl.scrollTop = 0;
+      updateScrollMetrics();
+      lucide.createIcons();
+    }
+
+    function updateScrollMetrics() {
+      if (activeTopic === 'concepts') return;
+      const cards = getVisibleCards();
+      if (cards.length === 0) return;
+      const h = deckEl.clientHeight || 1;
+      const idx = Math.min(cards.length - 1, Math.max(0, Math.round(deckEl.scrollTop / h)));
+      counterEl.textContent = `${idx + 1} / ${cards.length}`;
+      const pct = ((idx + 1) / cards.length) * 100;
+      progressEl.style.width = `${pct}%`;
+    }
+
+    function stepCard(dir) {
+      if (activeTopic === 'concepts') return;
+      const h = deckEl.clientHeight;
+      if (!h) return;
+      const currentIdx = Math.round(deckEl.scrollTop / h);
+      const nextIdx = Math.max(0, currentIdx + dir);
+      deckEl.scrollTo({ top: nextIdx * h, behavior: 'smooth' });
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('Brief copied to clipboard')).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Brief copied to clipboard');
+      } catch (e) {
+        showToast('Could not copy');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Event Listeners
+    btnResetLearned.addEventListener('click', () => {
+      learnedTerms.clear();
+      persistLearned();
+      updateLearnedUI();
+      const prevScroll = deckEl.scrollTop;
+      renderDeck();
+      deckEl.scrollTop = prevScroll;
+      showToast('All glossary terms restored');
+    });
+
+    conceptsSearchEl.addEventListener('input', (e) => {
+      conceptQuery = e.target.value;
+      renderConceptsView();
+    });
+
+    topicBarEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-topic]');
+      if (!btn) return;
+      activeTopic = btn.getAttribute('data-topic');
+      renderTopics();
+      renderDeck();
+    });
+
+    deckEl.addEventListener('click', (e) => {
+      const learnBtn = e.target.closest('[data-learn]');
+      if (learnBtn) {
+        const term = learnBtn.getAttribute('data-learn');
+        learnedTerms.add(term);
+        persistLearned();
+        updateLearnedUI();
+        const prevScroll = deckEl.scrollTop;
+        renderDeck();
+        deckEl.scrollTop = prevScroll;
+        showToast(`"${term}" learned — won't repeat`);
+        return;
+      }
+
+      const saveBtn = e.target.closest('[data-save]');
+      if (saveBtn) {
+        const id = saveBtn.getAttribute('data-save');
+        if (savedIds.has(id)) {
+          savedIds.delete(id);
+          showToast('Removed from Saved');
+        } else {
+          savedIds.add(id);
+          showToast('Saved for review');
+        }
+        persistSaved();
+        renderTopics();
+        const prevScroll = deckEl.scrollTop;
+        renderDeck();
+        deckEl.scrollTop = prevScroll;
+        return;
+      }
+
+      const copyBtn = e.target.closest('[data-copy]');
+      if (copyBtn) {
+        const id = copyBtn.getAttribute('data-copy');
+        const item = NEWS_ITEMS.find(n => n.id === id);
+        if (item) {
+          copyText(`${item.headline}\n${item.summary}\nCyber Crime Angle: ${item.cyberAngle}\nSource: ${item.url}`);
+        }
+      }
+    });
+
+    deckEl.addEventListener('scroll', updateScrollMetrics);
+    document.getElementById('btn-prev').addEventListener('click', () => stepCard(-1));
+    document.getElementById('btn-next').addEventListener('click', () => stepCard(1));
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' || e.key === 'j') { e.preventDefault(); stepCard(1); }
+      if (e.key === 'ArrowUp' || e.key === 'k') { e.preventDefault(); stepCard(-1); }
+    });
+
+    async function init() {
+      updateLearnedUI();
+      renderTopics();
+      try {
+        const res = await fetch(`data/news.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error('Failed to load news.json');
+        const payload = await res.json();
+        BRIEF_DATE = payload.generatedAt || BRIEF_DATE;
+        EXEC_BRIEF = payload.executiveBrief || [];
+        CORE_CONCEPTS = payload.coreConcepts || [];
+        NEWS_ITEMS = payload.items || [];
+        briefDateSubtitle.textContent = `${BRIEF_DATE} • Cyber Crime Branch`;
+      } catch (err) {
+        briefDateSubtitle.textContent = 'Could not load data/news.json';
+      }
+      renderDeck();
+    }
+
+    init();
+  </script>
+</body>
+</html>
