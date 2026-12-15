@@ -1,1 +1,322 @@
-[]
+[
+  {
+    "term": "Deterministic Nonce",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Reserve Concentration Limit",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Validator Exit Queue",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Wholesale CBDC",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Retail Liquidity Reserve",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Tokenized Commercial Paper",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Barrier Option",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Exemptive Relief",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "SPAC Sponsor",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "RPC Node Infrastructure",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Pay-to-Public-Key (P2PK)",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Pig-Butchering Compound",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Section 311 Action",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Address Clustering",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Flash Loan Exploit",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Transaction Heuristics",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Cross-Chain Bridge",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Non-Custodial Wallet",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Hot Wallet",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "On-Chain Metadata",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Web Shell",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Data Exfiltration",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Compute Cluster",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Messaging API Endpoint",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Inference Throughput",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Automated Web Scraping",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Agentic Loop Dependency",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Event Contract",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Cloud Hardware Allocation",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Vehicle Telematics Data",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Domain-Specific Persona Fine-Tuning",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Deep-Tech Venture",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Technology Transfer Acceleration",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Semantic Planning Model",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Dim Software Factory",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Dual-Use Technology",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Venture Readiness Framework",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Autonomous Cyber Capabilities",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Semantic Indexing",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Quantum Signal Processing",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Mule Account Network",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Digital Arrest Scam",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Social Engineering Fraud",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Deepfake Synthetic Video",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Mule Account Trail",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "SIM-Swapping Interception",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Commercial Mule Account",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Command-and-Control Infrastructure",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Server Seizure Takedown",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Advance Fee Fraud",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Agentic Threat Actor",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Self-Spreading Worm",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "CI/CD Log Redactor",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Taproot Key Extraction",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Adversary-in-the-Middle (AiTM)",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Partner Portal Breach",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Feed Poisoning Attack",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Cookie Stealer Extension",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Infostealer Payload",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "IP Leak Regression",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Post-Quantum Cryptography (PQC)",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "ML-DSA Algorithm",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Q-Day Timeline",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Cryptographic Inventory Discovery",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Crypto-Agility Architecture",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "ML-KEM Encryption",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Source-Code-Free Remediation",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Superconducting Qubit Testbed",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Cryogenic Quantum Processor",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Fault-Tolerant Logical Qubit",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Generative Media Engine",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Venture Factory Model",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Audio Waveform Synthesis",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Desktop Agent Context-Tracking",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Clinical AI Integration",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Revision Audit Trail",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Zero-Power NFC Pairing",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Online-First Retail Strategy",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Signal Processing Algorithm",
+    "date": "2026-12-16"
+  },
+  {
+    "term": "Mobile Application Ecosystem",
+    "date": "2026-12-16"
+  }
+]
