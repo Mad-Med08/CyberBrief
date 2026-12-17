@@ -318,5 +318,109 @@
   {
     "term": "Mobile Application Ecosystem",
     "date": "2026-12-16"
+  },
+  {
+    "term": "Elliptic Curve Cryptography (ECC)",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Prediction Market Protocol",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Total Value Locked (TVL)",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Pay-to-Witness-Public-Key-Hash (P2WPKH)",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "On-Chain Asset Freezing",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Anti-Money Laundering (AML) Non-Compliance",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Zero-Day Vulnerability",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Autonomous AI Agent Guardrails",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Frontier AI Model",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Credential-Stuffing Engine",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Prompt-Injection Attack",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Deep-Tech Architecture",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Insider Money Muling",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "KYC Compliance Bypass",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Synthetic Voice Impersonation",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Command-and-Control Server Takedown",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Unauthenticated Remote Code Execution (RCE)",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Path Traversal Vulnerability",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Kernel TLS (kTLS)",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "XML DB Engine",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Quantum-Resistant Encryption Protocol",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Harvest-Now-Decrypt-Later Strategy",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Export Control Classification",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Hybrid Cloud Telemetry",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "Hosted Open-Weight Model",
+    "date": "2026-12-17"
+  },
+  {
+    "term": "RF Signal Processing",
+    "date": "2026-12-17"
   }
 ]
