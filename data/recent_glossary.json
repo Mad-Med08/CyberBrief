@@ -850,5 +850,141 @@
   {
     "term": "Velocity-Based Satellite Throttling",
     "date": "2026-12-24"
+  },
+  {
+    "term": "Smart Contract Exploit",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Token Approval Revocation",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Asset Freezing Protocol",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "ASIC Mining Hardware",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Institutional Crypto Custody",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Stablecoin Reserve Audit",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Externally Owned Account (EOA)",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Gas Fee Delegation",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Sanctions Evasion Network",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "On-Chain Economic Activity",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Pay-to-Taproot (P2TR)",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Security Telemetry",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Covert Recording Opt-Out",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Predictive Vulnerability Patching",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Content Filtering Guardrails",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Proprietary Deep-Tech",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Enterprise Intelligence Stack",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Technology Pioneer Cohort",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Inter-Agency Financial Blocking",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Operational Mule Ring",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Corporate Mule Account",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Domain Registrar Subpoena",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Deepfake Voice Manipulation",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Zero-Click Vulnerability",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Exploit Chain",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Session Cookie Stealing",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Unauthenticated Administrative Access",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Root Privilege Payload",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Quantum Decryption Risk",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "End-to-End Key Exchange",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Quantum Sensing",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Language Model Inference",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "Risk Posture Mapping",
+    "date": "2026-12-25"
+  },
+  {
+    "term": "White-Label Hardware",
+    "date": "2026-12-25"
   }
 ]
