@@ -986,5 +986,321 @@
   {
     "term": "White-Label Hardware",
     "date": "2026-12-25"
+  },
+  {
+    "term": "Cryptojacking",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Quantum Decryption",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Liquid Staking",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Trustee Distribution",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Micro-Transactions",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Private Recovery Phrase",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Bad Debt",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Legal Subpoena",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Tokenized Real-World Assets",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Cascading Liquidation",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Transaction Bundling",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Virtual Asset Service Provider (VASP)",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "DeFi Infrastructure",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Key Derivation",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "On-Chain Tracing",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Asset Seizure Protocol",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Off-Ramp",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Auditable Evidentiary Link",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Admin Credential Abuse",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Graph Query",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Export-Controlled Compute",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Generative AI Guardrails",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Credential Reset Warning",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Lateral Movement",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Network Remediation",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Target Discovery",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Safety Constraint",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Vulnerability Density",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Profile Verification Protocol",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Frontier AI Lab",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Sovereign Hardware",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "GUI Navigation",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Qubit Stability",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Multi-Sensor Coverage",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Data-Siloing",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Sovereign AI Infrastructure",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Far-UVC Light",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Micro-Tracker",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Synthetic Data Contamination",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Extortion Modus Operandi",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Mule Account Facilitator",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Core Banking Intrusion",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Rigged Trading Application",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "IMEI Correlation Protocol",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "APK Malware Delivery",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Business Email Compromise (BEC)",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Extortion Leak Site",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Bulletproof Hosting",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "OTP Scam",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Arbitrary Command Execution",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Pivot Attack",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Code-Signing Forgery",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "API Access Token",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Vulnerability Chaining",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "OAuth Authentication Token",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Directory Traversal Flaw",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Master API Key",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Credential Stealer",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Steganography",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Quantum Chip Foundry",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "PQC Compliance Mandate",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Post-Quantum Migration Roadmap",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Fault-Tolerant Quantum Computing",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Root-of-Trust Chip",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Post-Quantum Cryptographic Rail",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Quantum Processing Unit (QPU)",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Quantum Transformation (QX)",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Quantum Logistics Optimization",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Optical Nanofiber",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "AI for Science (AI4S)",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Risk Posture Metrics",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Base Model Hosting",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "RF Security Monitoring",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Edge AI System",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Tech Incubator",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Dual-Use Military AI",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Smart Home Display",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Telematics Module",
+    "date": "2026-12-29"
+  },
+  {
+    "term": "Mobile App Auditing",
+    "date": "2026-12-29"
   }
 ]
