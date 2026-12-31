@@ -1518,5 +1518,317 @@
   {
     "term": "Signal Processing Design",
     "date": "2026-12-30"
+  },
+  {
+    "term": "Asymmetric Scheme Deprecation",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Short Position Liquidation",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Backward Compatibility Script",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Deposit Validation Logic",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Mainnet Suspension",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Cross-Border Remittance Protocol",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Tax Reporting Directive",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Market Concentration Risk",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Discrete Logarithm Problem",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Prediction Contract",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Gas Fee Sponsorship",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Sanctions Transaction Ban",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Automated Smart Contract Scanning",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Legacy Script Address",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Scam Compound Infrastructure",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Seized Wallet Forensics",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Coin Mixing Technique",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Wallet Clustering Evidence",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Illicit On-Chain Volume",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Cross-Chain Dispersal",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Order-Matching Latency",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "API Data Scraping",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Autonomous Safety Guardrail",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Event-Contract Platform",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Capital Expenditure Threshold",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Ecosystem Hardware Dependency",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Embodied AI Vision",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Firmware Deprecation",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "High-Density Data Center",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Productivity Suite Integration",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Patch Regression Outage",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Microelectrode Array Calibration",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Organizational Automation Disconnect",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Hardware-Level Processor",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Indigenous Tech Stack",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Formal Code Verification",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Commercialization Accelerator",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Contextual Vector Indexing",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Narrow-Spectrum Ultraviolet",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Micro-Power RF Telemetry",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Mule Account Layering",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Paid Channel Gateway",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Nodal Officer Liaison",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Fraudulent Domain Portal",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Payment System Manipulation",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Video-Call Impersonation",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Financial FIR Registration",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Extortion Processing Hub",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Leak Portal Seizure",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Bulletproof Domain Seizure",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Mathematical Work Factor",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Directory Exfiltration",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Ticket Creation Endpoint",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Authentication Bypass Session",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Path Control Flaw",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Steganographic Logo Embedding",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Public Sandbox Pivot",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Model Source Exfiltration",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Local Privilege Escalation",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Modular Quantum Processor",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Superconducting Transmon Architecture",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Post-Quantum Audit Framework",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Hybrid Key Exchange",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "PQC Procurement Mandate",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Binding Compliance Certification",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Orbital Quantum Key Transmission",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Banking Switch Optimization",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Continuous Quantum Key Distribution",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Neutral-Atom Disappearance Decoding",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Feed Control Override",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Statutory Derivatives Boundary",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Postural Vulnerability Mapping",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Localized Video Synthesis",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Cloud Compute Allocation",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Biometric Authentication Gate",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Capability Center Architecture",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Open-Weight API Catalog",
+    "date": "2026-12-31"
+  },
+  {
+    "term": "Synthetic Document Verification",
+    "date": "2026-12-31"
   }
 ]
