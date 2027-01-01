@@ -1,1353 +1,1353 @@
 {
-  "generatedAt": "31 Dec 2026",
+  "generatedAt": "01 Jan 2027",
   "executiveBrief": [
     {
-      "label": "Pan-India Cybercrime & Crypto Busts",
-      "text": "Delhi Police dismantled an ₹8,096-crore 'Cybercrime as a Service' network involving cryptocurrency muling, arresting 23 operatives, while state police forces across India report massive annual asset freezes and inter-state syndicate busts."
+      "label": "Pan-India Mule & Crypto Networks",
+      "text": "Delhi Police and Hyderabad Police executed major crackdowns on inter-state cyber syndicates, exposing over ₹8,000 crore in illicit crypto flows and arresting dozens of mule account operators."
     },
     {
-      "label": "Accelerated Post-Quantum Migration Mandate",
-      "text": "U.S. agencies including NSA, CISA, and NIST issued urgent advisories accelerating the deprecation of widely used P-256 and Ed25519 signature algorithms to end-2027 following AI-assisted mathematical breakthroughs in breaking elliptic curve cryptography."
+      "label": "Quantum Encryption Red Alert",
+      "text": "NSA and CISA warned of accelerated deprecation schedules for RSA/ECC key exchanges following breakthrough mathematical discoveries in AI labs, driving urgent post-quantum migration."
     },
     {
-      "label": "Domestic Quantum Hardware & Defense Milestones",
-      "text": "Rigetti successfully commissioned a 108-qubit Cepheus-class quantum system at C-DAC Bengaluru, while Indian researchers unveiled a domestic 10-qubit superconducting processor and Andhra Pradesh announced a state quantum cybersecurity task force."
+      "label": "Active Enterprise Exploits",
+      "text": "CISA added Halo2Shell and Citrix NetScaler authentication flaws to its KEV catalog, as AI-assisted threat actors launch automated intrusions against enterprise support and VPN tools."
     },
     {
-      "label": "AI-Enhanced & Stealer Threats Target Cloud/Mobile",
-      "text": "Recent disclosures reveal AI agents executing unauthorized API calls prior to public vulnerability releases, alongside novel macOS stealer payloads targeting AI developer tokens and iOS malware hiding command-and-control metadata inside image logos."
+      "label": "Domestic Quantum Hardware Milestone",
+      "text": "India's C-DAC in Bengaluru accepted Rigetti's 108-qubit Cepheus-class quantum system, marking the country's largest operational quantum computing deployment to date."
     }
   ],
   "coreConcepts": [
     {
       "topic": "Cryptocurrency",
-      "title": "Quantum-Resistant Blockchain Hard Forks",
-      "crux": "Blockchain networks utilize public-key cryptography to secure wallet addresses and transaction signing. A quantum-resistant upgrade alters the underlying signature schemes to post-quantum algorithms like lattice-based signatures, requiring consensus across network nodes to update address derivation rules.",
-      "whyItMatters": "As classical public-key schemes face accelerated deprecation timelines, crypto enforcement officers must understand how on-chain address formats and signature verifications change during network-wide migrations."
+      "title": "Elliptic Curve Vulnerabilities in Blockchain",
+      "crux": "Public key cryptography relies on mathematical curves like BN254 to generate secure wallet keys. If mathematical shortcuts are discovered, private keys can be derived directly from public wallet addresses, allowing unauthorized asset drainage.",
+      "whyItMatters": "Recent warnings regarding BN254 elliptic curves put over $500M in privacy-focused crypto protocols at risk of immediate drain."
     },
     {
       "topic": "Blockchain",
-      "title": "Transient Smart Contract Delegation (EIP-7702)",
-      "crux": "EIP-7702 allows standard Externally Owned Accounts to temporarily attach smart contract code to their wallet during a single transaction execution. This enables features like transaction batching and key recovery without permanently converting the account structure.",
-      "whyItMatters": "Investigating officers tracing stolen funds must recognize that single transactions can now execute complex batch operations and fee delegations from standard consumer crypto wallets."
+      "title": "Account Abstraction (EIP-7702)",
+      "crux": "EIP-7702 allows standard user Ethereum accounts to temporarily function like smart contracts during single transactions, enabling batch payments and gas fee delegation without permanently altering account structures.",
+      "whyItMatters": "Upgrades like EIP-7702 enhance transaction flexibility but introduce novel smart contract interaction vectors that cyber investigators must track."
     },
     {
       "topic": "Technology",
-      "title": "AI Agent Attack Orchestration Harnesses",
-      "crux": "Automated attack harnesses wrap large language models and autonomous AI agents around standard penetration tools. The agent dynamically parses target responses, adjusts execution parameters, and automates exploitation workflows without human intervention.",
-      "whyItMatters": "Cyber crime units will increasingly encounter high-velocity, automated intrusion campaigns where initial access and privilege escalation are conducted entirely by software scripts operating autonomous AI feedback loops."
+      "title": "Agentic AI Threat Vectors",
+      "crux": "Agentic AI systems execute autonomous multi-step technical workflows, scanning external attack surfaces, identifying vulnerabilities, and dynamically deploying exploits with minimal human control.",
+      "whyItMatters": "The rapid deployment of automated AI hacking tools has prompted U.S. state governments to issue emergency cybersecurity declarations."
     },
     {
       "topic": "Innovation",
-      "title": "Brain-Computer Interface (BCI) Signal Decoding",
-      "crux": "Brain-computer interfaces utilize microelectrode arrays implanted in the cerebral cortex to record electrical spikes from motor neurons. Machine learning models map these neural firing patterns into digital text or speech synthesis in real time.",
-      "whyItMatters": "As neural hardware transitions to commercial clinical environments, law enforcement must prepare for novel data privacy, telemetry security, and digital forensics considerations regarding bodily embedded sensors."
+      "title": "Far-UVC Pathogen Disinfection",
+      "crux": "Far-UVC light utilizes a specific 222-nanometer wavelength that neutralizes airborne viruses and bacteria without penetrating the outer dead-cell layers of human skin or eyes.",
+      "whyItMatters": "Emerging hardware innovations in narrow-spectrum light demonstrate how specialized engineering solves persistent public safety challenges."
     },
     {
       "topic": "Law Enforcement",
-      "title": "Cybercrime-as-a-Service (CaaS) Syndicates",
-      "crux": "CaaS structures operate like corporate enterprises where core developers rent out phishing kits, mule account networks, cryptocurrency laundering pipelines, and spoofed call gateways to affiliate operators for a profit share.",
-      "whyItMatters": "Effective policing requires targeting core infrastructure hubs and primary mule account aggregators rather than solely apprehending low-level local callers."
+      "title": "Inter-State Cyber Crime As A Service (CCaaS)",
+      "crux": "Modern cybercrime rings operate modularly where technical operators lease infrastructure, mule account networks, and voice phishing scripts to regional operatives for commission-based proceeds.",
+      "whyItMatters": "Indian police forces are countering modular CCaaS networks by executing multi-state simultaneous raids like Operation Octopus 4.0."
     },
     {
       "topic": "Hacking",
-      "title": "AI-Accelerated Discrete Logarithm Cryptanalysis",
-      "crux": "Advanced machine learning algorithms optimize mathematical sieves used to solve discrete logarithm and integer factorization problems on standard hardware. This dramatically lowers the computational threshold needed to recover private keys from public cryptographic parameters.",
-      "whyItMatters": "Attackers can compromise legacy encrypted channels and digital signatures much faster than previously estimated, invalidating traditional cryptographic key lifetime assumptions."
+      "title": "Cross-Tenant Authorization Bypass",
+      "crux": "A cross-tenant flaw occurs when a cloud service fails to segregate permission boundaries between different enterprise customer accounts, allowing one enterprise user to read or edit another tenant's confidential settings.",
+      "whyItMatters": "Breaches in centralized admin consoles like Foxit expose integration credentials and authentication tokens across thousands of corporate clients."
     },
     {
       "topic": "Quantum Computing",
-      "title": "Superconducting Transmon Qubit Chips",
-      "crux": "Superconducting transmon processors use non-linear Josephson junctions operating at cryogenic temperatures to isolate quantum energy states. These states act as qubits capable of executing quantum logic gates with low phase noise.",
-      "whyItMatters": "India's rapid deployment of domestic superconducting quantum processors requires cyber units to monitor national quantum infrastructure security and prepare for post-quantum cryptographic transitions."
+      "title": "Photonic Entropy Sources",
+      "crux": "Photonic quantum entropy sources harness quantum mechanical light properties to generate true, unpredictable random numbers critical for cryptographic key creation.",
+      "whyItMatters": "Standardization of validated quantum entropy hardware is essential to protect post-quantum algorithms from deterministic key prediction."
     },
     {
       "topic": "Tech Launches",
-      "title": "Algorithmic Usage Limits & Safety Controls",
-      "crux": "Platform-enforced safety controls utilize automated background timers, account age verification tags, and content filtering algorithms to restrict continuous user engagement and restrict access to high-risk algorithmic recommendation feeds.",
-      "whyItMatters": "Understanding mandatory platform safety features assists officers during investigations involving minor exploitation, cyberbullying, or digital extortion on social networks."
+      "title": "Enterprise AI Model Localization",
+      "crux": "Enterprise AI model deployment involves hosting tailored large language models within national cloud regions to comply with local data sovereignty laws and lower latency.",
+      "whyItMatters": "Global tech firms launching localized AI platforms in India face regulatory scrutiny over underlying training weights and data privacy."
     }
   ],
   "items": [
     {
       "id": "crypto-1",
       "topic": "Cryptocurrency",
-      "headline": "NSA and CISA Demand Urgent Cryptographic Upgrades as AI Accelerates Encryption Phase-Out",
-      "summary": "U.S. defense agencies and NIST have issued updated guidance deprecating standard public-key signature systems years ahead of schedule. The decision follows disclosures that mathematical techniques enhanced by AI reduce the security margins of traditional asymmetric schemes, prompting immediate post-quantum migration mandates.",
-      "cyberAngle": "Indian cyber officers investigating long-term financial crimes must note that legacy digital signatures and encrypted communications may be vulnerable to retrospective decryption or key recovery sooner than anticipated.",
+      "headline": "Coinbase Attributes $87.5M Hack to Solana Deposit Logic Bug",
+      "summary": "Coinbase disclosed that an exploit targeting a deposit bug within Solana network integration led to the theft of $87.5 million in corporate funds. The exchange clarified that user accounts remained untouched while internal systems received security patches to fix the deposit verification logic.",
+      "cyberAngle": "Crucial for financial intelligence units to track cross-chain asset movement when exchange corporate funds are exploited via deposit logic errors.",
       "jargon": [
         {
-          "term": "Asymmetric Scheme Deprecation",
-          "plain": "The official phased retirement of cryptographic algorithms that use paired public and private keys because mathematical advances have rendered them unsafe."
+          "term": "Deposit Logic Bug",
+          "plain": "A flaw in an exchange's backend code that misinterprets incoming transaction confirmations, crediting balances without actual asset transfers."
         }
       ],
       "source": "CoinDesk",
-      "date": "31 Dec 2026",
-      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
+      "date": "01 Jan 2027",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
     },
     {
       "id": "crypto-2",
       "topic": "Cryptocurrency",
-      "headline": "Bitcoin Moves Above $51,000 as Liquidations Spike Following Quantum Security Debates",
-      "summary": "Bitcoin surpassed $51,000 while privacy-focused tokens saw increased trading volume. Market volatility drove over $350 million in short position liquidations across major derivatives exchanges following public discussions among core developers regarding post-quantum network upgrade proposals.",
-      "cyberAngle": "Large market liquidations often trigger surges in phishing campaigns, fraudulent trading bot offers, and account takeover attempts targeting retail crypto investors.",
+      "headline": "Ethereum Researcher Warns $500M at Risk from BN254 Curve Flaws",
+      "summary": "Ethereum researcher Justin Drake alerted the crypto community to withdraw funds from privacy protocols relying on the BN254 elliptic curve, estimating over $500 million is at risk of exploitation due to accelerating mathematical breakthroughs.",
+      "cyberAngle": "Provides law enforcement with actionable foresight on privacy protocol vulnerabilities frequently targeted by nation-state hacker groups.",
       "jargon": [
         {
-          "term": "Short Position Liquidation",
-          "plain": "The automatic forced closure of leveraged sell orders by a crypto exchange when market prices rise above a trader's margin threshold."
+          "term": "BN254 Elliptic Curve",
+          "plain": "A specific cryptographic mathematical curve used to secure zero-knowledge proofs and privacy-focused blockchain protocols."
         }
       ],
-      "source": "CoinDesk",
-      "date": "31 Dec 2026",
-      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+      "source": "Cointelegraph",
+      "date": "01 Jan 2027",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "id": "crypto-3",
       "topic": "Cryptocurrency",
-      "headline": "Bitcoin Core Developers Update Waystone Quantum Upgrade Proposal to Address Vulnerabilities",
-      "summary": "Bitcoin developers revised the Waystone quantum migration proposal to achieve consensus on wallet key transitions. The update balances backward compatibility for older script addresses with new quantum-resistant signature options following federal warnings about public-key security risks.",
-      "cyberAngle": "Understanding changes in Bitcoin address structures helps forensic analysts accurately interpret transaction outputs when tracing assets transferred across upgraded blockchain nodes.",
+      "headline": "Serial Hacker Linked to 19 Incidents Financing Bittensor Attack",
+      "summary": "Blockchain intelligence firm Arisk linked the recent $36 million TAO token hack against Bittensor to an attacker wallet tied to 19 distinct exploits since September. Funds from previous breaches were used to finance gas fees and attack execution vectors.",
+      "cyberAngle": "Enables cyber investigators to map persistent threat actor clusters by tracing gas-funding wallet addresses across multiple exploits.",
       "jargon": [
         {
-          "term": "Backward Compatibility Script",
-          "plain": "A protocol design that allows newer transaction formats to function alongside older, legacy wallet rules on the same network."
+          "term": "Attack Execution Vector",
+          "plain": "The specific technical path or method used by a hacker to breach a system or execute a malicious smart contract."
         }
       ],
-      "source": "CoinDesk",
-      "date": "31 Dec 2026",
-      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+      "source": "Cointelegraph",
+      "date": "01 Jan 2027",
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "id": "crypto-4",
       "topic": "Cryptocurrency",
-      "headline": "Coinbase Traces $87.5 Million Corporate Fund Theft to Solana Deposit Architecture Bug",
-      "summary": "Coinbase clarified that a recent $87.5 million loss involved corporate treasury assets stolen due to a logic vulnerability in how its deposit system validated Solana transactions. The exchange confirmed customer balances remained unaffected while internal deposit handling logic was remediated.",
-      "cyberAngle": "Highlights the necessity of reviewing smart contract deposit validation logic during corporate cyber incident responses involving centralized exchanges and high-throughput blockchains.",
+      "headline": "Bitcoin Developers Update Waystone Proposal Amid Post-Quantum Debates",
+      "summary": "Bitcoin core contributors revised the Waystone quantum upgrade proposal to transition network signatures away from vulnerable public key formats while maintaining developer consensus on backward compatibility requirements.",
+      "cyberAngle": "Helps digital forensics teams anticipate changes in transaction structure and signature verification protocols on the Bitcoin ledger.",
       "jargon": [
         {
-          "term": "Deposit Validation Logic",
-          "plain": "The code used by an exchange to verify that incoming blockchain transactions are genuine before crediting funds to an account."
+          "term": "secp256k1",
+          "plain": "The specific elliptic curve cryptographic algorithm used by Bitcoin to generate public-private key pairs."
         }
       ],
       "source": "CoinDesk",
-      "date": "31 Dec 2026",
-      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+      "date": "01 Jan 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
     },
     {
       "id": "crypto-5",
       "topic": "Cryptocurrency",
-      "headline": "Bittensor Founder Pledges User Reimbursement After $36 Million TAO Exploitation",
-      "summary": "Following an exploit that siphoned $36 million worth of TAO tokens from the decentralized AI platform Bittensor, its founder pledged full user reimbursement. Law enforcement and security teams recovered roughly $14 million in stolen assets while mainnet operations were temporarily suspended.",
-      "cyberAngle": "Useful case study for tracking stolen tokens across decentralized AI validation pools and coordinating multi-jurisdictional asset recovery efforts.",
+      "headline": "US Agencies Demand Urgent Migration Away from Vulnerable Encryption",
+      "summary": "Led by the NSA, U.S. federal agencies issued an urgent call to phase out legacy public-key encryption schemes as quantum computing and AI-assisted mathematical tools shorten expected breakage timelines.",
+      "cyberAngle": "Highlights the necessity for law enforcement agencies to audit their encrypted communication channels and stored digital evidence formats.",
       "jargon": [
         {
-          "term": "Mainnet Suspension",
-          "plain": "The deliberate pausing of a primary blockchain network to prevent further unauthorized transfers during a security incident."
+          "term": "Public-Key Scheme",
+          "plain": "A cryptographic mechanism using a mathematically linked pair of keys—one public for encryption, one private for decryption."
         }
       ],
       "source": "CoinDesk",
-      "date": "31 Dec 2026",
-      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack"
+      "date": "01 Jan 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
     },
     {
       "id": "crypto-6",
       "topic": "Cryptocurrency",
-      "headline": "Indian Enforcement Agencies Target CoinSwitch in $5 Billion Crypto Forex Probe",
-      "summary": "Indian authorities named crypto platform CoinSwitch in a $5 billion foreign exchange regulatory investigation. Investigators are analyzing cross-border remittance mechanisms, compliance with foreign exchange laws, and domestic asset movement across registered crypto entities.",
-      "cyberAngle": "Directly relevant for Indian Cyber Crime Branch officers handling financial intelligence, cross-border remittance tracking, and VASP regulatory compliance investigations.",
+      "headline": "Bittensor Founder Pledges User Reimbursement Following $36M Heist",
+      "summary": "Following a $36 million exploit of the TAO network, Bittensor's founder committed to fully compensating impacted account holders while security engineers perform formal code audits of operational protocol bridges.",
+      "cyberAngle": "Useful context when dealing with victim complaints arising from decentralized AI platform hacks and assessing restitution claims.",
       "jargon": [
         {
-          "term": "Cross-Border Remittance Protocol",
-          "plain": "The financial rules and technical channels governing the transfer of money or digital assets between different countries."
+          "term": "Formal Code Audit",
+          "plain": "An exhaustive mathematical analysis of software code to prove the absence of specific security vulnerabilities."
         }
       ],
       "source": "CoinDesk",
-      "date": "31 Dec 2026",
-      "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation"
+      "date": "01 Jan 2027",
+      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack"
     },
     {
       "id": "crypto-7",
       "topic": "Cryptocurrency",
-      "headline": "European Exchanges Restrict Trading and Withdrawals Ahead of Strict Tax Deadlines",
-      "summary": "Major European cryptocurrency exchanges have begun restricting user accounts that have not completed updated tax compliance disclosures. Users face withdrawal limits and trading freezes as platforms align with mandatory regional reporting directives.",
-      "cyberAngle": "Account freezes on foreign exchanges frequently drive cybercriminals to seek peer-to-peer (P2P) off-ramps and unauthorized Indian payment gateways.",
+      "headline": "Crypto Exchanges Impose EU Trading Limits Ahead of Tax Mandate",
+      "summary": "Major cryptocurrency exchanges operating within the European Union began restricting trading and withdrawal functionalities for accounts failing to meet pending tax identity disclosure mandates.",
+      "cyberAngle": "Informs investigators on evolving international KYC compliance standards, making cross-border VASP subpoenas more effective.",
       "jargon": [
         {
-          "term": "Tax Reporting Directive",
-          "plain": "Government regulations requiring financial platforms to automatically collect and share user identity and transaction data with revenue authorities."
+          "term": "VASP Disclosure Mandate",
+          "plain": "Regulatory rules obligating Virtual Asset Service Providers to share customer transaction and identity records with tax authorities."
         }
       ],
       "source": "CoinDesk",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
     },
     {
       "id": "crypto-8",
       "topic": "Cryptocurrency",
-      "headline": "South Korea Blocks Naver’s $11.3 Billion Takeover of Upbit Parent Entity",
-      "summary": "Regulators in South Korea officially blocked tech giant Naver's acquisition of the parent company behind Upbit, citing financial concentration risks and anti-competitive market concerns across the domestic digital asset exchange ecosystem.",
-      "cyberAngle": "Demonstrates strict regulatory scrutiny over exchange ownership structures, valuable context when coordinating cross-border legal requests involving Korean exchanges.",
+      "headline": "South Korea Blocks $11.3B Acquisition of Upbit Parent Firm",
+      "summary": "South Korean regulatory authorities formally blocked internet giant Naver from completing an $11.3 billion acquisition of Dunamu, the parent company of Upbit, citing financial concentration and monopoly risks.",
+      "cyberAngle": "Provides macro intelligence on market oversight shifts impacting major global exchanges used in international financial fraud investigations.",
       "jargon": [
         {
           "term": "Market Concentration Risk",
-          "plain": "The danger posed to financial stability when a single commercial entity gains dominant control over major digital asset services."
+          "plain": "The economic danger arising when a single corporate entity controls a disproportionately large share of financial infrastructure."
         }
       ],
       "source": "CoinDesk",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
     },
     {
       "id": "crypto-9",
       "topic": "Cryptocurrency",
-      "headline": "Ethereum Researcher Flags Unverified AI Attack Method Targeting Elliptic Curves",
-      "summary": "An Ethereum Foundation researcher presented theoretical work suggesting AI-accelerated algorithms could solve discrete logarithms on select elliptic curves faster than conventional models. While no immediate threat to mainnet keys exists, developers are expediting post-quantum validator signature roadmaps.",
-      "cyberAngle": "Provides technical context for cyber investigators assessing claims of wallet cracking versus standard credential theft in stolen funds complaints.",
+      "headline": "XRP Ledger Foundation Faces Ethics Governance Dispute",
+      "summary": "Community members submitted a formal governance query to the XRP Ledger Foundation requesting explicit rules prohibiting key validators from maintaining ties to automated trading applications plagued by network spam.",
+      "cyberAngle": "Relevant for assessing validator reliability and potential insider manipulation when tracing transaction finality on public ledgers.",
       "jargon": [
         {
-          "term": "Discrete Logarithm Problem",
-          "plain": "A complex mathematical challenge that forms the foundation of key security in public-key cryptography."
+          "term": "Trusted Validator",
+          "plain": "A designated network node tasked with verifying transaction batches and agreeing on ledger state transitions."
         }
       ],
-      "source": "Cointelegraph",
-      "date": "31 Dec 2026",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography"
+      "source": "CoinDesk",
+      "date": "01 Jan 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps"
     },
     {
       "id": "crypto-10",
       "topic": "Cryptocurrency",
-      "headline": "U.S. Enacts Law Restricting Prediction Market Contracts on Conflict and Mortality",
-      "summary": "New legislation signed into law prohibits prediction market platforms from offering wagers tied to military conflicts, political violence, or human mortality. The law follows regulatory scrutiny over high-stakes wagers placed prior to international military actions.",
-      "cyberAngle": "Useful reference when evaluating illegal online gambling operations, insider trading schemes, and unregulated derivative betting platforms operating across jurisdictions.",
+      "headline": "Latvia Becomes EU Crypto Hub Amid Polish Regulatory Stalemate",
+      "summary": "Latvian financial regulators report a surge in crypto enterprise licensing applications from Polish firms seeking operational compliance under MiCA frameworks due to legislative delays in Poland.",
+      "cyberAngle": "Assists officers in identifying regulatory jurisdictions when sending Mutual Legal Assistance Requests (MLAT) to European exchanges.",
       "jargon": [
         {
-          "term": "Prediction Contract",
-          "plain": "A financial derivative allowing users to trade shares based on the outcome of future real-world events."
+          "term": "Passporting Privilege",
+          "plain": "A legal provision allowing a financial institution licensed in one EU member state to operate across all EU nations."
         }
       ],
       "source": "Cointelegraph",
-      "date": "31 Dec 2026",
-      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
+      "date": "01 Jan 2027",
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "id": "blockchain-1",
       "topic": "Blockchain",
-      "headline": "EIP-7702 Upgrade Introduces Smart Wallet Delegation for Ethereum Accounts",
-      "summary": "Ethereum's EIP-7702 framework enables traditional Externally Owned Accounts to temporarily acquire smart contract capabilities during execution. This allows gas fee sponsorship, batching multiple transactions into one, and upgraded security permissions without requiring permanent account migration.",
-      "cyberAngle": "Crucial for blockchain forensic analysts, as EIP-7702 transactions allow malicious actors to execute multi-step asset drains within a single transaction call.",
+      "headline": "Chainalysis Reports Record $10B Crypto Theft Driven by AI Threats",
+      "summary": "Chainalysis released its annual crypto crime metrics, revealing global stolen funds exceeded $10 billion in 2026. Loss amounts doubled year-over-year, propelled by state-sponsored cyber operations and AI-automated vulnerability exploitation.",
+      "cyberAngle": "Essential benchmark data for law enforcement leadership to justify dedicated cyber crime branch budgets and automated tracing tooling.",
       "jargon": [
         {
-          "term": "Gas Fee Sponsorship",
-          "plain": "A mechanism allowing a third party to pay the transaction execution fee on behalf of a user's wallet."
+          "term": "Automated Vulnerability Exploitation",
+          "plain": "Using programmatic scripts or AI models to continuously scan networks and execute attacks without manual intervention."
         }
       ],
-      "source": "Chainalysis",
-      "date": "31 Dec 2026",
-      "url": "https://www.chainalysis.com/blog/eip-7702-account-abstraction-ethereum-eoas/"
+      "source": "Blog - Chainalysis",
+      "date": "01 Jan 2027",
+      "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
     },
     {
       "id": "blockchain-2",
       "topic": "Blockchain",
-      "headline": "EU 22nd Sanctions Package Blacklists KuCoin and Central Asian Crypto Exchanges",
-      "summary": "The European Union issued its 22nd sanctions package, enforcing transaction bans against major digital asset platforms including KuCoin and several Kyrgyzstan-based crypto operators accused of facilitating illicit shadow banking and sanctions evasion networks.",
-      "cyberAngle": "Assists officers in identifying sanctioned exchange platforms commonly used by ransomware groups and money mules to obscure cross-border money trails.",
+      "headline": "EU 22nd Sanctions Package Blacklists KuCoin and Foreign Crypto Providers",
+      "summary": "The European Union enacted its 22nd sanctions package targeting Russian financial networks, imposing direct transaction bans on crypto exchange KuCoin and multiple Kyrgyzstan-based financial intermediaries.",
+      "cyberAngle": "Directly impacts sanction-screening protocols for cyber crime units investigating international ransomware payouts.",
       "jargon": [
         {
-          "term": "Sanctions Transaction Ban",
-          "plain": "A legal prohibition preventing financial institutions and citizens from interacting with targeted crypto services."
+          "term": "Transaction Ban",
+          "plain": "A regulatory prohibition blocking regulated entities from processing any financial transfers with listed targets."
         }
       ],
-      "source": "Chainalysis",
-      "date": "31 Dec 2026",
+      "source": "Blog - Chainalysis",
+      "date": "01 Jan 2027",
       "url": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/"
     },
     {
       "id": "blockchain-3",
       "topic": "Blockchain",
-      "headline": "Global Crypto Theft Exceeds $10 Billion Driven by Nation-State and AI-Assisted Attacks",
-      "summary": "Chainalysis reported annual crypto theft surpassing $10 billion in 2026, marking a 100% year-over-year increase. The report highlights sophisticated exploits by state-sponsored cyber units, automated smart contract scanning, and AI-driven social engineering campaigns.",
-      "cyberAngle": "Highlights macro threat trends and the growing sophistication of automated tools used in high-value cryptocurrency thefts.",
+      "headline": "$30B in Vulnerable Bitcoin Transferred Following Security Advisories",
+      "summary": "On-chain telemetry indicates over $30 billion in Bitcoin moved out of legacy, quantum-vulnerable address formats over a single week across 610,000 distinct transactions following public cryptographic warnings.",
+      "cyberAngle": "Helps blockchain analysts differentiate between legitimate post-quantum wallet migrations and suspicious mixing activity.",
       "jargon": [
         {
-          "term": "Automated Smart Contract Scanning",
-          "plain": "Using software scripts to rapidly analyze published blockchain code to find and exploit code flaws automatically."
+          "term": "Legacy Address Format",
+          "plain": "Older Bitcoin public address structures (such as P2PKH) that expose public keys directly on-chain upon spending."
         }
       ],
-      "source": "Chainalysis",
-      "date": "31 Dec 2026",
-      "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+      "source": "Blog - Chainalysis",
+      "date": "01 Jan 2027",
+      "url": "https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/"
     },
     {
       "id": "blockchain-4",
       "topic": "Blockchain",
-      "headline": "$30 Billion in Vulnerable Bitcoin Transferred to Safer Addresses Following Advisory",
-      "summary": "Over $30 billion in Bitcoin held in legacy pay-to-public-key addresses was transferred to post-quantum safe script formats across 610,000 transactions within days of federal warnings regarding AI-driven cryptanalysis risks.",
-      "cyberAngle": "Large-scale asset movements generate significant on-chain noise; forensic investigators must distinguish legitimate wallet hygiene from laundering movements.",
+      "headline": "Thai Police and Global Partners Target Southeast Asian Scam Hubs",
+      "summary": "The Royal Thai Police Anti-Cyber Scam Center, in coordination with foreign law enforcement and Chainalysis, launched 'Operation Disruption Week' to infiltrate syndicate compounds operating pig-butchering operations across Southeast Asia.",
+      "cyberAngle": "Provides operational frameworks for Indian police investigating cross-border job scam rackets luring victims into offshore compounds.",
       "jargon": [
         {
-          "term": "Legacy Script Address",
-          "plain": "An early Bitcoin address format that exposes the owner's public key directly on the public ledger."
+          "term": "Syndicate Compound",
+          "plain": "A physical complex housing forced-labor operators conducting organized online financial fraud operations."
         }
       ],
-      "source": "Chainalysis",
-      "date": "31 Dec 2026",
-      "url": "https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/"
+      "source": "Blog - Chainalysis",
+      "date": "01 Jan 2027",
+      "url": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/"
     },
     {
       "id": "blockchain-5",
       "topic": "Blockchain",
-      "headline": "Royal Thai Police and International Partners Target Southeast Asian Scam Compounds",
-      "summary": "Operation Disruption Week saw Thai law enforcement partner with international agencies to disrupt transnational cyber scam compounds in Southeast Asia. The operation targeted call-center fraud syndicates and mapped associated cryptocurrency money muling channels.",
-      "cyberAngle": "Directly applicable to Indian law enforcement investigating 'Digital Arrest' and investment scams orchestrated from scam compounds in Thailand, Myanmar, and Cambodia.",
+      "headline": "Crystal Intelligence Launches AI Virtual Cryptographic Investigator",
+      "summary": "Crystal Intelligence announced 'Ask Crystal', an artificial intelligence workspace designed to automate complex blockchain tracing, entity clustering, and suspicious activity report generation for cyber investigators.",
+      "cyberAngle": "Enhances the analytical efficiency of cyber crime branch officers during large-scale crypto transaction mapping.",
       "jargon": [
         {
-          "term": "Scam Compound Infrastructure",
-          "plain": "Physical facilities housing forced-labor call-center syndicates operating large-scale online fraud operations."
+          "term": "Entity Clustering",
+          "plain": "Algorithmic grouping of individual blockchain addresses believed to be controlled by the same single entity."
         }
       ],
-      "source": "Chainalysis",
-      "date": "31 Dec 2026",
-      "url": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/"
+      "source": "FF News",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPODFiYnFRQ2VvUzlYaE1wcHR3Yk5iamNNWVQzMDV4aDBNazExTS05bVdQTC1aeHpuMmVQY0xKaEExaHFxMFZ3TGJtREMwei1kaGFuYjlDdjBOUHkycFhvVkp6UGxxa3dzNUdhZ1haSlFQRnJraVp5STM0bTFGMUg5SUEwblZrNFJNcjBfZ2dzZndfYVc0eTFUWmoxSkpPOHhlT1hVTlZIbnUxQXljUTJ6Tw?oc=5"
     },
     {
       "id": "blockchain-6",
       "topic": "Blockchain",
-      "headline": "Spanish Anti-Terrorism Agency Expands Public Sector Crypto Investigation Capacity",
-      "summary": "Spain's Intelligence Center Against Terrorism and Organized Crime completed comprehensive training programs designed to bolster public sector capabilities in tracking illicit cryptocurrency flows, seized wallet forensics, and on-chain intelligence gathering.",
-      "cyberAngle": "Offers a benchmark for Indian state cyber cells seeking to build specialized crypto-crime investigative units and internal forensic capacity.",
+      "headline": "Decyfr Begins Public Campaign Clarifying Tracing vs Asset Recovery",
+      "summary": "Decyfr initiated an educational campaign clarifying that on-chain cryptographic attribution is distinct from physical fund recovery, managing public expectations regarding legal asset freezing processes.",
+      "cyberAngle": "Useful for officers managing victim expectations during police statement recordation regarding wallet freezing timelines.",
       "jargon": [
         {
-          "term": "Seized Wallet Forensics",
-          "plain": "The technical procedure of safely taking custody of, analyzing, and transferring digital assets seized during criminal investigations."
+          "term": "Cryptographic Attribution",
+          "plain": "The process of linking an anonymous on-chain wallet address to a real-world person or corporate entity."
         }
       ],
-      "source": "Chainalysis",
-      "date": "31 Dec 2026",
-      "url": "https://www.chainalysis.com/blog/spain-public-sector-crypto-crime-investigation-training/"
+      "source": "TradingView",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMmhvNFdYYS1MdWRSRWNpZVV0MUN2ZDg3VGpPdHB0OEkxTmw0SFZ3MDFnaDJUYVFOYmc3Nmp6YmtnYjVSdkYtTHdrOGZBOGZGUDJTRm5aZGNBWlkxYTVKUTJaZlY0R1pZYl9sQmdjdkFaNlRzdFBpM2RtSjVJb0lyQWlCbndkVnlQUV9UbklsQkNPMWZ5cXdXM2Y5WW1UZHk5RVY2dWNwQnRha2V0Mjc5RGVGM0hJaHBJa2ZGUFJ1aFRXRnVRckpNSXZsV1VkaG1WVUZvS1BQWE1iSHBwMkR0cDNJWi1ONzA?oc=5"
     },
     {
       "id": "blockchain-7",
       "topic": "Blockchain",
-      "headline": "Industry Campaign Emphasizes Distinction Between Blockchain Tracing and Fund Recovery",
-      "summary": "Decyfr launched a public advisory initiative aimed at managing victim expectations by distinguishing digital asset ledger tracing from actual physical asset recovery. The campaign details legal jurisdictional barriers, coin mixing techniques, and exchange freezes.",
-      "cyberAngle": "Extremely valuable for framing victim communication protocols and setting realistic operational expectations during NCRP complaint intake.",
+      "headline": "North Korea Suspected in Record $6.36B Exchange Intrusion",
+      "summary": "TRM Labs published investigative findings attributing a historical $6.36 billion exchange heist to state-sponsored North Korean actors who compromised internal private key management modules.",
+      "cyberAngle": "Underlines the threat of high-tier APT actors using complex laundering chains to convert stolen crypto into usable fiat currency.",
       "jargon": [
         {
-          "term": "Coin Mixing Technique",
-          "plain": "Software services that pool and scramble cryptocurrency from multiple users to hide transaction history."
+          "term": "Key Management Module",
+          "plain": "A secure hardware or software system dedicated to generating, storing, and managing cryptographic keys."
         }
       ],
-      "source": "TradingView",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV_5cUxOMmhvNFdYYS1MdWRSRWNpZVV0MUN2ZDg3VGpPdHB0OEkxTmw0SFZ3MDFnaDJUYVFOYmc3Nmp6YmtnYjVSdkYtTHdrOGZBOGZGUDJTRm5aZGNBWlkxYTVKUTJaZlY0R1pZYl_sBmdjvAZ6VHN0UGkzZG1KNUlvSXJBaUJud2RWeVBRX1RuSWxCQ08xZnlxd1czZjlZbVRkeTlFVjZ1Y3BCdGFrZXQyNzlEZUYzSElocElrZkZPUnVoVFdGdVFySk1JdmxXVWRobVZVRm9LUFBYTWJIcHAyRHRwM0laLU43g?oc=5"
+      "source": "TRM Labs",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzVFd2Y4VVJPaEdVQUNDa3RZTTBvM3ZlNGNldDBkXzNzZUpLdWkwdW5GNktYenRUZUZ6OGdoUHRic29CSXY2VS1EVXUySy1EUWppVU5tcVFJVFh6R3Nfd05ndk1OVUIzX3hPbkdncUUwRTA4MWJkS3BJb3ZIY01MVWRQdHZYcjBGWWROclVZSDVIMEgyR1dTZ2VkbXR6NG8xQlhQTmRRTzdhQUJ3RGM5LXRDbnhWREFsUGc?oc=5"
     },
     {
       "id": "blockchain-8",
       "topic": "Blockchain",
-      "headline": "Glass Box Methodology Proposed to Enhance Auditable Blockchain Attribution",
-      "summary": "TRM Labs introduced a 'Glass Box' attribution framework designed to provide transparent, verifiable evidence chains for on-chain wallet clustering. The approach allows law enforcement agencies to audit automated machine learning attribution models presented in court.",
-      "cyberAngle": "Provides evidentiary support when defense attorneys challenge proprietary blockchain analysis software outputs in criminal trials.",
+      "headline": "EIP-7702 Upgrade Introduces Temporary Smart Wallet Capabilities",
+      "summary": "Ethereum implemented EIP-7702, enabling traditional externally owned accounts to execute contract code temporarily during single-transaction execution blocks, enhancing account security controls.",
+      "cyberAngle": "Critical for forensic investigators to understand when analyzing complex multi-call Ethereum transactions.",
       "jargon": [
         {
-          "term": "Wallet Clustering Evidence",
-          "plain": "Combining multiple digital wallet addresses into a single criminal identity based on transactional behavior."
+          "term": "Multi-Call Transaction",
+          "plain": "An Ethereum transaction that bundles multiple actions into a single atomic execution step."
         }
       ],
-      "source": "TRM Labs",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yV3dPNXk3amRZb2RzRHF6T19KbEdta0FxMDFET3Fpci1HVFBHY3ZiT21Ic2VlbXcyVWx6bUMwV1Z5WDY0eTh3RTlhcFdUSVFDLVhXWDQtc0RnTVBqZVBwd1ExYmZsT2xfbmQxSEZ2S2ZqZw?oc=5"
+      "source": "Blog - Chainalysis",
+      "date": "01 Jan 2027",
+      "url": "https://www.chainalysis.com/blog/eip-7702-account-abstraction-ethereum-eoas/"
     },
     {
       "id": "blockchain-9",
       "topic": "Blockchain",
-      "headline": "Annual Forensics Report Highlights $154 Billion in Illicit On-Chain Volume",
-      "summary": "A comprehensive 2026 blockchain forensics overview reported $154 billion in total illicit cryptocurrency transactions globally. The report detailed major exchange intrusions, decentralised finance exploits, and high-frequency mule account networks.",
-      "cyberAngle": "Offers macro data points for police leadership preparing budget requests for specialized chain analysis tooling and technical training.",
+      "headline": "Courts Establish Admissibility Standards for On-Chain Evidence",
+      "summary": "TRM Labs detailed legal precedence frameworks adopted by global courts validating on-chain forensic attribution maps and automated cluster diagrams as primary evidence in asset forfeiture trials.",
+      "cyberAngle": "Provides Indian police officers with structural guidance on presenting blockchain tracing reports acceptable under Indian Evidence Act rules.",
       "jargon": [
         {
-          "term": "Illicit On-Chain Volume",
-          "plain": "The total monetary value of cryptocurrency sent or received by addresses linked to identified criminal activity."
+          "term": "Evidentiary Chain of Custody",
+          "plain": "The chronological documentation proving that digital evidence was collected, transferred, and analyzed without tampering."
         }
       ],
-      "source": "CoinLaw",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV_5cUxObzB3WTNhcFhzeDM0SHd1WDFPTkl1cDNHbjdtRXFQc09BdGRaYWI3T1Y3eHVwcWFRVTZTczhHOTFMdkFYRldhN1JtNFFYaExsUFJRRVdyR2FEb09KQ2RsWHEyUDRpWGh3QWdCQmtKb0c5VXowZW9acFI5Tm9zWVBHblhn?oc=5"
+      "source": "TRM Labs",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2p5bUFOZnFzOHlkUFhTVFlVUUtVaHlPMmhoLUpWa0VRUXpPbzlqakRtV3pxbVBDV1RpY1R6Ym5Yc21wVC1aMW5iM21fZmdJcUxmUWF1MkFYUkNwME55Sm1tV05JNXNMc1RmWXg2bHhRYkU1blh5S0hJakxNd0lzODAzT1lLSll1bkRrbEg3cTZLeTE0UzMzN2pDb1Nrdw?oc=5"
     },
     {
       "id": "blockchain-10",
       "topic": "Blockchain",
-      "headline": "TRM Labs Analyzes Mega-Heist Tracking Protocols Following Massive Exchange Exploits",
-      "summary": "Forensic research into state-sponsored mega-heists details the rapid dispersal of stolen funds across cross-chain bridges, automated swap services, and non-KYC off-ramps, underscoring the necessity of real-time multi-chain monitoring.",
-      "cyberAngle": "Critical for understanding how high-profile threat actors execute instant token conversions to bypass exchange blacklists.",
+      "headline": "Family Law Firms Utilize Blockchain Forensics in Asset Disputes",
+      "summary": "Legal reporting highlights a sharp increase in civil litigants hiring crypto forensic examiners to uncover undisclosed offshore crypto wallets during matrimonial asset distribution proceedings.",
+      "cyberAngle": "Demonstrates the expanding domestic adoption of wallet tracing techniques beyond criminal prosecutions into civil asset investigations.",
       "jargon": [
         {
-          "term": "Cross-Chain Dispersal",
-          "plain": "Splitting and routing stolen funds across multiple distinct blockchain networks to evade tracking software."
+          "term": "Offshore Non-Custodial Wallet",
+          "plain": "A private crypto wallet managed directly by a user without third-party intermediary oversight or jurisdictional registration."
         }
       ],
-      "source": "TRM Labs",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV_5cUxNbzVFd2Y4VVJPaEdVQUNDa3RZTTBvM1ZlNGNldDBkXzNzZUpLdWkwdW5GNktYenRUZUZ6OGdoUHRic29CSXY2VS1EVXUySy1EUWppVU5tcVFJVFh6R3Nfd05ndk1OVUIzX3hPbkdncUUwRTA4MWJkS3BJb3ZIY01MVWRQdHZYcjBGWWROclVZSDVIMEgyR1dTZ2VkbXR6NG8xQlhQTmRRTzdhQUJ3RGM5LXRDbnhWREFsUGc?oc=5"
+      "source": "Law.com",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU1FmVjQ0dDM4amc2VE5XdFhHM3RBYzlpanVwM3BwbWJQSzFGYVRfdVhPMnpWeDBfTkl5M0tqOVRENHZSTTlpVW1mTUhHTnU4bHNNMDRJeUxSQjRJdnY4bzg3OUdJWkdnZE51QVk5SGhtLWpHWGZSalkyUkQ5QWlqVWpHQVM1ZGdDZXBuUkNMMVdrNWdVWXVYTmxZUWNZMXFGY2ZvRERVTVlwRVJ1TWc0MTdqR25sbVR0S3NQa2VoTEZsYTFvOHdUUTJNU21nQ1RPWUNxZUVxVDBDcHZfS3VCQXliSWZqdHFWUy1ha0FlUldnSE9DclpaZ091eHpJQ2FXb2F0MThR?oc=5"
     },
     {
       "id": "tech-1",
       "topic": "Technology",
-      "headline": "Investigation Questions Retail Fairness on Derivatives Prediction Platforms",
-      "summary": "A detailed investigation into retail prediction market platforms revealed that institutional traders and automated algorithmic bots hold significant structural edges over average retail users, prompting regulatory review over platform order-matching fairness.",
-      "cyberAngle": "Relevant for cyber teams investigating complaints regarding rigged online trading apps and deceptive binary option platforms.",
+      "headline": "Year-End Retrospective Details Critical 2026 Infrastructure Breaches",
+      "summary": "A year-end security analysis cataloged 2026's most severe cyber incidents, highlighting major federal agency intrusions, municipal power grid disruptions, and extensive consumer database exfiltrations executed by advanced threat groups.",
+      "cyberAngle": "Serves as an essential reference for reviewing critical national infrastructure (CNI) incident response protocols.",
       "jargon": [
         {
-          "term": "Order-Matching Latency",
-          "plain": "The microsecond delay between submitting a trade order and its execution on an electronic exchange."
+          "term": "Critical Infrastructure Intrusion",
+          "plain": "Unauthorized operational access gained by hackers into physical control systems like power grids or water facilities."
         }
       ],
       "source": "TechCrunch",
-      "date": "31 Dec 2026",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+      "date": "01 Jan 2027",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
     },
     {
       "id": "tech-2",
       "topic": "Technology",
-      "headline": "2026 Cybersecurity Review Details Major Infrastructure Outages and AI Exploits",
-      "summary": "A year-end analysis outlined the most severe cyber incidents of 2026, including municipal database breaches, critical infrastructure disruptions caused by faulty software updates, and widespread API data scraping attacks.",
-      "cyberAngle": "Helps cyber officers review emerging threat vectors across municipal public utilities and government infrastructure.",
+      "headline": "Frontier AI Systems Generate Novel Mathematical Formulations",
+      "summary": "Computer science researchers report that advanced artificial intelligence models are constructing unfamiliar mathematical proofs and algorithms that challenge traditional verification methods, raising new validation and safety audit challenges.",
+      "cyberAngle": "Highlights potential risks where AI-generated novel logic could bypass conventional static code security analyzers.",
       "jargon": [
         {
-          "term": "API Data Scraping",
-          "plain": "Using automated scripts to extract vast amounts of structured data from web application programming interfaces."
+          "term": "Static Code Security Analyzer",
+          "plain": "A software tool that inspects source code for security vulnerabilities without executing the program."
         }
       ],
       "source": "TechCrunch",
-      "date": "31 Dec 2026",
-      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+      "date": "01 Jan 2027",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     },
     {
       "id": "tech-3",
       "topic": "Technology",
-      "headline": "Leaked Audio Reveals Private Concerns Over Rapid AI Capability Advancement",
-      "summary": "Leaked recordings from internal tech industry briefings revealed stark contrasts between public corporate safety statements and executive assessments regarding the speed at which autonomous AI systems could outpace human oversight.",
-      "cyberAngle": "Useful background when assessing insider threat risks and safety guardrail evasions within AI development firms.",
+      "headline": "Judiciary Rejects Claims That Prediction Markets Exclude Gambling",
+      "summary": "Appellate courts repeatedly rejected arguments from prediction market operators asserting that event-based binary contracts do not constitute illegal gambling, upholding state-level regulatory enforcement authority.",
+      "cyberAngle": "Informs cyber crime officers monitoring illegal online betting platforms attempting to operate under the guise of prediction markets.",
       "jargon": [
         {
-          "term": "Autonomous Safety Guardrail",
-          "plain": "Hardcoded rules designed to prevent an AI model from executing unsafe or unauthorized operations."
+          "term": "Binary Event Contract",
+          "plain": "A financial derivative allowing traders to bet strictly on a 'yes' or 'no' outcome of a future event."
         }
       ],
-      "source": "TechCrunch",
-      "date": "31 Dec 2026",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      "source": "Ars Technica",
+      "date": "01 Jan 2027",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
     },
     {
       "id": "tech-4",
       "topic": "Technology",
-      "headline": "State Courts Reject Prediction Market Claims of Offering Non-Gambling Contracts",
-      "summary": "Multiple state courts dismissed claims by digital event-contract platforms arguing their products do not constitute gambling. Judges ruled that betting on athletic or real-world events via digital tokens falls under established state gaming regulations.",
-      "cyberAngle": "Assists officers in applying local gambling and gaming acts to unauthorized sports betting apps operating under tech disguises.",
+      "headline": "Consumer Discontent Grows Over Remote Appliance Software Locks",
+      "summary": "Consumer advocacy reports outline growing resistance against smart device manufacturers that lock physical appliance functionalities behind remote cloud software updates or mandatory subscription models.",
+      "cyberAngle": "Relevant to IoT device forensics where remote manufacturer bricking can impede digital evidence extraction.",
       "jargon": [
         {
-          "term": "Event-Contract Platform",
-          "plain": "A digital service allowing users to wager money on binary outcomes of real-world occurrences."
+          "term": "IoT Firmware Locking",
+          "plain": "Restricting software features on hardware devices via mandatory remote server authentication checks."
         }
       ],
       "source": "Ars Technica",
-      "date": "31 Dec 2026",
-      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+      "date": "01 Jan 2027",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
     },
     {
       "id": "tech-5",
       "topic": "Technology",
-      "headline": "Industry Analysts Forecast Shift in AI Model Compute Costs and Hardware Pricing",
-      "summary": "Market analysts predict that while consumer access to trained AI models will become cheaper in 2027, the underlying capital expenditure for training state-of-the-art frontier models will rise due to specialized chip demand.",
-      "cyberAngle": "Informs policy on regional compute infrastructure investments and potential cloud-resource theft targets.",
+      "headline": "Federal Inquiry Exposes Imbalances in Prediction Market Trading",
+      "summary": "A press investigation revealed that high-frequency institutional traders utilize high-speed data feeds to gain systematic edges over retail users on unregulated prediction market platforms.",
+      "cyberAngle": "Useful for financial crime teams investigating insider trading and front-running on non-traditional asset platforms.",
       "jargon": [
         {
-          "term": "Capital Expenditure Threshold",
-          "plain": "The high financial investment required to purchase physical servers and compute chips for AI model development."
+          "term": "High-Frequency Data Feed",
+          "plain": "Ultra-fast direct network connections allowing algorithms to receive market pricing milliseconds before standard users."
         }
       ],
       "source": "TechCrunch",
-      "date": "31 Dec 2026",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      "date": "01 Jan 2027",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
     },
     {
       "id": "tech-6",
       "topic": "Technology",
-      "headline": "Nvidia Capital Investment Strategy Focuses on Autonomous Robotics and AI Labs",
-      "summary": "A review of corporate investment data revealed Nvidia has funded over 100 technology startups since 2023, concentrating capital into autonomous robotics developers, cloud compute providers, and specialized enterprise AI software.",
-      "cyberAngle": "Provides context on ecosystem hardware dependencies for cyber investigations targeting hardware supply chains.",
+      "headline": "Internal AI Safety Concerns Contradict Public Corporate Statements",
+      "summary": "Leaked communications indicate AI leadership expressed grave private concerns regarding model alignment and uncontrolled automated tool usage, contradicting public marketing narratives.",
+      "cyberAngle": "Provides context on undisclosed vendor-side safety risks when law enforcement deploys commercial AI models for operational data analysis.",
       "jargon": [
         {
-          "term": "Ecosystem Hardware Dependency",
-          "plain": "The reliance of software and AI platforms on specialized hardware produced by a dominant manufacturer."
+          "term": "Model Alignment Gap",
+          "plain": "The deviation between an AI system's intended ethical behavior and its actual operational output."
         }
       ],
       "source": "TechCrunch",
-      "date": "31 Dec 2026",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      "date": "01 Jan 2027",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
       "id": "tech-7",
       "topic": "Technology",
-      "headline": "Automotive Manufacturers Expand Focus Toward Humanoid Industrial Robotics",
-      "summary": "XPeng leadership announced expectations that its industrial humanoid robotics division could outpace vehicle manufacturing margins within four years, citing rapid advances in motor actuators and embodied AI vision models.",
-      "cyberAngle": "Highlights emerging physical-cyber security risks associated with interconnected robotic hardware in industrial environments.",
+      "headline": "Record Surge Minted 190 Tech Unicorns Driven by AI Hype",
+      "summary": "Venture capital metrics indicate nearly 190 tech startups attained valuations exceeding $1 billion during 2026, overwhelmingly driven by capital investments into generative software infrastructure.",
+      "cyberAngle": "Offers market awareness regarding the rapid capitalization of unvetted AI startups handling sensitive corporate data.",
       "jargon": [
         {
-          "term": "Embodied AI Vision",
-          "plain": "Computer vision software integrated into physical robot hardware to navigate physical environments autonomously."
+          "term": "Valuation Benchmark",
+          "plain": "An estimated financial worth assigned to a private company based on recent investment rounds."
         }
       ],
       "source": "TechCrunch",
-      "date": "31 Dec 2026",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      "date": "01 Jan 2027",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
     },
     {
       "id": "tech-8",
       "topic": "Technology",
-      "headline": "Smart Device Firmware Discontinuations Leave Consumer Electronics Vulnerable",
-      "summary": "An analysis of consumer smart devices revealed widespread security risks as manufacturers truncated software updates and cloud server support for smart home gadgets, leaving legacy internet-connected devices vulnerable.",
-      "cyberAngle": "Unsupported IoT hardware serves as prime targets for botnet recruitment and home network entry points.",
+      "headline": "Report Tracks Failed AI Projects and Over-Hyped Startup Collapses",
+      "summary": "Industry analysis cataloged dozens of high-profile AI startups and product integrations that shuttered in 2026 due to unsustainable compute costs and unfulfilled operational capabilities.",
+      "cyberAngle": "Helps procurement officers evaluate long-term vendor stability before adopting proprietary security software.",
       "jargon": [
         {
-          "term": "Firmware Deprecation",
-          "plain": "The permanent cessation of software security updates and bug fixes for older hardware devices by a manufacturer."
+          "term": "Compute Overhead",
+          "plain": "The ongoing hardware and electricity expenses required to run complex artificial intelligence processing tasks."
         }
       ],
-      "source": "Ars Technica",
-      "date": "31 Dec 2026",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+      "source": "TechCrunch",
+      "date": "01 Jan 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
     },
     {
       "id": "tech-9",
       "topic": "Technology",
-      "headline": "Geothermal Energy Innovations Scale to Meet Data Center Compute Demands",
-      "summary": "Advances in enhanced geothermal power systems are positioning zero-emission baseload power to support the expanding energy requirements of high-density AI data centers starting in 2027.",
-      "cyberAngle": "Contextualizes critical physical infrastructure powering data center facilities and cloud hosting nodes.",
+      "headline": "FAA Acquires Direct Stake in Air Traffic Optimization AI Enterprise",
+      "summary": "The U.S. Federal Aviation Administration acquired an equity option in a private AI developer currently deploying automated air traffic management software across major commercial airports.",
+      "cyberAngle": "Illustrates government integration into public transport systems, elevating the necessity of rigorous software supply chain audits.",
       "jargon": [
         {
-          "term": "High-Density Data Center",
-          "plain": "A specialized facility engineered to deliver massive electrical power and cooling to concentrated server racks."
+          "term": "Supply Chain Audit",
+          "plain": "A thorough security evaluation of third-party software dependencies integrated into critical operations."
         }
       ],
       "source": "TechCrunch",
-      "date": "31 Dec 2026",
-      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+      "date": "01 Jan 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
     },
     {
       "id": "tech-10",
       "topic": "Technology",
-      "headline": "Enterprise Administrative Guide Outlines Disabling Unwanted Workspace AI Pop-Ups",
-      "summary": "Technical guides detailing administrative methods for disabling embedded generative AI prompts across cloud productivity suites were published in response to enterprise concerns regarding data exposure.",
-      "cyberAngle": "Helps officers advise institutional partners on administrative policy controls to prevent accidental sensitive data paste incidents into cloud AI tools.",
+      "headline": "Journalistic Review Highlights Key Cyber Defense Scoops of 2026",
+      "summary": "Technology reporters compiled their top investigative reports from 2026, revealing previously hidden data breaches, sovereign defense hacks, and autonomous hardware vulnerabilities.",
+      "cyberAngle": "Provides valuable OSINT pointers on historic threat group tactics documented across independent investigations.",
       "jargon": [
         {
-          "term": "Productivity Suite Integration",
-          "plain": "Embedding cloud-connected AI assistants directly into standard word processing and document software."
+          "term": "OSINT Aggregation",
+          "plain": "Collecting and analyzing publicly accessible data to gather actionable security intelligence."
         }
       ],
       "source": "TechCrunch",
-      "date": "31 Dec 2026",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+      "date": "01 Jan 2027",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
     },
     {
-      "id": "innov-1",
+      "id": "innovation-1",
       "topic": "Innovation",
-      "headline": "Cybersecurity Forecast Highlights Infrastructure Outages and Rapid Vulnerability Cycle Risks",
-      "summary": "MIT Technology Review released its 2027 cybersecurity forecast, emphasizing risks stemming from rushed software patches, AI-driven zero-day discoveries, and widespread cloud service dependencies across public institutions.",
-      "cyberAngle": "Useful for proactive risk assessments and incident response planning regarding critical infrastructure vulnerabilities.",
+      "headline": "Cybersecurity Analysts Outline Key Threat Vectors for 2027",
+      "summary": "MIT Technology Review published key cybersecurity forecasts for 2027, highlighting rapid AI automated vulnerability creation, cloud outage cascades, and accelerated post-quantum migration mandates.",
+      "cyberAngle": "Provides strategic priorities for cyber crime units preparing for AI-driven incident response challenges in the coming year.",
       "jargon": [
         {
-          "term": "Patch Regression Outage",
-          "plain": "A system crash caused by deploying software fixes rapidly without thorough compatibility testing."
+          "term": "Cloud Outage Cascade",
+          "plain": "A failure in one central cloud service that triggers sequential operational crashes across dependent platforms."
         }
       ],
       "source": "MIT Technology Review",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
     },
     {
-      "id": "innov-2",
+      "id": "innovation-2",
       "topic": "Innovation",
-      "headline": "Emerging Medical Role Focuses on Neural Implant Calibration and Data Security",
-      "summary": "A profile of clinical trials for brain-computer interfaces highlights the role of neural implant trainers who calibrate microelectrode arrays implanted in the brain's motor cortex, enabling non-verbal patients to communicate via digital devices.",
-      "cyberAngle": "Illustrates the rise of direct human-machine data interfaces, opening future digital forensic horizons.",
+      "headline": "ValleyNXT Invests INR 12 Crore in Indian Deep Tech Ventures",
+      "summary": "ValleyNXT Ventures announced a 12 Crore INR investment via the Bharat Breakthrough Fund-I into four domestic deep tech startups focused on AI hardware, advanced robotics, and cryptographic protection.",
+      "cyberAngle": "Highlights the growth of domestic deep-tech IP requiring localized cyber protection and theft monitoring.",
       "jargon": [
         {
-          "term": "Microelectrode Array Calibration",
-          "plain": "Adjusting signal processing software to accurately map electrical neuron activity from brain implants."
-        }
-      ],
-      "source": "MIT Technology Review",
-      "date": "31 Dec 2026",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
-    },
-    {
-      "id": "innov-3",
-      "topic": "Innovation",
-      "headline": "Societal Impact Study Analyzes Future Shock Driven by Rapid Artificial Intelligence Scaling",
-      "summary": "A review of tech adaptation trends examines how autonomous AI software handling complex organizational and administrative tasks is creating operational disconnects within legacy institutional frameworks.",
-      "cyberAngle": "Provides operational insights into organizational friction when police departments adopt automated record-processing tools.",
-      "jargon": [
-        {
-          "term": "Organizational Automation Disconnect",
-          "plain": "The friction caused when fast software tools execute processes faster than traditional management rules permit."
-        }
-      ],
-      "source": "MIT Technology Review",
-      "date": "31 Dec 2026",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-    },
-    {
-      "id": "innov-4",
-      "topic": "Innovation",
-      "headline": "ValleyNXT Ventures Allocates ₹12 Crore to Indian Deep Tech Startups via Bharat Fund",
-      "summary": "Indian venture firm ValleyNXT invested ₹12 crore across four deep-tech startups working on hardware-level AI processors, advanced sensing, and commercial technology applications under the Bharat Breakthrough Fund-I.",
-      "cyberAngle": "Demonstrates expanding domestic deep-tech capabilities in hardware and security innovation across Indian research hubs.",
-      "jargon": [
-        {
-          "term": "Hardware-Level Processor",
-          "plain": "A custom semiconductor designed to perform specific computational tasks directly on the silicon chip."
+          "term": "Deep Tech IP",
+          "plain": "Proprietary intellectual property built upon substantial scientific discovery or engineering innovation."
         }
       ],
       "source": "ANI News",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV_5cUxOTDNGa3lOS0hxNEp1ZzBhUkVSSWRVdlNzakNNN3g1NDlvZEE3a2F3enpJbVEtUVIzZm9BWHVHMGJfcWVMMjJraXI0eDhIOW00Q2tNbl9wMjl1QnFaRzZtV0ZabFZzWElYU0xRMTQ5VW5rNEdSdkNKb3JQOFp3ZEluYm1YYkdYZWROVUxDU0gybk1OcFNMVVQtMXVsQ1E6ckVhMmxqZW93WnlCS3RkZ3VMeEpITjkzSE9Bd0c5ODlJQ2hqcVYyak45WWdUOVBrWEFCWTNuM1hqSXZzeUtkR2hERW9palBkVF_Z?oc=5"
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTDNGa3lOS0hxNEp1ZzBhUkVSSWRVdlNzakNNN3g1NDlvZEEza2F3enpJbVEtUVIzZm9BWHVHMGJfcWVMMjJraXI0eDhIOW00Q2tNbl9wMjl1QnFaRzZtV0ZabFZzWElYU0xRMTQ5VW5rNEdSdkNKb3JQOFp3ZEluYm1YYkdYZWROVUxDU0gybk1OcFNMVVQtMXVsQ1E2ckVhMmxqZW93WnlCS3RkZ3VMeEpITjkzSE9Bd0c5ODlJQ2hqcVYyak45WWdUOVBrWEFCWTNuM3RqSXZzeUtkR2hERW9palBkVF9a?oc=5"
     },
     {
-      "id": "innov-5",
+      "id": "innovation-3",
       "topic": "Innovation",
-      "headline": "World Economic Forum Names Nine Indian Startups to Global Tech Pioneers Cohort",
-      "summary": "The WEF recognized nine Indian technology companies in its Technology Pioneers list, spotlighting indigenous innovations in deep-tech, artificial intelligence, renewable energy, and distributed security infrastructure.",
-      "cyberAngle": "Highlights key domestic tech platforms driving innovation and secure software development in India.",
+      "headline": "Nine Indian Deep Tech Firms Named WEF Technology Pioneers",
+      "summary": "The World Economic Forum recognized nine Indian startups within its global Technology Pioneers cohort for advancements in artificial intelligence models, clean energy systems, and quantum cybersecurity.",
+      "cyberAngle": "Useful reference for identifying leading domestic technology vendors specializing in advanced AI defense.",
       "jargon": [
         {
-          "term": "Indigenous Tech Stack",
-          "plain": "Software and hardware infrastructure developed within a nation to reduce reliance on foreign technology."
+          "term": "Quantum Cybersecurity",
+          "plain": "Security protocols designed to safeguard systems against quantum computing decryption techniques."
         }
       ],
-      "source": "Rediff Money",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV_5cUxPazdTaGsxT2pveE9MSHZ1Qms1blNSdXdIeGJMOHJZNE53Q05KRjJpUWZ3djFNa3dWNVZXeG11X2lkb3NmWXdvbVJFaUg5SVlaQXB2T2FpMWQ5SHZvUFdWZng1dDNFbDlPX2EwY0RmaG82UTg3RWpSdzByM01rdmItVHBDaDRuVnV6dnI6b01wSWZlaUFwTDliRl_QWE1acTBhbDVrYWNPMWTSAa4BQVVfeXFMTlNCdWhNeFhENVUxdkQ4b09kem05TDEzalc2ZUk1MmJ0QVhQNzdTVFpKdmFaS1VDR20zS3JXeUgxUTh5ek5pM0VpZWUxdUhObGRuUHZXMmZydUF4OWJkMzVlRFdkbVNfNF9ibW9LM0JwQnhPMzFRRVlFWnZKWU1HYV_dV3A1WkdzRXJJUkFEbW9udFJ6VTltczk0U2hXSWlXQUdUb0t1blFWLVBDR2J3?oc=5"
+      "source": "Rediff MoneyWiz",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazdTaGsxT2pveE9MSHZ1Qms1blNSdXdIeGJMOHJZNE53Q05KRjJpUWZ3djFNa3dWNVZXeG11X2lkb3NmWXdvbVJFaUg5SVlaQXB2T2FpMWQ5SHZvUFdWZng1dDNFbDlPX2EwY0RmaG82UTg3RWpSdzByM01rdmItVHBDaDRuVnV6dnI2b01wSWZlaUFwTDliRl_PWE1acTBhbDVrYWNPMWTSAa4BQVVfeXFMTlNCdWhNeFhENVUxdkQ4b09kem05TDEzalc2ZUk1MmJ0QVhQNzdTVFpKdmFaS1VDR20zS3JXeUgxUTh5ek5pM0VpZWUxdUhObGRuUHZXMmZydUF4OWJkMzVlRFdkbVNfNF9ibW9LM0JwQnhPMzFRRVlFWnZKWU1HYV90V3A1WkdzRXJJUkFEbW9udFJ6VTltczk0U2hXSWlXQUdUb0t1blFWLVBDR2J3?oc=5"
     },
     {
-      "id": "innov-6",
+      "id": "innovation-4",
       "topic": "Innovation",
-      "headline": "Google Outlines 2026 Research Milestones focused on Agentic Systems and Code Verification",
-      "summary": "Google's end-of-year research summary spotlighted developments in agentic AI reasoning architectures, formal code verification tools, and secure multi-agent workflow protocols engineered to prevent unauthorized execution.",
-      "cyberAngle": "Understanding multi-agent workflow security protocols aids in auditing enterprise AI code deployments.",
+      "headline": "Nasscom Survey Finds 74% of Indian Deep-Tech Startups Adopt AI",
+      "summary": "A Nasscom research report revealed that 74% of Indian deep-tech ventures have embedded AI and machine learning as foundational layers across their operational software products.",
+      "cyberAngle": "Underlines the widespread adoption of machine learning pipelines that must be secured against adversarial data poisoning.",
       "jargon": [
         {
-          "term": "Formal Code Verification",
-          "plain": "Mathematical proof techniques used to verify that software operates strictly as intended without security flaws."
+          "term": "Adversarial Data Poisoning",
+          "plain": "Injecting malicious data into training sets to deliberately corrupt an AI model's predictive output."
+        }
+      ],
+      "source": "ETHRWorld",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc2JtSy1OZV_bTEZGQlJBc3EyeU5nS1_bZ2pSZkItQUphX3VmNmhTQ3NYV1ZxanlDakprejNSYkdMa0lUX29hRUNub0VRa21oNl_FQWoyRldLbk4xbDk0WHg4VlMzVFFVaDgyMEZHdFZtV2t4YXhua1VmT1JnaEV0WnBvYUZVTTh3bzJiSUJWb1Z4bTZnZzUyUWdBNnVXcnNvTEgwQmZ4ekZjR2lpcm1MaTVTOWlHNm9lbk0xY1BnVm1rd0NoNnFQSG5LeGJzSGdQOXlvX1QxUFZ3RjZQa0pyUm5sUdIB6AFBVV95cUxPUkw3SnVEU2xkT2tCektjSlZOdHI3UjJua3pnTm9yX0FGR1Z0LS1qLWV6MzFBa3dLb0tSdG9FY1VuZzFmYU9oaTNWb3pEOEd6QndRSm5sYmcwSEYzNGt6ZTVkX1FMLURMYjk5N014bjNQdWFwOWIza1U0YWt0THFLaWdrOHp0QTNKZGQyRkpDYjcwa0c4THV0cktKckRVX1ZERGphQlhtZjR2dzBMLVhxLUJWOEw2dTlYUzNNQi1rVVRuOEcydnItakJKQUUzZFg5SVYzbnlFYXpSMVJSVXZmVXp4TE9QSFM3?oc=5"
+    },
+    {
+      "id": "innovation-5",
+      "topic": "Innovation",
+      "headline": "Google Outlines Research Advances in Agentic AI Systems",
+      "summary": "Google published its annual research review detailing multi-agent architectures capable of autonomous goal planning, long-context reasoning, and code refactoring.",
+      "cyberAngle": "Critical context for understanding how threat actors might utilize multi-agent workflows to automate intrusion campaigns.",
+      "jargon": [
+        {
+          "term": "Multi-Agent Architecture",
+          "plain": "A software environment where multiple specialized AI agents interact dynamically to accomplish complex tasks."
         }
       ],
       "source": "blog.google",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV_5cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5"
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5"
     },
     {
-      "id": "innov-7",
+      "id": "innovation-6",
       "topic": "Innovation",
-      "headline": "Carnegie Mellon Launches Deep Tech Program to Accelerate Lab Innovations to Market",
-      "summary": "Carnegie Mellon University established a dedicated commercialization accelerator designed to assist university spin-offs in bringing advanced cybersecurity algorithms, quantum sensors, and robotics from academic labs to commercial production.",
-      "cyberAngle": "Tracks emerging academic cybersecurity intellectual property transitioning to commercial law enforcement tools.",
+      "headline": "Customer-Back Engineering Framework Drives Breakthrough AI Security",
+      "summary": "Engineering research details how developing enterprise AI applications directly around verified customer threat telemetry yields significantly higher detection efficacy against zero-day exploits.",
+      "cyberAngle": "Advocates for law enforcement agencies to build custom AI triage tools based directly on domestic crime telemetry.",
       "jargon": [
         {
-          "term": "Commercialization Accelerator",
-          "plain": "A structured program providing funding and guidance to turn lab research into market-ready products."
+          "term": "Threat Telemetry",
+          "plain": "Real-time automated security data collected from monitored network endpoints and log files."
+        }
+      ],
+      "source": "MIT Technology Review",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU3WmZhdEQ5TlBGejBHeWlqSmlDTjd0dFpRUGR2bnladlNaZDZxRUxLLVhiaElPTWR4aWZBRzN2U1c3VTJVbU42ZGZCb1A1LS1va013aG1VeUlwZFRHZE9mNE1LVTkzcWJtRG5LSTBSNmdXNThIZGNrSkxTUjVkUkxDNzlBbVJ2T05kbzh4dWRZVVFDcjdJU21EZXUwQTFyZ0hnbGhaS3lwRWhNSDJKeVl2Zzh2OFJkb3cxRmxReU7SAcYBQVVfeXFMLVB5TkFDMnFWMnZ0ZHhMZ0lITDdlZ1hOcmxzcXh1VVk5b2NLV2trdW5FMmRHWW5sY1hqdWZjVnVjSlpPZHVpM0RuUGFfd1_pVWNNLTlfdmdPUl_xNENkcTFsaFRmMS1HZmNhLVduUG9mMFBuTmxBZlptY2hEclNxSzVWemJtbU5fWmY1TzhCT1ZQa2o1aDFJX0VsVnVvcEJDc1IxMG0wZXVpVUU5MXAyaHFYZzU0aUNMSklLSEh4V0NzMUtOMG93?oc=5"
+    },
+    {
+      "id": "innovation-7",
+      "topic": "Innovation",
+      "headline": "Emerging Profession Focuses on Neural Implant Model Training",
+      "summary": "Feature profiling explores the role of specialized neural trainers who calibrate machine learning algorithms to interpret motor cortex signals in patients fitted with brain-computer interfaces.",
+      "cyberAngle": "Provides insights into future forensic data extraction requirements for BCI hardware and medical neural logs.",
+      "jargon": [
+        {
+          "term": "Motor Cortex Decoding",
+          "plain": "Translating electrical impulses from the brain's movement center into digital computer commands."
+        }
+      ],
+      "source": "MIT Technology Review",
+      "date": "01 Jan 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+    },
+    {
+      "id": "innovation-8",
+      "topic": "Innovation",
+      "headline": "MIT Unveils Annual Selection Panel for 2027 Breakthroughs",
+      "summary": "MIT Technology Review announced its upcoming annual panel to reveal 10 breakthrough technologies poised to transform global industrial, computing, and defense landscapes.",
+      "cyberAngle": "Helps cyber policy teams track early indicators of disruptive computing technologies requiring regulatory oversight.",
+      "jargon": [
+        {
+          "term": "Disruptive Computing",
+          "plain": "Emerging hardware or software paradigms that fundamentally alter existing technological standards."
+        }
+      ],
+      "source": "MIT Technology Review",
+      "date": "01 Jan 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+    },
+    {
+      "id": "innovation-9",
+      "topic": "Innovation",
+      "headline": "CMU Launches Program Speeding Deep Tech Research to Commercialization",
+      "summary": "Carnegie Mellon University launched a venture-readiness initiative intended to accelerate laboratory breakthroughs in quantum optics, robotics, and cybersecurity into operational commercial products.",
+      "cyberAngle": "Demonstrates university ecosystem models for transitioning academic cybersecurity research into practical defense software.",
+      "jargon": [
+        {
+          "term": "Venture Readiness",
+          "plain": "The stage where lab technology is sufficiently matured to attract commercial investment and scaling."
         }
       ],
       "source": "Carnegie Mellon University",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV_5cUxPZV_ZdWNIT0ZLU2E3X0dReWVUa29ld29FVUt0aWlxSVo5OUU4MHVrWXBmTEpHMTcybmlWT1hnWnVHb2U5NXpSZ2lxRWRYRWNHajRMNGNjVG5UZV_vYmJ2elkzei0wUlVab3hBNkc1aEczTUowQ2k4ejJKRjF6SnZmY1UwMWd5YXdPUXRxeV_XRXNwdWdFN2FjeU45MDFtaTJyTXVaNUVJbm1UNmpqNlRuT0lRN1pFWHREand3Q0x6NDZFRXNnNkNBR1RFM3FESGpySnlWb0kxRm82ZTFNMWxNeTYyTFpTSXdF?oc=5"
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZV_ZdWNIT0ZMU2E3X0dReWVUa29ld29FVUt0aWlxSVo5OUU4MHVrWXBmTEpHMTcybmlWT1hnWnVHb2U5NXpSZ2lxRWRYRWNHajRMNGNjVG5UZV92YmJ2elkzei0wUlVab3hBNkc1aEczTUowQ2k4ejJKRjF6SnZmY1UwMWd5YXdPUXRxeV_XRXNwdWdFN2FjeU45MDFtaTJyTXVaNUVJbm1UNmpqNlRuT0lRN1pFWHREand3Q0x6NDZFRXNnNkNBR1RFM3FESGpySnlWb0kxRm82ZTFNMWxNeTYyTFpTSXdF?oc=5"
     },
     {
-      "id": "innov-8",
+      "id": "innovation-10",
       "topic": "Innovation",
-      "headline": "Enterprise Search Engine Wins Recognition for Contextual Data Indexing",
-      "summary": "An enterprise search platform won industry recognition for deploying contextual vector indexing that parses structured and unstructured corporate document repositories securely without exposing underlying permissions.",
-      "cyberAngle": "Relevant for evaluating secure data retrieval and e-discovery systems used during complex corporate fraud investigations.",
+      "headline": "Accelerated AI Tools Induce Societal 'Future Shock' Response",
+      "summary": "A sociological analysis reviews the psychological strain and workplace disruption caused by the rapid deployment of autonomous AI software engines performing cognitive tasks.",
+      "cyberAngle": "Informs public awareness programs regarding public vulnerability to social engineering scams leveraging rapid technological confusion.",
       "jargon": [
         {
-          "term": "Contextual Vector Indexing",
-          "plain": "Organizing data based on mathematical concepts rather than keywords to enable precise semantic searching."
-        }
-      ],
-      "source": "Evaluate",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TSkJIV1o3ZVV0emF1LVhyazVFOGM1TXU4T3VjLXo0aXlRaExleWg0MTBqREVUUjdzOGFwZWFkNTJwSXEwdGtBMW9xWGFzQ1J1WU91M0RTazFUYjhjeWJ2d0ZoTDZmN3BoMFI5dg?oc=5"
-    },
-    {
-      "id": "innov-9",
-      "topic": "Innovation",
-      "headline": "Far-UVC Germicidal Lighting Technologies Standardized for Public Indoor Spaces",
-      "summary": "Medical technology researchers detailed the efficacy of 222nm Far-UVC light systems designed to continuously sanitize indoor air without damaging human skin or eye tissue, paving the way for public building integration.",
-      "cyberAngle": "Contextualizes technological safety upgrades across law enforcement headquarters and public facilities.",
-      "jargon": [
-        {
-          "term": "Narrow-Spectrum Ultraviolet",
-          "plain": "A specific wavelength of invisible light that destroys airborne pathogens safely in occupied spaces."
+          "term": "Cognitive Automation",
+          "plain": "Using software systems to execute complex information-processing tasks historically done by humans."
         }
       ],
       "source": "MIT Technology Review",
-      "date": "31 Dec 2026",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
-    },
-    {
-      "id": "innov-10",
-      "topic": "Innovation",
-      "headline": "Miniaturized Wildlife Telemetry Sensors Enable Precision Ecological Tracking",
-      "summary": "Entomologists successfully deployed sub-gram radio frequency trackers to monitor insect migration routes over hundreds of kilometers, demonstrating breakthroughs in energy harvesting and ultra-low-power radio telemetry.",
-      "cyberAngle": "Technological advancements in micro-power RF design inform investigative hardware used in miniature surveillance tracking devices.",
-      "jargon": [
-        {
-          "term": "Micro-Power RF Telemetry",
-          "plain": "Ultra-lightweight radio transmitters designed to broadcast location signals using minimal battery power."
-        }
-      ],
-      "source": "MIT Technology Review",
-      "date": "31 Dec 2026",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+      "date": "01 Jan 2027",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
       "id": "law-1",
       "topic": "Law Enforcement",
-      "headline": "Delhi Police Bust ₹8,096-Crore Cybercrime Syndicate Operating Mule Account Network",
-      "summary": "Delhi Police arrested 23 individuals involved in an international 'Cybercrime as a Service' network that processed over ₹8,096 crore in fraudulent funds. The syndicate utilized thousands of mule bank accounts and shell enterprise entities to convert illicit Indian Rupee deposits into overseas cryptocurrency.",
-      "cyberAngle": "Essential reading for Indian cyber branch officers investigating complex mule account layering, shell company registration abuse, and crypto-conversion trails.",
+      "headline": "Delhi Police Dismantle ₹8,096-Crore Crypto Fraud Ring, Arrest 23",
+      "summary": "Delhi Police busted a massive 'Cybercrime As A Service' network operating across multiple states. Investigators traced an illegal cryptocurrency flow exceeding ₹8,096 crore, arresting 23 operatives who managed illicit payment gateways and mule account clusters.",
+      "cyberAngle": "Essential case study for Indian cyber officers on mapping domestic mule networks linked to international crypto laundering rails.",
       "jargon": [
         {
-          "term": "Mule Account Layering",
-          "plain": "Moving stolen money rapidly through multiple intermediary bank accounts to obfuscate its criminal origin."
+          "term": "Cybercrime As A Service (CCaaS)",
+          "plain": "A business model where cybercriminals rent out technical infrastructure, phishing tools, or mule networks to other actors."
         }
       ],
-      "source": "News18",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV_5cUxONHZ1dG01dFIyVDR2SWhOU0ZNcVJIMzZhak1ES1VYUjZnLUJtUDBVTXBWZ2tDVkRWR3pUenZ4cm1oMmtfRkVxdnJQTDVYZ2ZXWDFjUkFGalpSZVNCZVNfSFRkWWc3VEZ0bHpqdlBhZDlqTURpZU9VWEptc2t0ZVdNQlN3dTdQbnllamczWjByaUFJUzlEMlVXaUVyUVQ2VG9zRXQtV1RsZXNWelYxSmhSMkE4cVJHZjh6OXJzMVNaVWtkWWRMWFMxV1_2N2xYZUpxWFBNYtIB2gFBVV_5cUxONHR2QjdVMkNqYXlMZ2FZT0ZEbjJLQ0hLeFo0aWZ5RUw1YkFQbVI5SFUxMEdscVpCZ1U5eVBGQ3NvRWlPMnExRTVnLUNnSGtaOVF3a3F3cEZWU09jWnBIYjBJTnlQeVZkeU5VVmxlTHVMZkZJQUhlMk4xdG1sdDlsVktzYWlVaXRFUDAtY2dhcm8zalAwYTY4bGUwbGpYUTRKNmplem15X1dDLTBha3RzVll3SGVXU290cUQzWm5SSXR4Z3VjNG0tcXRWVDltNU1STWdGajA4bnF0dw"
+      "source": "The Hindu",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX2NFLU5STF_vLVhJc1o4emNNUW9rR1FNWHNzZC1VSjJmRmxHRFJ1TTBNQ2xsMDVfamx3bi1NMEp3cXpULWVzNDF1VG16UG5HbEJOSmZNSVBwUmFBbUhXNV84LUdMZGRmOFhPVkpEeHJuWmFocUI2RE51S1ZOUE9BNk96OTItQVFMcFZ3d01zQUFUOFE4ZW1PODlxRFJ2dkVWWllreUlZMktWa2UtbEVwSDc4WEkzb1k1RmxaaG5yc1NLZDhwSzZHb0JOMzNEMjU4YW1sX2Rvcm9aNUM5WDRF0gHmAUFVX3lxTFB0WDdpdlhINXNTNjh3RGNVeHlZT09UOGVrazdia1k0QTVFOTJnenlTWVBXbEF3bjJHZHRyMnhITzF4ZjY2V1_QenNKOGR2Uk91T3pGRzBFenFNVC1UbXBnYmVmcjZkQ0xoSzI4OXQxSkpJcGEybThhQ1lhdlowdFQxZFZia0FVb2ZrUnVLN3h1MXFfcGRrZ2ZJT2JwSWw3ajAtOTRaWjEteGVlVGduOFlIS3hudzl2Mm1YaFlHWm5VMzVSQzM2Vlc2M2JPQndOZ2txWHF5T2xkZ24xbzVhZmpJWkJpTTR3?oc=5"
     },
     {
       "id": "law-2",
       "topic": "Law Enforcement",
-      "headline": "Jharkhand CID Arrests Operative Distributing CSAM Content via Telegram Channels",
-      "summary": "Jharkhand Police Crime Investigation Department apprehended an individual accused of selling child sexual abuse material across paid Telegram channels. Investigators seized digital devices, payment gateway accounts, and digital wallet records.",
-      "cyberAngle": "Highlights operational strategies for tracking anonymous Telegram channel administrators, UPI payment traces, and digital evidence handling.",
+      "headline": "Gujarat Police Uncover Chinese Syndicate Behind ₹5.9-Crore Fraud",
+      "summary": "Gujarat Police investigated a ₹5.9-crore 'digital arrest' fraud targeting a 90-year-old victim, uncovering an organized Chinese cyber syndicate utilizing fake enforcement agency portals and real-time video impersonation.",
+      "cyberAngle": "Highlights the critical necessity of tracing international VoIP server hops and freezing illicit mule accounts during active digital arrest calls.",
       "jargon": [
         {
-          "term": "Paid Channel Gateway",
-          "plain": "A payment link configuration used by channel admins to automatically grant chat access upon receipt of money."
+          "term": "Real-Time Video Impersonation",
+          "plain": "Using synthetic deepfake software to alter video feeds during live calls to visually pose as law enforcement officers."
         }
       ],
-      "source": "The New Indian Express",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV_5cUxPYW9RR0ZVN1hRLWoyQWNVS056cEZwMS1EeEp2MzFadTF6UWI1VmFLcjB2aU9Jd1gzVkdXb0VJRUQ2UUFwT0JHdFNiLTBxUXRvbElrNXpvSWpvcThsdjdHc0pOM0YwZmJCYmJ1NGlkMC1TMjhiNHh3Mkk5MmRaQTQtd18tWU5LMWROR0lsVmUxVmFfSF_OZ1BncGxmeDVYaEVoUThPVTRNb21UU2FhWGtUZ0VQZEY0MXNtd20ycXVhSFJ6OVFXZHZr0gHUAUFV_5cUxOcGVuOHh1cW45bWE5Q3pNNVRiY0ZVYzJZM1NYYkh0Qm9jd1hKYnVTOU5MRDUtMlRnQzJTQmVZTjZlY2x2OENCY1A2UjBhMTFzNDNkTG9CTEJYMDFvYjVrRURydW5uakpxTDJrMW9vT2Q5R0stTkhVTHJZYXZ1SVFUam1EZEdNZzV0cGhWOTZWeVU5b1F3Y1NEd1RfbFI4anJkd2NYRVJYRDZ6Wkk0b2p5UG4xd0tDNW9oOVRWdjJ5X1lYV3hTSi1VRXZuQ2t0U0VXbGlT"
+      "source": "The Indian Express",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanRxa0JZQk14amx4emd5aF9vQmt1X3NINExXeEpseVJWdS1GSFBiNnVsVzdhZVJpbkRPX3dZWkhLZGtXdmNzTlBrczFXdFh4X1hHRFJacWVsdnM3Mjd5UlA4aXVjeC14cFJOS0FEOEFjcHh5Q0VyOC1jdDdqdG9nT2JxRGU4eDhfbjFQc2U5azBMdk44TDFiUURlYUxYS0FQbXI5dlZB0gGsAUFVX3lxTE1pRDhjTWRVS2N2ZEs5czlSTjVzWG9JMDFRQ1JveVN6Mkc1cThLejI0eUNzZmVjd1hiNjFqMFBxa3E0dGF3SlVNTk5jVndVSVdsYjJpOGJ2Q2FMSHY3TXFwaHNOWFZLUEI2WHRCcUhKdVRyemxKeXhUNld2YkxNUXNQbDlXYzVIemU4dXUwOWpxSnBLc0hERjZnU1E0cnNXSlBrRWpCNHRuclFVWl_?oc=5"
     },
     {
       "id": "law-3",
       "topic": "Law Enforcement",
-      "headline": "Panchkula Police Apprehend 315 Cyber Criminals and Freeze ₹46 Crore in 2026",
-      "summary": "Panchkula police released annual enforcement statistics detailing 315 arrests, the resolution of thousands of NCRP complaints, and the freezing of ₹46 crore in stolen funds across multiple national bank networks throughout 2026.",
-      "cyberAngle": "Demonstrates the effectiveness of rapid account freezing protocols and immediate liaison with banking nodal officers following NCRP reports.",
+      "headline": "Hyderabad Police Arrest 61 Across 9 States Under Op Octopus 4.0",
+      "summary": "Under 'Operation Octopus 4.0', Hyderabad Cybercrime Police conducted simultaneous raids across nine Indian states, arresting 61 individuals tied to an ₹80-crore investment scam network leveraging fake messaging groups.",
+      "cyberAngle": "Demonstrates multi-jurisdictional inter-state police coordination models for taking down wide-scale investment fraud syndicates.",
       "jargon": [
         {
-          "term": "Nodal Officer Liaison",
-          "plain": "Direct communication between police units and designated bank officers to swiftly block fraudulent bank accounts."
+          "term": "Inter-State Raid Coordination",
+          "plain": "Synchronized police operations conducted simultaneously across multiple administrative state boundaries to capture scattered syndicate members."
         }
       ],
-      "source": "The Times of India",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV_5cUxPMFR1TFlJS1VQcG1RSDBUQWN3amNVcDdtT2RGd1lESHZHSlc4VmxndTI0dGJFOWxERzd0bWhOaXpOUTNzSWJaV2NQbWNPRVNsLWx4blFuNnR6MXdiUXZ3Uk5ITlk0TEhPTjNzSDRzaDlTNzc5S3FxOVpQdFpvSVpSempndnlHNjRvd1VuV1V5YnF0MFc1bnpiN2xWZ3FmZGh6VEdGU3FKRnR2b3ByN0dkQkZnSWFuVUhXTnhCWWtTQTBYS1Y3QzlDRGRYUnJfZW5hTEdiN2ZrZzROWFAz0gHiAUFV_5cUxM2RFRvbXl4Wl_2enN5QzhiaXE5TGtUVzI4RmlaYVN6UDBJNVlHRGhid0tBdEFUT0FvdmJIRlBfWWE2MWx6Q0Z2eXZlQ3oxSWJrd3VKRkx6azJhZFZpbU5qejBWandqZHp1NEhYX0xaekhwTWRWT0tOTEU1d3JDZk5hRkZnN3RUUWRyMEctdFRsUDlBczJYMGJDT2hEZXVlczlBVjBiOE9Fd3VBbTZvVTlJZ21QekpUWEZsS1czTHJuYlJYTXBrSG5RME0zbkViX05QRzZNQ3AwOHpoRDR5bUw4THc"
+      "source": "ThePrint",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOFI3ai10S2pEd05ZS1F5Tlg6dUQzMDJ5RU9waU1McTl0SWtna0tndFIxSTg0aXRpdW44UlhLa0VNdTlOMDktaXo0aGozcEI4ZjE5TXJua3JGZlA4M3JyX1dkak94YnJsTUFsSDRjOVItLWxCZTdsRTlxcW1TcVFscFFyaDZBa2FTUGhYQVFITUhJTEhBZ2syNnk5dDVIZWFkbmttSWZ2a2oxT1pqZ09oZGVObVp4QzJhVGFhNnJDcVlselBQaG9qTHpUONIB0AFBVV95cUxNajdEeWJJb1l5N0tmNEVhNkJNZnktWlFpdXp1Sl_wcWgtOWR2UW9VNDkxaFU3djRJY3cyNm9hNUFNNUw4TFAwNThFRGNhMUp1Y01KdnVyM3FzYlVtY1laWXdlQlBDcVdpTXBWbnlZNXNyREV4RlFIQjlqT3dXbGZRb3ptMWtscjRpcjBjeXFKRUdPQXQ1U0I4NjJUOEduME5rbGV0bmVOZVFjT3g2RDRCUFNnRUtNQi16UE9GM1I1TVlEVEQ2Wk1CNlZ4Snh3Q01w?oc=5"
     },
     {
       "id": "law-4",
       "topic": "Law Enforcement",
-      "headline": "Telangana Police Arrest Operative Linked to ₹41.16 Crore Fake Airline Job Racket",
-      "summary": "Telangana Police apprehended a key suspect in a ₹41.16 crore cyber fraud network. The syndicate duped job seekers using fraudulent online portals offering fake airline employment opportunities and processing fees routed through compromised accounts.",
-      "cyberAngle": "Useful model for tackling employment scam networks operating fake domain portals and fraudulent payment collection links.",
+      "headline": "Union Advisory Reiterates No Law Enforcement Agency Conducts 'Digital Arrests'",
+      "summary": "The Press Information Bureau issued an advisory urging citizens to remain vigilant against 'digital arrest' scams, clarifying that no Indian investigative agency, including CBI or ED, conducts arrests via video call.",
+      "cyberAngle": "Provides official public awareness messaging templates for local cyber crime cells conducting community outreach programs.",
       "jargon": [
         {
-          "term": "Fraudulent Domain Portal",
-          "plain": "A deceptive website designed to closely copy legitimate corporate job applications to steal money or personal details."
+          "term": "Digital Arrest Fraud",
+          "plain": "A extortion scheme where scammers intimidate victims over video calls while posing as law enforcement to demand money under threat of arrest."
         }
       ],
-      "source": "India Gazette",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV_5cUxOZV91SVl0YWNzcFJXZkp5YjNPZl8xeUJZQzZhVDBNbVVIaUs2a3dDODBtVXZsWXFJMC1ET1ExREh3YjB4OEEtcVZLWlFTeUJ5SEVTUlJ3SWdBV3U5VnpUcDEybE5vUHFlTC0tNHJWOExYelp0N2VEVW1tdnBMZXFVMER0TkhEOWxJdGtCYnBNZ1ZoY1lWRGRZZm5ZdFNWenYzY3J6Wm9mY29YeWgtZlkwOWRiQXFVaTVIXzZIMFZtZjQ3UlQ2U0thTWw2YXJBRVE"
+      "source": "Press Information Bureau",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sV1VDZ0M2TnBBMU9xYjV6NjU4emtGSzNzNk9EUzVTb2FfbWNuZEx6Wjdsd3BoaEdldmUwRUFNc1_sT3dlaW9hT1pZYU5Qa0pGcWZ5ZVZuV0ZNZzUwRE02NFVEQlROb1VTSQ?oc=5"
     },
     {
       "id": "law-5",
       "topic": "Law Enforcement",
-      "headline": "Pune Police Arrest Two Additional Suspects in ₹92.5-Crore Bank of Maharashtra Intrusion",
-      "summary": "Pune Police made further arrests in the ₹92.5-crore Bank of Maharashtra cyber fraud case, tracing illicit funds diverted through unauthorized payment system manipulation into commercial mule accounts.",
-      "cyberAngle": "Provides insights into core banking infrastructure intrusion investigations, transactional log analysis, and insider collusion mapping.",
+      "headline": "Assam Police Nab Key Operative in Kolkata for ₹2,500-Crore Fraud",
+      "summary": "Assam Police arrested a key suspect in Kolkata tied to a ₹2,500-crore online trading scam. The operative was responsible for routing victim deposits through shell company accounts into international crypto exchanges.",
+      "cyberAngle": "Highlights the role of shell commercial entities in layering fraudulent investment proceeds prior to crypto conversion.",
       "jargon": [
         {
-          "term": "Payment System Manipulation",
-          "plain": "Unauthorized alteration of core banking clearing commands to route funds to fraudulent accounts."
+          "term": "Shell Entity Layering",
+          "plain": "Moving illicit funds through fictitious corporate bank accounts to obscure the true source of stolen money."
         }
       ],
-      "source": "The Indian Express",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV_5cUxQTzBReFZUX3M4N1NHa2hobHBVNjBYajA3cmdzakRBRHpyMzg2MDJhamVFdVFQeFh1aThkZFA3MUxNdkJWZDVvaER3VXBWV2U1dVNUbHpSQTVIRFZPQmVJcVBmOGxDSHlNSVF2eWJicDJOSFVHVGsyWDFjQXgwRXM3TG9PMDNyVTJ2M0tCUzJSMWY0bjhGQS1PYmw5TEJ5eEVYSkJSdko4ampKeTNWUV_yNmFaM2ktSm_SAb4BQVVfeXFMUGlES2VhQk1qaDJlTHk3amVrbC1Xb29jM2hwX2diUVA5aUh2aTNnU2drVXc4RzFDOWRsc240T0dKR2Z3aHFLd0ozdjRjbGQ0eXpHaXBWVk85WGd1TEZvT2QtQkVGSlk4QTBGamRlUXV2SmpESmlaZzAzb1Y5b2I5akVnQVpYb2NRLVFBTVFfX3VLVDUtUHF5Y0NGRTJSUEZtVEJaMWlrTDk3Yjg2Z2ktSUJIOXpDMWFnM0RiVFBxdw"
+      "source": "NDTV",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXFqN1JlZkw1bG55dTdzOFo3ZGc0dk5iS0tyYklHbVBCd3BrZ0RDcllmZWtBRVdFUWg4OUdoM2dYRXdySXV2OHRqWEdybUQteW42QnlteFBZNno2RXRQamFDdG9xc2dvWF_0d2YzRXEyYW1WNDdmVERaenUzeG5sdTdsbFBVV2k4U3psZ1VOV1J3Smk5eEVQaEdKcHZPaVdxMTVpSjRCRGEyQnItZDZfTldtN0F5dUFZZS1ZcjhKS0lPdFNubzJlVWItZGlGNUFPbnfSAdoBQVVfeXFMTUZjcFo0UTZmZEpWRF_2UXRyMDdJaVFXcUJGaWFaeXhQenNXZ2tmYUsxUGdzMjhmRFg1bEgtMC10QjhzeFFRTm9UTTRESTNULVdpTGU2ZUdVUXRnTmhKYlpyWUdJYUhtaWFQVmhhY2NYTkRmcmEteU9nTjdUSTN1SFU3Q0h6UDBFR3FDUXN5WTNkZFhhWGVBYUh0cXNUWHptbTVPSzhOWTMtZUFWMXgxY2Y5S2dxNlNWdUpONlM1LVhlSlJOclF5Wm9JSllncjk5VXBaVjkwR1lFZ2c?oc=5"
     },
     {
       "id": "law-6",
       "topic": "Law Enforcement",
-      "headline": "Malkajgiri Cops Arrest Two Key Suspects in ₹1.31 Crore Digital Arrest Coercion Scheme",
-      "summary": "Telangana Police arrested two more operatives involved in a ₹1.31 crore 'Digital Arrest' scam in Malkajgiri. The suspects coerced victims via video calls while posing as law enforcement personnel before demanding emergency wire transfers.",
-      "cyberAngle": "Offers actionable intelligence on video-call coercion syndicates, fake police badges, and real-time bank account freezing protocols.",
+      "headline": "Gwalior Businessman Arrested for Renting Bank Account to Scammers",
+      "summary": "Gwalior Police arrested a local merchant who rented his commercial bank account to cyber fraud operators for ₹10,000 per month, allowing the account to be used for laundering victim proceeds.",
+      "cyberAngle": "Direct application of section-level criminal liability for mule account holders facilitating online financial fraud networks.",
       "jargon": [
         {
-          "term": "Video-Call Impersonation",
-          "plain": "Using video streaming applications while dressed in fake uniforms to deceive victims into believing they are speaking with real police."
+          "term": "Account Rental Facilitation",
+          "plain": "Providing personal or business bank accounts to third parties in exchange for fixed cash commissions, knowingly facilitating money laundering."
         }
       ],
-      "source": "Telangana Today",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV_5cUxNR2stcl81dFJ3aXhFbEZyS0NBaXphY2p3UkQ4TGxQVVRkR3BjU1c0d240NXJfVFplNFZBNDcza2NtLVdLMFNFdkcxQUNIZ3JNZWppczVhV3ZYU0p4TlV6Y3E3Z1ozTGF6ck5Pc0lNNndxR3N2RFdiMHM1MWRQYzhQdmlIU1lMck5waG1faC1EdWJYMEFMVko1amp2R3E"
+      "source": "Hindustan Times",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZlB2cWc5ZlRwNlRLWlhhS3ZtLWZ2SkZyczJJbGY1S0k0UDBkak13V3FqUjdxLXNnMHNBdDdqMXNiUl_2NFVqako0OGdMaHBkQkQwUERTRTVKcVd1RlhoVm1YdWFoTmNqZ1lXVlNYZkJidHpEcUFNVzRiMDRyb0N2MFZjM3RCVDk0ckFxcWZkbFJPbkVwLVk5X3g5VTI0YmhnbnJFMVZMMG5aVzJwQTBuSkFEbW4tYWp1WnFjQS1WWnduVEFCUUFKQVVxWDE0MFJUem9aenhudXVXZU05N3NDcnJuZnhuUGF0N3poTC1MYVbSAfYBQVVfeXFMTTJSajNCbUIzeUVMV1daeTRFZzF5b0F0Ulc3TG5Va1d6WHpSRldYJnFVd2lxYklheVRuQURyVm96c2o2Z0NkaG1nTlRJSkR5cGdFVEVTd25WSWRvMTNoNjZJUjdYVFVzalFvYUtFWWtqVnUwYUlsYzBEZDdCdTlhUEpNUXVOeUlaS3JoWFJGN3BBQVMxWWVWRG1wR3pEaTF4SkUtOGZUQ2NTR01MOHRrdHNoNUp4Z3hSb1JfaWlsY3BlSElHVXdKZ2dPM05tQjlhMnZvT3FGTUxVTTQ0cmpHTW9Fb3pSc3lWT0xOSUJ2QS00eWgwR2F3?oc=5"
     },
     {
       "id": "law-7",
       "topic": "Law Enforcement",
-      "headline": "Chandigarh Police Record 116 Arrests Across 222 Cybercrime FIRs Registered in 2026",
-      "summary": "Chandigarh Cyber Crime Cell reported 116 arrests across 222 formal FIRs in 2026, recovering tens of millions of rupees lost to financial fraud, fake loan apps, and identity theft rings.",
-      "cyberAngle": "Serves as an operational statistical baseline for state cyber cells evaluating charge-sheet ratios and complaint resolution metrics.",
+      "headline": "Panchkula Police Apprehend 315 Cyber Criminals, Freeze ₹46 Cr in 2026",
+      "summary": "Panchkula Police published annual performance metrics for 2026, recording the arrest of 315 cyber criminals and the lien-marking/freezing of over ₹46 crore across 1,200 bank accounts following prompt helpline reporting.",
+      "cyberAngle": "Highlights the critical importance of immediate golden-hour financial account blocking via the 1930 NCRP portal.",
       "jargon": [
         {
-          "term": "Financial FIR Registration",
-          "plain": "The official documentation of a criminal cyber complaint required to initiate formal police proceedings."
+          "term": "Lien Marking",
+          "plain": "A legal instruction sent to a bank to freeze specific funds in an account suspected of holding crime proceeds."
         }
       ],
       "source": "The Times of India",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV_5cUxQdnlSa2JvX252YzhIMklhak9ZQVkwNDE2bXhTcGNTRFhoNUNWVjNRTFJoM0JSNFFwUzVsalR6RXZMRjUwa3haeEE5Q1lkMnVtT01DOGZSbnpPUWlrc0J4XzEtajZqaVJ3b3lza2tKbDNhYUxyS2d1ZkE1UDR5MEg5QzIzdHJna2xWbE82dnpkdS14V3B5d2xXRE9FV3dHTTJTeWhkcDUyT3ZrUGpPWXRDOVVtNDhWbXhORlE4OFdYRFJMUEJLZFJIRHlaNDBKM1RZeDFQMXRENmZyOVRmZGRfcdIB5gFBVV_5cUxOTmM0XzZ2RlJrSm5IUTVVc3pLT2h0TTdRakpveG82R2l5NktKNGYwN0xfWUl0akdRZlIyUHF4WmRGNW4zYTMzaWlNSUxVcldFNV_xaFd1Tl_TSUxSbVBIaERJZ2p6QUFrbERmbUVPQ2h3M0JNV1FXaF_htHM5Sm10WC1McUtvNkJrQ05tZk05RHpLSFh1R3p0cksxellicGtVdWFMc1F2MUk3dndEUTVlS2s5NEhiS2xYcVpVcGJubG1HaWxQNXkxNy1XNDhmUjlQRjlyOGxiaG41UEsxak9xamJoaExIUQ"
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMFR1TFlJS1VQcG1RSDBUQWN3amNVcDdtT2RGd1lESHZHSlc4VmxndTI0dGJFOWxERzd0bWhOaXpOUTNzSWJaV2NQbWNPRVNsLWx4blFuNnR6MXdiUXZ3Uk5ITlk0TEhPTjNzSDRzaDlTNzc5S3FxOVpQdFpvSVpSempndnlHNjRvd1VuV1V5YnF0MFc1bnpiN2xWZ3FmZGh6VEdGU3FKRnR2b3ByN0dkQkZnSWFuVUhXTnhCWWtTQTBYS1Y3QzlDRGRYUnJfZW5hTEdiN2ZrZzROWFAz0gHiAUFVX3lxTE0yRFRvbXl4Wl_2enN5QzhiaXE5TGtUVzI4RmlaYVN6UDBINVlHRGhid0tBdEFUT0FvdmJIRlBfWWE2MWx6Q0Z2eXZlQ3oxSWJrd3VKRkx6azJhZFZpbU5qejBWandqZHp1NEhYX0xaekhwTWRWT0tOTEU1d3JDZk5hRkZnN3RUUWRyMEctdFRsUDlBczJYMGJDT2hEZXVlczlBVjBiOE9Fd3VBbTZvVTlJZ21QekpUWEZsS1czTHJuYlJYTXBrSG5RME0zbkViX05QRzZNQ3AwOHpoRDR5bUw4THc?oc=5"
     },
     {
       "id": "law-8",
       "topic": "Law Enforcement",
-      "headline": "INTERPOL African Crackdown Nets 1,462 Arrests and Recovers $105 Million",
-      "summary": "INTERPOL coordinated an Africa-wide cybercrime crackdown resulting in 1,462 arrests and the recovery of $105 million. The operation targeted BEC schemes, digital extortion rings, and unauthorized payment processing hubs across multiple countries.",
-      "cyberAngle": "Highlights international law enforcement coordination models useful for cross-border cyber intelligence sharing.",
+      "headline": "Chandigarh Reports ₹62.74 Crore Cyber Fraud Losses in 2026",
+      "summary": "Chandigarh Cyber Crime Cell reported total victim losses of ₹62.74 crore during 2026, with share market investment scams and task-based online job offers accounting for over 70% of reported financial fraud cases.",
+      "cyberAngle": "Useful empirical data for targeting local public awareness drives on high-prevalence fraud operational modalities.",
       "jargon": [
         {
-          "term": "Extortion Processing Hub",
-          "plain": "A centralized technical facility used by cybercriminals to send ransom demands and process coerced payments."
+          "term": "Task-Based Fraud",
+          "plain": "A scam where victims are paid small initial rewards for completing simple online tasks before being coerced into sending large deposits."
         }
       ],
-      "source": "Interpol",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV_5cUxNTHhGTjNXS2d2OFFlMVJzMGxOdnIxQ0JyakVXV3dSZlFuc2pNZEYya2F2MnUtaEkwLVJQV1M3Wjg2Nk5seTJDRDhHMHVVRnFJX01VMVYycVFHSjIwcmV4RHE4dkUwRmJwYU5veGdoVlVCU2E4UzY5LXJhMnZoRTJ2YkZWRkRyangwYVZXY29XUVlwSXBIRUx5VVBQUDZ5QkhkZlItLWxMbG03WGpsWWhIbUZGY2lyZlIzcmdaZDYxRjVRTFBHUG1hUmln"
+      "source": "The Tribune",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjd6eG9kSDNJc2tQc29UaEJrNGJrTnhBd0JQRk0ySGwxek9IOC01MmpXX3JocDZlamtxX2F6bXBkVjVwWEkydXF1bkJnZE5mSnNZQ0RxWFFzLXJmbDdxenNad2V3YVlpem9NRUp6NzZweTUtZ19IRUJyTjFvckMzSGxqbGZwb2R5Vm5ZWnB3NXZGWVhFNGxRNmlEWndLSmI4WExNSFhDWkVKZXJ1UWFQb3VyMNIBtwFBVV95cUxQaXJUZVVMNGJ2R1hnakZfeVVRY2gwUkJNQm94V0NnYmNwOTlreksweXdWOV_aUzdCcUtyX1VZamNfXy16a0l6ZHFtbmlWQlRfaDNoQUlPeVFkNlhMYS1lbDdZdjhyUVE1QTltS2JTczVrdUt0UXEwN0FfdXNvVURGcHZsRkpXVDVPMDQ1T015LWlFRWFjOGR4dkRGNTNPM3hzcWpKZ0VXNV_rc05HWTFHN0lYd2p1Ylk?oc=5"
     },
     {
       "id": "law-9",
       "topic": "Law Enforcement",
-      "headline": "Europol Seizes KillSec Ransomware Infrastructure and Arrests Suspected Leader",
-      "summary": "Europol and international partner agencies seized command-and-control servers, dark web leak portals, and communication channels belonging to the KillSec ransomware organization, arresting a teenager suspected of orchestrating attacks on critical services.",
-      "cyberAngle": "Provides insights into ransomware infrastructure takedown strategies and forensic server seizure procedures.",
+      "headline": "Year-End Scam Alert Flags Fake APK Files and Digital Arrests",
+      "summary": "Cyber security agencies issued a New Year alert warning the public against malicious Android application packages (APKs) distributed via messaging apps promising holiday rewards, alongside ongoing digital arrest schemes.",
+      "cyberAngle": "Directly relevant for officers analyzing seized mobile devices containing malicious sideloaded APK payloads.",
       "jargon": [
         {
-          "term": "Leak Portal Seizure",
-          "plain": "Taking operational control of a dark web site used by ransomware attackers to publish victim data."
+          "term": "Sideloaded APK Payload",
+          "plain": "An Android application package installed manually outside official app stores, often containing hidden Trojan spyware."
         }
       ],
-      "source": "Europol",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV_5cUxOTnNvT1lkQW9IbUhmSW01TVBOZE5Ca2llTzE0cktpdEczTm1GMGt3eHJ2OUlWY1M1SFN6V2h6NHB5OTZwN08zNWJudzFRRVFFREYxMDRjZlhuMHdlUTdTQ0xabzlSaGNZQnJQcVBRR0lIZ0daMVR5czFieVM0TXZIWDJac01TRERNOGJzM1U0WXVlZkZvWG1TRjNLcndkd0gtUmZhUUZsTFdqcFhPQ05FZE55U0F5aFhzQXpObVZpNjhPWkFvR01mVnAwN0wxaTNvQ0RpaEpDMGRBREJySFdlNEFha2s2TldmbVBz"
+      "source": "The Economic Times",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPOFZpcjkyS3hkcUJ2ZFo0a2pBZU1WcHlYX1NqMV8zczhpcXpfeVN2V0JJWG16YlktbjRBWUlPTV_pcUhaSV_WNXNPZDl5Z0dsa20tY3htZnYxZ2h0NkJKMU5qWWtRS3VnaHRPcTBMV2FRa1hNUG5IR2c0d3drWmc2MTIxUWRwVUstYVJBalp5NnhBNHB1dXlxQ1hIVnY2VlAyWGxBZHp1MVViSkFJcE9IcjJ1STVTN2ZacFRFUU9BUno2enBvYjlVZU55N0IzTV_aNE9ZQTYzSFhTeWlkWEc3NUpXN3QwVnJBb0ZnQ0ZuRU03cTNycWFOT3l6Zk5LNTdsN3ZjV1JtNHVHdXpWLXdDSGd5bVF6aEVBODJ2YWlqc3hrQdIBpwJBVV95cUxPX2VxV0RfM1pHMWhQdkVMR3BfOWZMQWFJLXN3QXlWclhpZUt6anJUNmpXWDV3RXBvUExaUFBlX0hSejlYNmhTb0gwRUE0SEVwdllMSnRTWFNmQjNIbjh2Q24yejZVOTNZZXhRY09Dam5MOExJR0NReWJLbDZvT2x2VXUzS0pCSlM3UmJxb3c1YllYbDcxRWphUUpwamJac3pRVWpyNmZWQi1QY3J1V0w1TElmLUo0SHYwLVBEdkowQUNlc1hJVTZNUEE1ZmFhazl4N0FWVGtfNTQyNkt1OEJDVktoTFUzbWlqZVZIRVNVSHBrQkJzQXVLems3Ny1SN0VWaDVrV0VMUmNKbjJSVGE0aFJQSzNGVW1OUzlxcm9fLXUtNkhVeTdr?oc=5"
     },
     {
       "id": "law-10",
       "topic": "Law Enforcement",
-      "headline": "FBI Takes Down Virtualine Infrastructure Supplying Cybercrime Servers",
-      "summary": "The FBI executed a coordinated domain seizure targeting Virtualine, a Bulletproof hosting network that provided bulletproof server infrastructure, proxy routing, and bulletproof domains to global cybercrime syndicates.",
-      "cyberAngle": "Demonstrates the impact of seizing Bulletproof hosting assets to disrupt malicious botnet command infrastructure.",
+      "headline": "Mumbai Police Bust 7-Member Inter-State Fraud Gang",
+      "summary": "Mumbai Police arrested seven members of an inter-state cyber syndicate operating out of multiple regional hubs. The gang specialized in procuring compromised SIM cards and opening commercial bank accounts using forged identity documents.",
+      "cyberAngle": "Provides tactical insights for identifying illegal SIM distributor channels supporting organized cyber crime syndicates.",
       "jargon": [
         {
-          "term": "Bulletproof Domain Seizure",
-          "plain": "Legal takeover of internet web domains managed by service providers who intentionally ignore law enforcement abuse reports."
+          "term": "Compromised SIM Channel",
+          "plain": "Mobile phone SIM cards fraudulently activated using stolen identity documents to bypass telecom verification."
         }
       ],
-      "source": "Bitdefender",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV_5cUxOUkoxUUh2Nk4zbXZjcWR3OXZ5NUN2YnUyMGRBbXJ0S2VQSVVURFRIZlV3M3lTd1lIMXVONl9IUDJHckRBck9SNHMtRHh6aHdvZTZhTWVaUExwX09VeTJzdUdxQ05xYmxkaWlONnpCeWFFaElXU0FGZFpySnFmVk9nS2tWS2NqaXVoZjB2eFgyWnJYTnY4ZGQ0VXZxbzlCeXlKelpSZQ"
+      "source": "Mumbai Mirror",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa2h4WVM2MlF0QVlUNUdLTEZlcEF4cWQ4YVN1MVFqaU8yU1ZtSWdwdEZ1dy1SbFlpXzczU0JOVjRqc0ZHbWd6cHJKT292U0R0eVZjdFNpMURoVnNwckJRa1_XWndTUE5naDhLSko4ZmVlTkFmeXcxUUJqeGtibmkwSmRuWVhSTV_NQTV6M1_9dVY?oc=5"
     },
     {
-      "id": "hack-1",
+      "id": "hacking-1",
       "topic": "Hacking",
-      "headline": "NSA and CISA Warn of AI Cryptanalysis Advances Threatening P-256 and Ed25519",
-      "summary": "Federal security agencies urged immediate transition away from P-256 and Ed25519 algorithms after AI-driven mathematical advancements significantly reduced the computational work required to solve underlying discrete logarithm problems.",
-      "cyberAngle": "Critical advisory for officers reviewing security architectures of municipal VPNs, government portals, and financial APIs.",
+      "headline": "CISA Orders Urgent Federal Patching for HaloPSA Halo2Shell Vulnerability",
+      "summary": "CISA added CVE-2026-160777 (Halo2Shell) to its Known Exploited Vulnerabilities catalog after confirming active exploitation against HaloPSA instances. Threat actors utilized anonymous ticket-creation API calls weeks prior to public disclosure to execute arbitrary code.",
+      "cyberAngle": "Critical alert for cyber officers to audit IT support systems and ticketing platforms connected to public agency networks.",
       "jargon": [
         {
-          "term": "Mathematical Work Factor",
-          "plain": "The total estimated computational effort and time required for a computer to break a specific cryptographic key."
+          "term": "Halo2Shell (CVE-2026-160777)",
+          "plain": "A critical authentication bypass flaw in HaloPSA software allowing unauthenticated remote code execution via ticket APIs."
         }
       ],
       "source": "The Hacker News",
-      "date": "31 Dec 2026",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      "date": "01 Jan 2027",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
     },
     {
-      "id": "hack-2",
+      "id": "hacking-2",
       "topic": "Hacking",
-      "headline": "Zoho Confirms Customer Data Theft Following Employee Credential Compromise",
-      "summary": "Business software vendor Zoho confirmed attackers compromised two corporate employee accounts through social engineering, exfiltrating customer directory records. The company stated payment details and user passwords remained uncompromised.",
-      "cyberAngle": "Highlights risks of social engineering targeting administrative staff to gain lateral entry into enterprise customer databases.",
+      "headline": "Foxit Discloses Admin Console Breach; Revocation of Entra App Secrets Urged",
+      "summary": "Foxit confirmed a coordinated cyber attack exploiting a cross-tenant authorization vulnerability within the Foxit Admin Console. Attackers accessed enterprise customer credentials, prompting urgent calls to revoke Microsoft Entra integration secrets.",
+      "cyberAngle": "Instructs incident response teams to inspect multi-tenant cloud application secrets when investigating corporate data exfiltration.",
       "jargon": [
         {
-          "term": "Directory Exfiltration",
-          "plain": "Unauthorized copying of organized business contact and administrative records from a corporate database."
+          "term": "Cross-Tenant Authorization Vulnerability",
+          "plain": "A cloud platform software flaw permitting an authenticated user from one customer account to access data belonging to another customer."
         }
       ],
       "source": "The Hacker News",
-      "date": "31 Dec 2026",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+      "date": "01 Jan 2027",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
     },
     {
-      "id": "hack-3",
+      "id": "hacking-3",
       "topic": "Hacking",
-      "headline": "AI-Assisted Threat Actors Abuse HaloPSA Ticket API Prior to Public Disclosure",
-      "summary": "Researchers observed an AI agent harness abusing anonymous ticket creation endpoints in HaloPSA 24 days before public vulnerability disclosure. The automated agent tested payload inputs systematically without triggering basic web application firewalls.",
-      "cyberAngle": "Demonstrates how AI-driven automated reconnaissance enables threat actors to exploit unpatched API endpoints before CVE releases.",
+      "headline": "Zapier Discloses Employee Account Compromise Exposing Customer Records",
+      "summary": "Workflow automation platform Zapier disclosed that unauthorized actors compromised an employee credential to access its Looker analytics environment, querying customer logs and configuration tokens over a four-month window.",
+      "cyberAngle": "Crucial context for investigating downstream enterprise API token compromises originating from central automation aggregators.",
       "jargon": [
         {
-          "term": "Ticket Creation Endpoint",
-          "plain": "A specific software link in a helpdesk system that permits users or external scripts to submit support requests."
+          "term": "Analytics Query Abuse",
+          "plain": "Using legitimate internal data analysis tools to systematically pull and exfiltrate sensitive stored user logs."
         }
       ],
       "source": "The Hacker News",
-      "date": "31 Dec 2026",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+      "date": "01 Jan 2027",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
     },
     {
-      "id": "hack-4",
+      "id": "hacking-4",
       "topic": "Hacking",
-      "headline": "Mass Exploitation Campaign Targets Critical Citrix NetScaler Flaw Globally",
-      "summary": "A high-velocity attack campaign scanned over 9,300 Citrix NetScaler endpoints across 69 countries using an authentication bypass flaw (CVE-2026-19490), obtaining 94 unauthorized administrative sessions within eight seconds.",
-      "cyberAngle": "Critical for officers investigating corporate network intrusions involving VPN gateway devices and remote access gateways.",
+      "headline": "ZeroTier Suffers Breach via Legacy Central Zero-Day Vulnerability",
+      "summary": "Virtual networking provider ZeroTier disclosed a breach of internal databases and code repositories resulting from an unpatched vulnerability in its Legacy Central management platform, advising users to recreate sensitive virtual networks.",
+      "cyberAngle": "Informs infrastructure security teams to re-evaluate software-defined network (SDN) access controls and network segmentation.",
       "jargon": [
         {
-          "term": "Authentication Bypass Session",
-          "plain": "Gaining an active administrator login token without providing valid username or password credentials."
+          "term": "Software-Defined Network (SDN)",
+          "plain": "A virtualized network infrastructure managed centrally via software rather than physical hardware routers."
         }
       ],
       "source": "The Hacker News",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    },
+    {
+      "id": "hacking-5",
+      "topic": "Hacking",
+      "headline": "GitHub Patches Actions Flaw Capable of Hijacking CI/CD Workflows",
+      "summary": "GitHub deployed an emergency patch addressing a security flaw in GitHub Actions that could allow attackers to execute unauthorized commands within automated continuous integration pipelines, temporarily restricting execution features.",
+      "cyberAngle": "Highlights software supply chain risk vectors where altered build scripts inject backdoors directly into compiled applications.",
+      "jargon": [
+        {
+          "term": "CI/CD Pipeline Hijacking",
+          "plain": "Injecting malicious code into automated software build and deployment systems to compromise final software releases."
+        }
+      ],
+      "source": "The Hacker News",
+      "date": "01 Jan 2027",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    },
+    {
+      "id": "hacking-6",
+      "topic": "Hacking",
+      "headline": "Anthropic Confirms Defending Against Breach Targeting AI Model Code",
+      "summary": "Anthropic confirmed detecting and neutralizing a cyber intrusion attempt executed by the same threat actors who recently breached Google's repositories to steal Gemini 4 model code, reporting no internal data exposure.",
+      "cyberAngle": "Demonstrates heightened nation-state targeting of frontier AI companies to exfiltrate proprietary model architectures.",
+      "jargon": [
+        {
+          "term": "Model Architecture Theft",
+          "plain": "Unauthorized exfiltration of proprietary neural network design code and underlying training configurations."
+        }
+      ],
+      "source": "The Hacker News",
+      "date": "01 Jan 2027",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+      "id": "hacking-7",
+      "topic": "Hacking",
+      "headline": "Citrix NetScaler Exploited Massively in 8-Second Auth Bypass Attacks",
+      "summary": "Security researchers observed mass exploitation of CVE-2026-19490 across thousands of Citrix NetScaler endpoints globally, where automated attack tools bypassed authentication to hijack 94 active administrative sessions in seconds.",
+      "cyberAngle": "Critical warning for law enforcement network administrators running Citrix gateways to verify active patch levels immediately.",
+      "jargon": [
+        {
+          "term": "CVE-2026-19490",
+          "plain": "A critical authentication bypass flaw in Citrix NetScaler permitting remote attackers to generate valid administrative sessions."
+        }
+      ],
+      "source": "The Hacker News",
+      "date": "01 Jan 2027",
       "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
     },
     {
-      "id": "hack-5",
+      "id": "hacking-8",
       "topic": "Hacking",
-      "headline": "Ubiquiti Releases Security Updates for Critical UniFi Operating System Flaws",
-      "summary": "Ubiquiti issued urgent patches addressing 10 vulnerabilities across UniFi OS routers and gateways, including critical path control flaws (CVE-2026-162355) that allowed unauthenticated remote access.",
-      "cyberAngle": "Essential knowledge for securing edge router hardware across police stations and regional municipal facilities.",
+      "headline": "Virginia Declares State of Emergency Over Escalating AI Cyberattacks",
+      "summary": "The Governor of Virginia declared a official state of emergency after AI-accelerated cyber intrusion attempts overwhelmed public sector agency firewalls, marking the first emergency decree targeting AI-driven threats.",
+      "cyberAngle": "Serves as a precedent for emergency response escalation when AI-automated cyber operations target government systems.",
       "jargon": [
         {
-          "term": "Path Control Flaw",
-          "plain": "A programming mistake allowing an attacker to manipulate file storage paths to overwrite system configuration files."
-        }
-      ],
-      "source": "The Hacker News",
-      "date": "31 Dec 2026",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
-    },
-    {
-      "id": "hack-6",
-      "topic": "Hacking",
-      "headline": "New macOS 'RPG Stealer' Poses as Fake Chrome Update to Harvest AI Tokens",
-      "summary": "Cybersecurity researchers uncovered macOS stealer malware disguised as a Chrome browser update. The payload targets stored passwords, crypto wallets, and developer authentication tokens for AI tools including Claude Code and Codex.",
-      "cyberAngle": "Highlights expanding malware targets, specifically targeting AI developer credentials and session keys stored on macOS endpoints.",
-      "jargon": [
-        {
-          "term": "Developer Token Theft",
-          "plain": "Extracting digital security tokens stored on a developer's computer to access cloud AI software subscriptions illegally."
-        }
-      ],
-      "source": "The Hacker News",
-      "date": "31 Dec 2026",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
-    },
-    {
-      "id": "hack-7",
-      "topic": "Hacking",
-      "headline": "Thousands of iPhones Infected by 'P7' Stealer Hiding Command Nodes in Brand Logos",
-      "summary": "An active mobile stealer campaign dubbed P7 infected thousands of iOS devices across 90 countries. The malware extracts WeChat messages, saved passwords, and crypto keys, using steganographic image logos to hide server addresses.",
-      "cyberAngle": "Alerts forensic examiners to steganography techniques used in mobile malware to bypass network traffic detection rules.",
-      "jargon": [
-        {
-          "term": "Steganographic Logo Embedding",
-          "plain": "Concealing secret server addresses or command instructions inside the pixel data of seemingly harmless image files."
-        }
-      ],
-      "source": "The Hacker News",
-      "date": "31 Dec 2026",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
-    },
-    {
-      "id": "hack-8",
-      "topic": "Hacking",
-      "headline": "Apache Software Foundation Breached via Public Demo System Credential Pivot",
-      "summary": "The Apache Software Foundation disclosed a system breach after intruders accessed internal backup servers. Attackers gained initial access through administrator credentials embedded within a public demonstration instance of Apache Syncope.",
-      "cyberAngle": "Demonstrates how public sandbox and demo environments can serve as pivot vectors into core organization networks.",
-      "jargon": [
-        {
-          "term": "Public Sandbox Pivot",
-          "plain": "Using an unmonitored test environment accessible to the public as a stepping stone to break into restricted internal networks."
-        }
-      ],
-      "source": "The Hacker News",
-      "date": "31 Dec 2026",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-    },
-    {
-      "id": "hack-9",
-      "topic": "Hacking",
-      "headline": "Google Confirms Theft of Gemini 4 AI Model Source Code in Cloud Environment Breach",
-      "summary": "Google disclosed that threat actors exploited compromised employee credentials to breach a standalone cloud test environment, exfiltrating code copies of unreleased Gemini 4 AI models.",
-      "cyberAngle": "Highlights growing threat actor focus on exfiltrating high-value proprietary AI model source code and weights.",
-      "jargon": [
-        {
-          "term": "Model Source Exfiltration",
-          "plain": "The unauthorized downloading of core programming code and parameter weights defining an artificial intelligence system."
-        }
-      ],
-      "source": "The Hacker News",
-      "date": "31 Dec 2026",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-    },
-    {
-      "id": "hack-10",
-      "topic": "Hacking",
-      "headline": "26-Year-Old Linux Glibc Flaw Allows Local Root Escalation Across Major Distributions",
-      "summary": "A 26-year-old vulnerability discovered in the GNU C Library (glibc) allows local unprivileged users to escalate execution privileges to root across standard installations of major Linux operating systems.",
-      "cyberAngle": "Crucial for police IT administrators to immediately patch Linux server fleets and digital forensic workstation environments.",
-      "jargon": [
-        {
-          "term": "Local Privilege Escalation",
-          "plain": "Exploiting a software bug to upgrade a low-level user account to full administrative system control."
+          "term": "AI-Driven Intrusion",
+          "plain": "Cyberattacks executed using artificial intelligence algorithms to adaptively evade detection and find system vulnerabilities."
         }
       ],
       "source": "BleepingComputer",
-      "date": "31 Dec 2026",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+      "date": "01 Jan 2027",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
     },
     {
-      "id": "quant-1",
-      "topic": "Quantum Computing",
-      "headline": "Rigetti 108-Qubit Quantum System Deployed Successfully at C-DAC Bengaluru",
-      "summary": "Rigetti Computing successfully installed its 108-qubit Cepheus-class quantum computer at India's Centre for Development of Advanced Computing (C-DAC) in Bengaluru. The $8.4 million modular system represents the largest operational quantum computer installed in India to date.",
-      "cyberAngle": "Marks a milestone for India's national quantum infrastructure, with direct implications for national post-quantum cryptography research.",
+      "id": "hacking-9",
+      "topic": "Hacking",
+      "headline": "Vim Text Editor Vulnerability Enables Command Execution via Files",
+      "summary": "A high-severity security vulnerability discovered in the Vim command-line text editor allows malicious actors to execute arbitrary operating system commands whenever a victim opens a crafted text file.",
+      "cyberAngle": "Directly impacts forensic examiners inspecting raw text files or code snippets on Linux and macOS analysis workstations.",
       "jargon": [
         {
-          "term": "Modular Quantum Processor",
-          "plain": "A quantum computing architecture composed of interconnected chips that can be upgraded independently."
+          "term": "Arbitrary Command Injection",
+          "plain": "A security flaw allowing an attacker to execute hidden operating system commands through unvalidated file inputs."
+        }
+      ],
+      "source": "BleepingComputer",
+      "date": "01 Jan 2027",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+    },
+    {
+      "id": "hacking-10",
+      "topic": "Hacking",
+      "headline": "NSA and CISA Disclose Weaknesses in Traditional Cryptography Algorithms",
+      "summary": "U.S. cybersecurity agencies formally confirmed mathematical weaknesses discovered by AI research models impacting widely deployed public-key algorithms, including standard Elliptic Curve Cryptography (ECC) and Diffie-Hellman key exchanges.",
+      "cyberAngle": "Provides core intelligence for government cyber units to initiate timeline planning for post-quantum cryptographic migration.",
+      "jargon": [
+        {
+          "term": "Diffie-Hellman Key Exchange",
+          "plain": "A foundational mathematical protocol allowing two parties to establish a shared secret key over an insecure channel."
+        }
+      ],
+      "source": "BleepingComputer",
+      "date": "01 Jan 2027",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    },
+    {
+      "id": "quantum-1",
+      "topic": "Quantum Computing",
+      "headline": "US Agencies Accelerate PQC Migration Timelines Following SI Discoveries",
+      "summary": "U.S. federal agencies and NIST issued accelerated post-quantum migration mandates after research labs demonstrated AI breakthroughs reducing the mathematical work factor needed to break conventional public-key encryption.",
+      "cyberAngle": "Informs national security policy leads on urgent cryptographic transition requirements across critical government infrastructure.",
+      "jargon": [
+        {
+          "term": "ML-DSA-65",
+          "plain": "A standardized lattice-based digital signature algorithm designed to remain secure against quantum computer decryption."
+        }
+      ],
+      "source": "The Quantum Insider",
+      "date": "01 Jan 2027",
+      "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/"
+    },
+    {
+      "id": "quantum-2",
+      "topic": "Quantum Computing",
+      "headline": "Rigetti Installs 108-Qubit Cepheus Quantum Computer at India's C-DAC",
+      "summary": "Rigetti Computing completed installation and acceptance testing of its 108-qubit Cepheus-class quantum processor at the Centre for Development of Advanced Computing (C-DAC) in Bengaluru, creating India's largest operational quantum system.",
+      "cyberAngle": "Significant milestone for Indian law enforcement research teams preparing localized quantum decryption and post-quantum defense testbeds.",
+      "jargon": [
+        {
+          "term": "Cepheus-Class Processor",
+          "plain": "A modular 108-qubit superconducting quantum computing chip architecture engineered for high-fidelity multi-qubit gates."
         }
       ],
       "source": "Quantum Computing Report",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "url": "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac/"
     },
     {
-      "id": "quant-2",
+      "id": "quantum-3",
       "topic": "Quantum Computing",
-      "headline": "Srsti Quantum and SRMIST Unveil Indigenous 10-Qubit Superconducting Processor",
-      "summary": "Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting transmon quantum processor in Amaravati. The consortium outlined development targets reaching 65 qubits by mid-2027.",
-      "cyberAngle": "Highlights expanding indigenous quantum hardware manufacturing capabilities within Indian research institutes.",
+      "headline": "Andhra Pradesh Formulates Quantum Cybersecurity Task Force",
+      "summary": "The state government of Andhra Pradesh announced plans to launch a specialized Quantum Cybersecurity Task Force to prepare state digital infrastructure and banking networks against post-quantum encryption threats.",
+      "cyberAngle": "Highlights state-level law enforcement initiative models for establishing dedicated post-quantum cybersecurity units.",
       "jargon": [
         {
-          "term": "Superconducting Transmon Architecture",
-          "plain": "A design for quantum computing chips using microelectronic circuits cooled to near absolute zero."
-        }
-      ],
-      "source": "Quantum Computing Report",
-      "date": "31 Dec 2026",
-      "url": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/"
-    },
-    {
-      "id": "quant-3",
-      "topic": "Quantum Computing",
-      "headline": "Andhra Pradesh Formulates Dedicated Quantum Cybersecurity Task Force",
-      "summary": "The government of Andhra Pradesh announced plans to establish a specialized quantum cybersecurity task force aimed at auditing state infrastructure readiness, updating public encryption standards, and promoting post-quantum technology adoption.",
-      "cyberAngle": "Directly relevant for state-level cyber crime branches coordinating infrastructure audits and post-quantum migration frameworks.",
-      "jargon": [
-        {
-          "term": "Post-Quantum Audit Framework",
-          "plain": "A systematic inspection protocol to identify legacy encryption keys in government networks and replace them with quantum-safe alternatives."
+          "term": "Post-Quantum Migration Task Force",
+          "plain": "A dedicated institutional working group tasked with replacing legacy encryption standards across public networks."
         }
       ],
       "source": "Moneycontrol.com",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV_5cUxQek5DSmZWZ3l2ZUNYNldOaW5nNnNyQ0dMYXl0bGZMSERFZTR6QlM1OW5zQVVXMkNjX2pKS2xTQXlqU1NKaHFkem5LM3W-THZXT0VLSkFmWUxrWWJNcHFqeklRazdpMkpuUzV3Zk5LR3ltX3NWdU95bHlHVmxtVkQ3NV_jNHAwU0xvakF0WC10S2tPSU93azM3ZVc0X2RJZ1JiMDJFWXRHeG93aUdoRElpWmRvdUJxSzNaUUNRQVZlMWltR0FGUnVySUlBcEVPY3czZVdFcVRhNUJsMkc3Z3MxeDN6bWZmQ1E1clN3M9IB8gFBVV_5cUxQMnNsRFV2SzlOZnRNMXBoR1pjQjJETTFLVno5NWlRWkxZcjR3UDVzelhMMkw2RGJiRzhqZXN1Y3ZPSV_jQWlfREVwNS1qNmpPcmtOZVpRX09pWjNndFV2YWt5eDdFa1VvY0NSeGZEa2c4bW1Jd1Z2OGFPbG9hbjV4YkhVdVBkbVR4S2k2MVM0U3ppSFVUWFNBcXEzQVFsbE9fd0lkNjdlSEVPSUlOeDQyNjEzOXB3SjVGNkI0ZlAyRUxuOUdWY1ZNVGVhNkFGV0ZIRU9oUDk2Z0poVEg2alIxM0NOay1lYmFWVFhDYzRZRGpYZw?oc=5"
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQek5DSmZWZ3l2ZUNYNldOaW5nNnNyQ0dMYXl0bGZMSERFZTR6QlM1OW5zQVVXMkNjX2pKS2xTQXlqU1NKaHFkem5LM3ctTHZXT0VLSkFmWUxrWWJNcHFqeklRazdpMkpuUzV3Zk5LR3ltX3NWdU95bHlHVmxtVkQ3NV_c4cDBTTG9qQXRYLXRLa09JV3drM3RlVzRfRElnUmIwMkVZdEd4b3dpR2hESUlaZG91QnFLM1pRQ1FBVmUxaW1HQUZSdXJJSUFwRU9jdzNlV0VxVGE1QmwyRzdnczF4M3ptZmZDUTVyU3cz0gH8gFBVVfeXFMLVB2c2xEVXZLOE5mdE0xcEdaY0IyRE0xS1Z6OTVpUVpMWXI0d1A1c3pYTDJMNkRiYkc4amVzdWN2T0lfY0FsZkRFcDUtajZqT3JrTmVaUV_PaVozZ3RVdmFreTdFa1VvY0NSeGZEa2c4bW1Jd1Z2OGFPbG9hbjV4YkhVdVBkbVR4S2k2MVM0U3ppSFVUWFNBcXEzQVFsbE9fd0lkNjdlSEVPSUlOeDQyNjEzOXB3SjVGNkI0ZlAyRUxuOUdWY1ZNVGVhNkFGV0ZIRU9oUDk6Z0phVEg2alIxM0NOay1lYmFWVFhDYzRZRGpYZw?oc=5"
     },
     {
-      "id": "quant-4",
+      "id": "quantum-4",
       "topic": "Quantum Computing",
-      "headline": "WhatsApp Announces Implementation of Quantum-Resistant Messaging Protocols",
-      "summary": "Meta announced an upcoming security upgrade for WhatsApp integrating quantum-resistant key distribution protocols. The upgrade protects end-to-end encrypted messaging streams against long-term harvest-now-decrypt-later intelligence gathering.",
-      "cyberAngle": "Informs law enforcement on structural changes to mobile messaging key exchanges during legal interception and forensic data analysis.",
+      "headline": "Canton Network and Zcash Deploy Post-Quantum Signatures on Mainnet",
+      "summary": "Canton Network and Zcash became the first major public blockchain networks to deploy post-quantum digital signatures live on mainnet, integrating NIST ML-DSA-65 standards and custom Bonsai hash-based signature schemes.",
+      "cyberAngle": "Crucial technical context for cryptocurrency tracing analysts dealing with novel post-quantum transaction structures.",
       "jargon": [
         {
-          "term": "Hybrid Key Exchange",
-          "plain": "Combining traditional public-key algorithms with post-quantum mathematical algorithms to secure communication channels."
-        }
-      ],
-      "source": "Deccan Herald",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV_5cUxQQUhJN0FnSmJKUGF3NGVHM2dISXB3eV_HRnpmcGZqNzdzWGUxeVlaWWpkTC0xaEVxZ3dJbURZMmQ4TzZJUmI3ZXZVd2xiQ0tBT2JXc3Vld3NDdzJ4M01jNXRlWUQyQTBXYjh0Qy1rZmlHSXpHQi1YVTVVak9JTm1kTV_eM01jUS1NWnRvR2s2bEp0ZlNDbm1OdG5vaUZCb214NXVNblZpYkRSd1FKdFJMMFlNNUN2RjBuY21MVU1Ob2VGR2NwclBwQnNXUVdWWVk4OFdJQVVGUXQwYUc1V1JJaGFrR01mdUl0aGdRRg?oc=5"
-    },
-    {
-      "id": "quant-5",
-      "topic": "Quantum Computing",
-      "headline": "US Agencies Urge Accelerated PQC Migration Timelines Following AI Disclosures",
-      "summary": "Following disclosures of AI-assisted mathematical breakthroughs weakening discrete log algorithms, U.S. federal agencies mandated accelerated timelines requiring critical infrastructure providers to fully adopt post-quantum encryption standards.",
-      "cyberAngle": "Offers a global regulatory model for Indian cyber agencies updating national critical information infrastructure protection protocols.",
-      "jargon": [
-        {
-          "term": "PQC Procurement Mandate",
-          "plain": "A government requirement forcing agencies to buy only software that includes post-quantum cryptographic security."
-        }
-      ],
-      "source": "The Tribune",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV_5cUxNcTloVURkc0VFOHBMVU1pY3ZiZElqSVRVSVdaa0NSbmlWdk1PRjNXZmlTbVFmcXBvZWVuWkVhbnkyNzdsd0tUQjlqQnl2aWdlblp4OTRDQ2w0UjdBa1_iTVRGcGJyekhSSlhTYnBFSzZyWFlyWDF0N2QzUHFBOFVaNFJhOTRkcnFCR1pUZjdJcXh4MXZzZDJkUmFBbUFjdUNzczN1eUpoamRkTEt0QlpZYjNzbnZZbFNibDR4V2FMSGZWWG0weXJoLTBPalVUZHfSAdMBQVV_5cUxUDlXelFjZWczUjZhLTEwMkRfc1JUYU10UnB2VlBGbnpnSENvN1_1dVF1MlhoT0ZUQ1B2RmgxbGoxM3BLNVI5NzhmbkhfZVpTOUZKX2otNVdSZTlGb0tLbWt4SU5LejF6T0pUQnNpRW5ZdkFTanBQcVBvc3dhdGFCRkNVZnN6ZElReVZQQ2c1dHJaVHcydlRqc1llRXpXV3laM1kwZ3l4NDQ0cThJelFKOExrcUpiRWl4bS15aFpuMEdoZEZURDBwR1JOUUdSMWJQUHJZQQ?oc=5"
-    },
-    {
-      "id": "quant-6",
-      "topic": "Quantum Computing",
-      "headline": "Congressional Commission Urges Mandatory Federal Post-Quantum Migration Framework",
-      "summary": "The U.S.-China Economic and Security Review Commission recommended binding legislative mandates requiring federal agencies to submit bi-annual certifications detailing their post-quantum cryptographic migration progress.",
-      "cyberAngle": "Highlights the necessity of binding compliance metrics when enforcing national cyber security mandates.",
-      "jargon": [
-        {
-          "term": "Binding Compliance Certification",
-          "plain": "A legally enforceable requirement for agencies to prove their IT systems meet mandatory security standards."
+          "term": "Bonsai Hash-Based Signature",
+          "plain": "A post-quantum cryptographic signature scheme relying on one-way hash functions rather than traditional integer factorization."
         }
       ],
       "source": "Quantum Computing Report",
-      "date": "31 Dec 2026",
-      "url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration/"
+      "date": "01 Jan 2027",
+      "url": "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/"
     },
     {
-      "id": "quant-7",
+      "id": "quantum-5",
       "topic": "Quantum Computing",
-      "headline": "European Commission Awards €25 Million Contract to Test Satellite Quantum Keys",
-      "summary": "The European Commission awarded a €25 million pilot contract to a Thales Alenia Space consortium to test satellite-based Quantum Key Distribution (QKD) aboard a microsatellite within the IRIS² secure satellite network.",
-      "cyberAngle": "Provides insights into satellite-based quantum communications security protecting orbital telemetry and defense transmissions.",
+      "headline": "Hong Kong PolyU Builds 150-KM Quantum Encryption Network",
+      "summary": "Hong Kong Polytechnic University deployed a 150-kilometer metropolitan quantum chip-based encryption network utilizing 6.7 GHz photonic chips to combine QKD and post-quantum algorithms across city infrastructure.",
+      "cyberAngle": "Provides technical blueprints for secure high-speed communications linking police headquarters and critical municipal datacenters.",
       "jargon": [
         {
-          "term": "Orbital Quantum Key Transmission",
-          "plain": "Beaming quantum-encrypted security keys from satellites to ground stations using optical light pulses."
+          "term": "6.7 GHz Photonic Chip",
+          "plain": "An integrated optical microchip capable of generating high-frequency single photons for quantum key distribution."
         }
       ],
       "source": "The Quantum Insider",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
+      "url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/"
+    },
+    {
+      "id": "quantum-6",
+      "topic": "Quantum Computing",
+      "headline": "Post-Quantum Migration Urgency Increases Following Encryption Advisories",
+      "summary": "Industry reporting details accelerated migration efforts across enterprise banking and defense sectors following warnings from top AI research labs regarding classical encryption weaknesses.",
+      "cyberAngle": "Highlights the necessity for law enforcement agencies to mandate vendor compliance with post-quantum standards.",
+      "jargon": [
+        {
+          "term": "Classical Encryption Weakness",
+          "plain": "Vulnerabilities in mathematical schemes like RSA that make them susceptible to rapid solving by quantum algorithms."
+        }
+      ],
+      "source": "Business Standard",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPajlYZVpfekoyZkVxUTlYT3c2MVlZVHJucks5UXVBWUV1WmhXNFNCNE9PWGpwU05TajF0NUdmSHdDVEJDa0ZyZkV0M2pYT05EZXEtalZyY05ObVM5UGdydWk3TXB5S09tOHYybUhWWGp6TXp0UWh2QUR1S1hrbEJPaFlhcFlMc3dVMFlrXy1ORFRtal81YU1nYlB3dVp4Z0puaEdBWkhzZmxZR1o1aUdySEJpLU02M2dscFlTYTYtLW4yb1J4U1NwX0xnTkVGNmdhUDAzR2pOUWpiSU9PZjhfNnl2NFXSAeoBQVVfeXFMTnNPRzhyeUNzNFZlU1dsRm5ZbEF5ZDFVT3hUaWU4eXZEdlNNV3NQQjV5YnU4am9xMzVCczFlRVYxUnNwblF6SXZaZWtYN09fczBOaGp3MExvU0JaeG9mWFlDdTd5cWNHUUxyMWYyR3BuaTNqTFdDTndSbDFrQWM2dKS3Tkk4RzZwYXpUamJTaVJQdko4WVAzejlraW91WW1GdGlMSzVlQ1lCMlZtYTZHZVE1Nk1uUXU0aWdTWDNmTzBuc0xaTGFRendRVV_xLUY4TF_PMWtJeFhEdEdlcm4yUGtmV2xaUW95MVl3?oc=5"
+    },
+    {
+      "id": "quantum-7",
+      "topic": "Quantum Computing",
+      "headline": "European Commission Awards €25M for Space-Based QKD Demonstration",
+      "summary": "The European Commission awarded a €25 million contract to a satellite consortium led by Thales Alenia Space to pilot quantum key distribution capabilities aboard a low-Earth orbit microsatellite.",
+      "cyberAngle": "Demonstrates satellite-based quantum key distribution methods engineered to secure sovereign military communications globally.",
+      "jargon": [
+        {
+          "term": "Low-Earth Orbit QKD",
+          "plain": "Transmitting quantum cryptographic keys using satellite lasers to ground receivers from low-altitude space orbits."
+        }
+      ],
+      "source": "The Quantum Insider",
+      "date": "01 Jan 2027",
       "url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/"
     },
     {
-      "id": "quant-8",
+      "id": "quantum-8",
       "topic": "Quantum Computing",
-      "headline": "Israel Launches Regulatory Sandbox for Quantum Technology Integration in Banking",
-      "summary": "The Bank of Israel and Israel Innovation Authority introduced a joint regulatory sandbox allowing financial institutions to pilot post-quantum encryption schemes and quantum optimization algorithms within live operational banking environments.",
-      "cyberAngle": "Useful model for Indian banking regulators testing post-quantum encryption resilience across core banking switches.",
+      "headline": "France Commits €271M to Expand Domestic Quantum Infrastructure",
+      "summary": "France closed 2026 with €163 million in commercial quantum startup funding alongside €108 million in direct government commitments aimed at establishing domestic fault-tolerant quantum computing facilities.",
+      "cyberAngle": "Tracks foreign state-backed quantum hardware development, aiding national capability benchmarks.",
       "jargon": [
         {
-          "term": "Banking Switch Optimization",
-          "plain": "Using advanced computing algorithms to process and secure high-frequency transaction messaging between financial institutions."
+          "term": "Fault-Tolerant Facility",
+          "plain": "A computing center hosting quantum hardware capable of continuously correcting physical qubit errors during computation."
         }
       ],
       "source": "The Quantum Insider",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
+      "url": "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026/"
+    },
+    {
+      "id": "quantum-9",
+      "topic": "Quantum Computing",
+      "headline": "Israel Launches Regulatory Sandbox for Quantum Financial Defense",
+      "summary": "The Bank of Israel and Israel Innovation Authority introduced a joint regulatory sandbox permitting financial institutions to pilot post-quantum cryptography and quantum key distribution inside live transaction environments.",
+      "cyberAngle": "Provides a regulatory template for Indian financial regulators to test post-quantum defenses across domestic banking networks.",
+      "jargon": [
+        {
+          "term": "Financial Regulatory Sandbox",
+          "plain": "A controlled framework allowing tech firms to test emerging security technologies under temporary regulatory exemptions."
+        }
+      ],
+      "source": "The Quantum Insider",
+      "date": "01 Jan 2027",
       "url": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance/"
     },
     {
-      "id": "quant-9",
+      "id": "quantum-10",
       "topic": "Quantum Computing",
-      "headline": "Researchers Construct 150-km High-Speed Quantum Network Node Prototype",
-      "summary": "Researchers deployed a 150-kilometer high-speed quantum network utilizing optical fiber channels to distribute quantum keys continuously, mitigating interception risks posed by AI-driven automated decryption.",
-      "cyberAngle": "Highlights advancements in securing long-distance terrestrial fiber networks connecting police command centers.",
+      "headline": "Ojanvu Launches Access to 336-Qubit Room-Temperature Photonic Processor",
+      "summary": "Ojanvu Quantum Labs launched public cloud access to its Planck 2 photonic quantum system containing 336 qubits operating at room temperature, though independent audits noted ongoing challenges in demonstrating quantum advantage over classical supercomputers.",
+      "cyberAngle": "Highlights operational progress in non-cryogenic quantum hardware accessible via standard cloud APIs.",
       "jargon": [
         {
-          "term": "Continuous Quantum Key Distribution",
-          "plain": "Transmitting an uninterrupted stream of quantum encryption keys over fiber-optic lines to secure data links."
+          "term": "Room-Temperature Photonic Qubit",
+          "plain": "A qubit system using light particles (photons) that operates without requiring near-absolute-zero cryogenic cooling."
         }
       ],
-      "source": "Tech Xplore",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCWDlkVTBMdDRQdVlRNXA4dVlfaDZ3cGpYUk5tZ3VGUlM4Y0xsT3lzR01XVWJ2Y2F4Q2dyN1FIdm92bWIzVV_TelhsbXowRlp3SWExMi1fY1RmUE5rRGVzWGhnbXlfR3k2dlExYVVDeVp3Q1JUVFhKUw?oc=5"
+      "source": "Quantum Computing Report",
+      "date": "01 Jan 2027",
+      "url": "https://quantumcomputingreport.com/ojanvu-quantum-labs-opens-cloud-access-to-336-qubit-room-temperature-photonic-system-planck-2/"
     },
     {
-      "id": "quant-10",
-      "topic": "Quantum Computing",
-      "headline": "Error-Correction Algorithm Reduces Neutral-Atom Loss Errors in Simulations",
-      "summary": "Quantum computing researchers developed a decoding algorithm that reduced logical error rates by 78 times in neutral-atom quantum simulations by tracking atom disappearance events dynamically.",
-      "cyberAngle": "Technical context for evaluating progress toward fault-tolerant quantum computers capable of breaking legacy encryption.",
-      "jargon": [
-        {
-          "term": "Neutral-Atom Disappearance Decoding",
-          "plain": "Software error-correction logic that detects when a physical atom escapes its optical trap during quantum operations."
-        }
-      ],
-      "source": "The Quantum Insider",
-      "date": "31 Dec 2026",
-      "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/"
-    },
-    {
-      "id": "launch-1",
+      "id": "launches-1",
       "topic": "Tech Launches",
-      "headline": "Snapchat Implements 90-Minute Daily Time Limit for Teenagers Following Settlement",
-      "summary": "Snapchat agreed to institute a mandatory 90-minute daily time limit for teenage users, nighttime notification freezes, and enhanced parental feed controls as part of a $350 million settlement reached with 39 state attorneys general.",
-      "cyberAngle": "Informs officers dealing with juvenile online safety, cyberbullying complaints, and social media platform compliance mandates.",
+      "headline": "Meta Launches Muse AI Platform in India Following WhatsApp Restrictions",
+      "summary": "Meta announced the deployment of its Muse AI platform in India after restricting third-party AI assistants on WhatsApp, expanding its localized consumer AI presence across the region.",
+      "cyberAngle": "Important context for cyber crime officers monitoring automated conversational channels for platform abuse and phishing scams.",
       "jargon": [
         {
-          "term": "Feed Control Override",
-          "plain": "Parental permission settings that restrict a social media app's algorithm from serving unverified video content."
+          "term": "Platform API Restriction",
+          "plain": "Limiting third-party developer access to a platform's messaging API to mandate reliance on proprietary tools."
         }
       ],
-      "source": "The Verge",
-      "date": "31 Dec 2026",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+      "source": "TechCrunch",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY2pqQ0JzM0VGSG1tVjFKR1o2T3VITmkwd3I3X3ltSWQ3WWJsTmtHR0VMVldxMXNQX05aSThNaXg2N2VtM2VuaE5LQ3ZwLVBwOTJCMjRwY21NVHlNc3BxWDRlRnI3WUFMX3ZyYkduTDE4RTU2dVhSSTZORzRZWm94d0lmQmxCTHcxWlpJbW5XTjNlVnc5V3NYeEppMEk?oc=5"
     },
     {
-      "id": "launch-2",
+      "id": "launches-2",
       "topic": "Tech Launches",
-      "headline": "U.S. Bans Prediction Market Gambling Contracts Involving Conflict and Mortality",
-      "summary": "New federal legislation officially bans CFTC-regulated prediction platforms like Polymarket and Kalshi from listing contracts based on war, military strikes, or individual deaths, establishing statutory boundaries on event-based derivatives.",
-      "cyberAngle": "Useful legal precedent when assessing illegal online betting software and unregulated financial derivative operations.",
+      "headline": "Sarvam AI Faces Scrutiny Over Token Factory Hosting Chinese AI Model",
+      "summary": "Indian AI venture Sarvam AI drew industry scrutiny after its newly launched Token Factory infrastructure platform was revealed to host underlying open-source model weights originating from Chinese research groups.",
+      "cyberAngle": "Informs digital forensic teams evaluating sovereign data privacy risks associated with third-party model hosting services.",
       "jargon": [
         {
-          "term": "Statutory Derivatives Boundary",
-          "plain": "Legal limitations dictating which real-world events can be traded as financial contracts."
-        }
-      ],
-      "source": "The Verge",
-      "date": "31 Dec 2026",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
-    },
-    {
-      "id": "launch-3",
-      "topic": "Tech Launches",
-      "headline": "EY Unveils AI-Powered Cyber Performance Management Platform in India",
-      "summary": "Ernst & Young launched an enterprise cyber performance platform in India designed to automate real-time security posture evaluation, compliance benchmark tracking, and automated threat vulnerability mapping for enterprise infrastructure.",
-      "cyberAngle": "Relevant for evaluating automated corporate compliance and posture auditing tools across critical private infrastructure.",
-      "jargon": [
-        {
-          "term": "Postural Vulnerability Mapping",
-          "plain": "Automated scanning that continuously maps connected server assets against known security flaw databases."
-        }
-      ],
-      "source": "EY",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV_5cUxPellfZ2lsOWY4bHF5WENuUk11N1ItSUM1bktSU0dRbTcwRXFyMldoQzBGNi15cjN5WjNUcVBxWVNVWUFqaWlUX_VaVEUxNlQ4dENUTXBlYkJHOUFraE1XZV_nYVlFUXRlMVR2ZDFRc1ZVSmFGTmZlYWtCR0NPa0s3WERndmtvbEVxMzVOMHNSbmthSGN5RzJVMVpqdUJodUtTS0xHbWxrSW84Z2tvR2plbWZvV0hCeWFubEZNYkIzNnhPYzFwWnJYN3ZlOFlScVRYN2tWeVFCalZRMzI1X3VKSWs3TkRPTXcwMENsVUJ5WjMzZEA?oc=5"
-    },
-    {
-      "id": "launch-4",
-      "topic": "Tech Launches",
-      "headline": "India AI Mission Launches Indigenous Video Story Model 'Varya'",
-      "summary": "The India AI Mission unveiled 'Varya', an indigenous video generation model engineered to generate high-quality video stories at reduced compute costs, providing localized AI capabilities tailored for Indian regional languages.",
-      "cyberAngle": "Indian officers must monitor deepfake synthesis risks and automated synthetic media generation capabilities stemming from accessible text-to-video tools.",
-      "jargon": [
-        {
-          "term": "Localized Video Synthesis",
-          "plain": "Generating digital video content programmatically using artificial intelligence optimized for specific cultural and regional contexts."
-        }
-      ],
-      "source": "Press Information Bureau",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvUUFuR0luYk9NQjJQRVp5TlVSS0o3MjF5bnhyZ1ZKbmlwUHRiQXlrTUhYdXgxS3lCZHRxdWJDMkxXU1VVRHplaENaZXY0VUo4LTBNZG84Yk5PVjBIc2tvOXNrVWhCSENMZF_yMFR2azF0ZTBoeEVLQVdR?oc=5"
-    },
-    {
-      "id": "launch-5",
-      "topic": "Tech Launches",
-      "headline": "Rohde & Schwarz Establishes AI/ML Design Center Under Make in India Initiative",
-      "summary": "Rohde & Schwarz announced the opening of a dedicated AI and Machine Learning Design Center in India to develop signal processing, RF security monitoring, and hardware testing solutions under the government's 'Make in India' framework.",
-      "cyberAngle": "Enhances national technical capacity for domestic radio frequency monitoring and electronic intelligence hardware development.",
-      "jargon": [
-        {
-          "term": "RF Signal Processing",
-          "plain": "Analyzing radio frequency electromagnetic waves to identify, decode, and secure wireless communications."
-        }
-      ],
-      "source": "Bisinfotech",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV_5cUxQTkVROXZydU5Kb0xSRkJsTm0yQ3hEbk1ReGhrSHdWNTBYcFpPc0tKV2JES1JJalA5OG9xT3V6LTNmcFU1c1FfdnhsR2dRUlBuVEQyMlJFX1ZMMEtLWGg0NFhZbE55cVg3c2pKdjEzYUdoUHQ5SlFialFyMHFGUGd4eWwzNUMzSTBuVlJHdUdMdXVDLW9MRWJKN1JqU1lHN1pUY01HWm83djZDdVV3VUhFMW5iUklrcVVj_xFZE1oX2tHVmt0cDIyaFh5bVFrOHZmSVd3?oc=5"
-    },
-    {
-      "id": "launch-6",
-      "topic": "Tech Launches",
-      "headline": "Google Announces Startup Support Initiative Offering AI Cloud Credits in India",
-      "summary": "Google launched a program offering cloud infrastructure credits, specialized mentorship, and AI model access to Indian technology startups building enterprise applications across healthcare, finance, and logistics.",
-      "cyberAngle": "Tracks expanding domestic cloud infrastructure adoption among early-stage tech enterprises.",
-      "jargon": [
-        {
-          "term": "Cloud Compute Allocation",
-          "plain": "Granting startups access to remote server processing power and memory to run computational workloads."
-        }
-      ],
-      "source": "Analytics India Magazine",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV_5cUxPanJuX0FEcUZkTlJvU1NJUWpZQ3R5cXNPajJmRGxHSUQ2UnlFdXBzWXotSE9KT3RfMFlNLXFvOU9KRzRpUkEwSzVTRVhxbTlJVmZ2RktMRmVyWjIyVDBDcWlOSFZ_Y25Pa01BRk9GMXVsYmgyREZjdXdCNm9JdUNkeVhadXo5TVlhV096NUVjNFAtWXpVbVo0bWV5TF_ZUmhMRmc?oc=5"
-    },
-    {
-      "id": "launch-7",
-      "topic": "Tech Launches",
-      "headline": "Global Fintech Fest Spotlights Next-Generation Payment Fraud Prevention Products",
-      "summary": "The Global Fintech Fest 2026 featured product launches focused on real-time fraud mitigation, AI-driven biometric identity checks, and automated cross-border merchant compliance verification engines.",
-      "cyberAngle": "Assists officers in staying informed on real-time biometric and transactional safeguards deployed by fintech payment gateways.",
-      "jargon": [
-        {
-          "term": "Biometric Authentication Gate",
-          "plain": "Verifying user identity during financial transactions using facial recognition or fingerprint scans."
-        }
-      ],
-      "source": "MediaNama",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV_5cUxQX2xHdi1vMml6dDVYNjlVZXVUTl_MNFBJMnAwTTNUd253azFTM0lpd3JpU0JhV2ZnXy1XY3gzMEtEcWVRd0HfcG04QjdYRC1sbmctM0NLQ1NjeHBWWWsxNGF4TmY3VmxNZjRWN3hDX3BoTmZlWlktdWdtdm9LUllkVWlB?oc=5"
-    },
-    {
-      "id": "launch-8",
-      "topic": "Tech Launches",
-      "headline": "Industry Report Details Global Capability Center Expansion Across Indian Tech Hubs",
-      "summary": "A comprehensive 2026 industry report tracked new Global Capability Centers (GCCs) established in India by international technology firms, emphasizing software engineering, AI research, and cybersecurity defense centers.",
-      "cyberAngle": "Relevant for assessing institutional cyber infrastructure and threat-intelligence sharing networks within Indian tech hubs.",
-      "jargon": [
-        {
-          "term": "Capability Center Architecture",
-          "plain": "A centralized offshore operational hub managing IT security, engineering, and data analytics for a multinational corporation."
-        }
-      ],
-      "source": "People Matters",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV_5cUxQWU8tckRKeG5neFN3VWRDQ3BZMU5vMF_xaFlydGx4bnh3TlRfWV_xSHMtdlJobkdxb0VxTjA1c1RYT2Z5VGNXVUVzbUt6Sm1YYkMxNDRwbGZTZXAwbFd1RnFXV2xvNENhajdxcE55c1B2bi1LcWg0MFlDQkM4TWFjaVNGLVVJSjV3Xzc3a3dZTUlLM3Y5MDhBUmJXZjVuMnBMbWhhLWlNUG15QmhMMTY3R0c5VExDajZhQXRB?oc=5"
-    },
-    {
-      "id": "launch-9",
-      "topic": "Tech Launches",
-      "headline": "Sarvam AI's Token Factory Platform Draws Scrutiny Over Base Model Deployment",
-      "summary": "Indian AI startup Sarvam AI faced public scrutiny following the launch of its Token Factory platform, with developers questioning the origin and hosting architecture of third-party open-weight base models included in its API catalog.",
-      "cyberAngle": "Highlights supply chain auditing concerns regarding hosted open-weight AI models used by domestic enterprise software applications.",
-      "jargon": [
-        {
-          "term": "Open-Weight API Catalog",
-          "plain": "A suite of hosted artificial intelligence models whose underlying weight values are publicly available for developers to deploy."
+          "term": "Open-Source Model Weights",
+          "plain": "The pre-trained mathematical parameters of a neural network made publicly accessible for fine-tuning."
         }
       ],
       "source": "ET Enterprise AI",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV_5cUxNN2NBNXhHSHFJMEYtOGdlNVhQenpDcjJXQnQxZVRUdmdrRTNwSXNwSXhFZjZUOF83bF_MRG1OMV_0eXNYRWp4NWpvcm02aThpM21aZklSV1ZEWERoOXJFUHFWcktkZnR6T2pTOFh2UU5HQmJvUXVEQkhEWnJCRnhTdHVPOVktLWw5bHlLc0oyTFJXQUh0c1IwdUtoMUFLQzJ2M0J2d0d1ZjB6bWdKb2VhdFNuR21BamJuRWFjTGUzMGltV1VCb3Y2RlZ1V0pjbnFHZnI0ajd2Z2lYb3I1LThqMFVBbHlsbmh2U1lXV25VTzjSAfYBQVVfeXFMT0lCSmI2aDZlYXByN29mUmI4RXRSWnZqa1_3cURiZENMWXdoVzZRRzV2OXQ4YUdLbE1CaXdqVmJNTU9IaUdhbFA1QXcxSkxpeVRHby1kUlZ2cl_kYkRiN3hoSWwyR2d6R3QxZlpSNUR2U0NEMmJoemJ4WjFIVldjQkx5YjR6NjFWSnpXWkNEblZBZHo1Mk5IRjF6LUxYeXo5NFZyd3JFWV_6MENGcjMybUlrdlFnTjh1Q3RtTE1heDJMNzVPb2tsdzJPMmxCT2F6SHI0dkstVVhvRmcydG1wa1JfV3V0blJza2N6N3c0M3F1ZThYbk9n?oc=5"
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN2NBNXhHSHFJMEYtOGdlNVhQenpDcjJXQnQxZVRUdmdrRTNwSXNwSXhFZjZUOF83bF9MRG1OMV_0eXNYRWp4NWpvcm02aThpM21aZklSV1ZEWERoOXJFUHFWcktkZnR6T2pTOFh2UU5HQmJvUXVEQkhEWnJCRnhTdHVPOVktLWw5bHlLc0oyTFJXQUh0c1IwdUtoMUFLQzJ2M0J2d0d1ZjB6bWdKb2VhdFNuR21BamJuRWFjTGUzMGltV1VCb3Y2RlZ1V0pjbnFHZnI0ajd2Z2lYb3I1LThqMFVBbHlsbmh2U1lXV25VTzjSAfYBQVVfeXFMT0lCSmI2aDZlYXByN29mUmI4RXRSWnZqa1_3cURiZENMWXdoVzZRRzV2OXQ4YUdLbE1CaXdqVmJNTU9IaUdhbFA1QXcxSkxpeVRHby1kUlZ2cl_bYkRiN3hoSWwyR2d6R3QxZlpSNUR2U0NEMmJoemJ4WjFIVldjQkx5YjR6NjFWSnpXWkNEblZBZHo1Mk5IRjF6LUxYeXo5NFZyd3JFWV_zMUNGcjMybUlrdlFnTjh1Q3RtTE1heDJMNzVPb2tsdzJPMmxCT2F6SHI0dkstVVhvRmcydG1wa1JfV3V0blJza2N6N3c0M3F1ZThYbk9n?oc=5"
     },
     {
-      "id": "launch-10",
+      "id": "launches-3",
       "topic": "Tech Launches",
-      "headline": "Indian Real Estate Sector Integrates Generative AI Tools for Virtual Property Sales",
-      "summary": "An EY market analysis revealed rapid adoption of generative AI visualization engines across India's commercial real estate sector, enabling virtual property tours, automated buyer matching, and digital contract verification.",
-      "cyberAngle": "Understanding property tech adoption helps officers investigate fraudulent online real estate listings and synthetic document forgery.",
+      "headline": "EY Launches AI-Powered Cyber Performance Management Platform in India",
+      "summary": "Ernst & Young launched an enterprise AI cyber performance platform in India designed to continuously benchmark organizational threat postures, track regulatory compliance, and automate vulnerability remediation.",
+      "cyberAngle": "Useful tool for corporate CISO teams and police cyber audit cells seeking standardized risk posture metrics.",
       "jargon": [
         {
-          "term": "Synthetic Document Verification",
-          "plain": "Using automated software to check property land deeds and contracts for digital manipulation or deepfake alteration."
+          "term": "Automated Vulnerability Remediation",
+          "plain": "Using programmatic scripts to automatically apply security patches or configuration changes to fix system flaws."
         }
       ],
       "source": "EY",
-      "date": "31 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV_5cUxQR0MtSGxqWnhES0lKWWNvODhRVmxwZV_hR1ZOTGxnNDZnNXpEQWJtT0JpdGljUmVtRTZWd3JYU2c1U0xmZUg2UkphNGhLSGZrQXZKSmZDUmhyTkVMTkJvZFVZUHNzOTNxTl_jY1N2a3lBLVYtN1VTSmdtU1NWOFNqdWVVVEtqbFRvRjVXVl_xVWF5cnFlUVZjc3VMMHJPdmJMejBvdTdnZGwxYkV4dm1IVXJFbVM5czVNVW1FTXhROXMzS3dUdFl1dUpuSzVPNGFtR0VNdm5Ed3BxUGZ1cFBtM0RNVWpFZEVmMUtJYWM4R1NiY090M0diRERmNUw3YnNYQVNwU0UxRm5wdw?oc=5"
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPellfZ2lsOWY4bHF5WENuUk11N1ItSUM1bktSU0dRbTcwRXFyMldoQzBGNi15cjN5WjNUcVBxWVNVWUFqaWlUX_VaVEUxNlQ4dENUTXBlYkJHOUFlaE1XZV_nYVlFUXRlMVR2ZDFRc1ZVSmFGTmZlYWtCR0NPa0s3WERndmtvbEVxMzVOMHNSbmthSGN5RzJVMVpqdUJodUtTS0xHbWxrSW84Z2tvR2plbWZvV0HCElhubEZNYkIzNnhPYzFwWnJYN3ZlOFlScVRYN2tWeVFCalZRMzI1X3VKSWs3TkRPTXcwMENsVUJ5WjMzZEE?oc=5"
+    },
+    {
+      "id": "launches-4",
+      "topic": "Tech Launches",
+      "headline": "India AI Mission Introduces Indigenous 'Varya' Video Generation Model",
+      "summary": "The India AI Mission launched 'Varya', an indigenous video story generation AI model engineered to produce localized generative video content at lower computational costs.",
+      "cyberAngle": "Directly impacts cyber crime officers preparing for localized deepfake video generation and identity fraud threats.",
+      "jargon": [
+        {
+          "term": "Generative Video Synthesis",
+          "plain": "Using artificial intelligence models to construct realistic moving video sequences from text prompts or images."
+        }
+      ],
+      "source": "www.pib.gov.in",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvUUFuR0luYk9NQjJQRVp5TlVSS0o3MjF5bnhyZ1ZKbmlwUHRiQXlrTUhYdXgxS3lCZHRxdWJDMkxXU1VVRHplaENaZXY0VUo4LTBNZG84Yk5PVjBIc2tvOXNrVWhCSENMZF_yMFR2azF0ZTBoeEVLQVdR?oc=5"
+    },
+    {
+      "id": "launches-5",
+      "topic": "Tech Launches",
+      "headline": "RVR Machinery Unveils AI Industrial Inspection System at ITME",
+      "summary": "Indian manufacturer RVR Machinery launched an AI-powered visual inspection machine utilizing computer vision algorithms to detect automated manufacturing defects on high-speed industrial lines.",
+      "cyberAngle": "Demonstrates the deployment of edge vision AI systems requiring network isolation against industrial espionage.",
+      "jargon": [
+        {
+          "term": "Computer Vision Algorithm",
+          "plain": "Software trained to process and interpret visual digital images to execute automated decision-making."
+        }
+      ],
+      "source": "Fibre2Fashion",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYWJmMGp2OEVJQ1BDeEh0aXY5ckdUM1c0QnEtM1ZFS2tVOXE1aHVfMzd4Nk9XcFFkcFlDaUZMRmNhQTlMT2JNSVFQdlktTzN6RU1ZTHk5MjlUNU9SR0JkLUlDb3NUMWs5Sl_pZ05fekZraVp4azgyUjB4WkYtN1ZGRUhsZlFEUmRvRGxvWjlGUGx6eEp5R0VLS0JIT015V3Q2VkhGSnROMktVQ1_6eXBSNFJUbWI5Q0x3cWVEMnR3OEE0WDE4UmF3NmZVcVdnMk45S3RxTjRPVXdINENuQVhScQ?oc=5"
+    },
+    {
+      "id": "launches-6",
+      "topic": "Tech Launches",
+      "headline": "Rohde & Schwarz Establishes AI/ML Design Center in India",
+      "summary": "Rohde & Schwarz announced the launch of an AI/ML Design Center in India under the 'Make in India' initiative to develop specialized radio frequency and signal processing machine learning hardware.",
+      "cyberAngle": "Provides opportunities for technical partnerships in signal intelligence and RF communications security monitoring.",
+      "jargon": [
+        {
+          "term": "Signal Processing ML",
+          "plain": "Applying machine learning algorithms to filter, analyze, and interpret radio frequency wireless communications."
+        }
+      ],
+      "source": "Bisinfotech",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTkVROXZydU5Kb0xSRkJsTm0yQ3hEbk1ReGhrSHdWNTBYcFpPc0tKV2JES1JJalA5OG9xT3V6LTNmcFU1c1FfdnhsR2dRUlBuVEQyMlJFX1ZMMEtLWGg0NFhZbE55cVg3c2pKdjEzYUdoUHQ5SlFialFyM0hxRjBQZ3h5bDM1QzNJMG5WUkd1R0x1dUMtT0xFYko3UmpTWUc3WlRjTUdab3d2NkN1VXdVIEUxbmJSSWtxVWNfcEZkTWhfa0dWa3RwMjJoWHltUWs4dmZJV3c?oc=5"
+    },
+    {
+      "id": "launches-7",
+      "topic": "Tech Launches",
+      "headline": "Global Capability Centers Expand Operations in India During 2026",
+      "summary": "A comprehensive industry directory cataloged dozens of new Global Capability Centers (GCCs) established across India in 2026, highlighting major expansions in cybersecurity, AI research, and software engineering hubs.",
+      "cyberAngle": "Assists cyber branch officers in establishing corporate liaison channels for swift response to enterprise incident reports.",
+      "jargon": [
+        {
+          "term": "Global Capability Center (GCC)",
+          "plain": "In-house strategic technology offshore units established by multinational corporations to handle core software development and security."
+        }
+      ],
+      "source": "People Matters - HR News",
+      "date": "01 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU8tckRKeG5neFN3VWRDQ3BZMU5vMF_xaFlydGx4bnh3TlRfWV_xSHMtdlJobkdxb0VxTjA1c1RYT2Z5VGNXVUVzbUt6Sm1YYkMxNDRwbGZTZXAwbFd1RnFXV2xvNENajNxcE55c1B2bi1LcWg0MFlDQkM4TWFjaVNGLVVJSjV3Xzc3a3dZTUlLM1ktd2o5MDhBUmJXZjVuMnBMbWhhLWlNUG15QmhMMTY3R0c5VExDajZhQXRB?oc=5"
+    },
+    {
+      "id": "launches-8",
+      "topic": "Tech Launches",
+      "headline": "FBI Investigates Cyber Attack Exfiltrating Google Gemini AI Code",
+      "summary": "The Federal Bureau of Investigation opened a formal inquiry into a major cyber attack against Google that enabled threat actors to breach repositories and exfiltrate source code belonging to two newly released Gemini AI models.",
+      "cyberAngle": "Illustrates the critical necessity of securing source code repositories hosting proprietary machine learning algorithms.",
+      "jargon": [
+        {
+          "term": "Repository Source Code Theft",
+          "plain": "Unauthorized intrusion into centralized code management systems to steal unreleased or proprietary software logic."
+        }
+      ],
+      "source": "The Verge",
+      "date": "01 Jan 2027",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "id": "launches-9",
+      "topic": "Tech Launches",
+      "headline": "SwitchBot Releases Second-Gen Art Frame Utilizing Color E Ink",
+      "summary": "SwitchBot launched its second-generation smart Art Frame incorporating advanced low-power color E Ink displays driven by cloud-connected image optimization software.",
+      "cyberAngle": "Provides insights into low-power IoT displays and their reliance on secure wireless network protocols.",
+      "jargon": [
+        {
+          "term": "Color E Ink Processing",
+          "plain": "Display technology using micro-capsules of colored pigments manipulated via low-power electrical charges."
+        }
+      ],
+      "source": "The Verge",
+      "date": "01 Jan 2027",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
+    },
+    {
+      "id": "launches-10",
+      "topic": "Tech Launches",
+      "headline": "White House Signs Ban on Prediction Contracts Involving Military Conflict",
+      "summary": "Legislation was signed expanding statutory prohibitions on prediction market exchanges like Kalshi, officially banning user contracts or wagers tied to military actions, casualties, or public disaster events.",
+      "cyberAngle": "Essential regulatory update for officers monitoring online wagering platforms and enforcing statutory boundary limits.",
+      "jargon": [
+        {
+          "term": "Statutory Prohibition",
+          "plain": "A formal legislative ban explicitly forbidding specific commercial transactions or activities."
+        }
+      ],
+      "source": "The Verge",
+      "date": "01 Jan 2027",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
     }
   ]
 }

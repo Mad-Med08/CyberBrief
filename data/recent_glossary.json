@@ -1830,5 +1830,321 @@
   {
     "term": "Synthetic Document Verification",
     "date": "2026-12-31"
+  },
+  {
+    "term": "Deposit Logic Bug",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "BN254 Elliptic Curve",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Attack Execution Vector",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "secp256k1",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Public-Key Scheme",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Formal Code Audit",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "VASP Disclosure Mandate",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Trusted Validator",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Passporting Privilege",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Automated Vulnerability Exploitation",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Transaction Ban",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Legacy Address Format",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Syndicate Compound",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Entity Clustering",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Cryptographic Attribution",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Key Management Module",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Multi-Call Transaction",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Evidentiary Chain of Custody",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Offshore Non-Custodial Wallet",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Critical Infrastructure Intrusion",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Static Code Security Analyzer",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Binary Event Contract",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "IoT Firmware Locking",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "High-Frequency Data Feed",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Model Alignment Gap",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Valuation Benchmark",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Compute Overhead",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Supply Chain Audit",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "OSINT Aggregation",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Cloud Outage Cascade",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Deep Tech IP",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Quantum Cybersecurity",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Adversarial Data Poisoning",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Multi-Agent Architecture",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Threat Telemetry",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Motor Cortex Decoding",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Disruptive Computing",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Venture Readiness",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Cognitive Automation",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Cybercrime As A Service (CCaaS)",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Real-Time Video Impersonation",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Inter-State Raid Coordination",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Digital Arrest Fraud",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Shell Entity Layering",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Account Rental Facilitation",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Lien Marking",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Task-Based Fraud",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Sideloaded APK Payload",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Compromised SIM Channel",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Halo2Shell (CVE-2026-160777)",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Cross-Tenant Authorization Vulnerability",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Analytics Query Abuse",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Software-Defined Network (SDN)",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "CI/CD Pipeline Hijacking",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Model Architecture Theft",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "CVE-2026-19490",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "AI-Driven Intrusion",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Arbitrary Command Injection",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Diffie-Hellman Key Exchange",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "ML-DSA-65",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Cepheus-Class Processor",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Post-Quantum Migration Task Force",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Bonsai Hash-Based Signature",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "6.7 GHz Photonic Chip",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Classical Encryption Weakness",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Low-Earth Orbit QKD",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Fault-Tolerant Facility",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Financial Regulatory Sandbox",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Room-Temperature Photonic Qubit",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Platform API Restriction",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Open-Source Model Weights",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Automated Vulnerability Remediation",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Generative Video Synthesis",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Computer Vision Algorithm",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Signal Processing ML",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Global Capability Center (GCC)",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Repository Source Code Theft",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Color E Ink Processing",
+    "date": "2027-01-01"
+  },
+  {
+    "term": "Statutory Prohibition",
+    "date": "2027-01-01"
   }
 ]
